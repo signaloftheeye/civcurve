@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Power Map table · Civilization Curve</title><meta name="description" content="Every documented tie on the US power map as a sortable, searchable table: who, office, tie, grade, date, source. CSV and text downloads."><link rel="stylesheet" href="style.css?v=1797086095"><meta name="theme-color" content="#0a0b0e"><link rel="icon" href="signal.svg">
+<style>.tabs{display:flex;gap:8px;margin:1rem 0 .2rem}.tabs button{background:var(--bg2);color:var(--t2);border:1px solid var(--l)}.tabs button.on{background:var(--a);color:#111;border-color:var(--a)}
+.dl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:.4rem 0 1rem;font-size:13.5px}.dl a{font-family:var(--mono);font-size:12.5px}
+#cnt{color:var(--m);font:12px var(--mono)}.office{color:var(--m);font-size:12.5px;display:block;margin-top:.15rem;font-weight:400}
+.det{display:none;margin-top:.55rem;font-size:13px;color:var(--t2);word-break:break-word}.open .det{display:block}.det div{margin:.25rem 0}.det b{color:var(--t)}
+tr.row{cursor:pointer}th.s{cursor:pointer;user-select:none}th.s.asc::after{content:" ▲"}th.s.desc::after{content:" ▼"}
+.more{display:block;margin:1rem auto}.filters button.sm{background:var(--bg2);color:var(--t2);border:1px solid var(--l);padding:.45rem .8rem;font-size:13px}</style></head>
+<body data-page="powermap"><header class="top"><div class="wrap topin"><a class="brand" href="index.html"><img src="signal.svg" alt="" width="30" height="30"><span>Civilization <b>Curve</b></span></a>
+<input type="checkbox" id="navt" hidden><label for="navt" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav><a href="contribute.html#about">Start here</a><a href="index.html">Curve</a><a href="register.html">Register</a><a href="forecasts.html">Forecasts</a><a href="inputs.html">Inputs</a><a href="episodes.html">Episodes</a><a href="powermap.html">Power Map</a><a href="essays.html">Essays</a><a href="lexicon.html">Lexicon</a><a href="case.html">Privacy Case</a><a href="about.html">Method</a><a class="cta" href="contribute.html">Contribute</a></nav></div></header><main id="app" class="wrap">
+<section class="pagehead"><p class="eyebrow">Power map · table · <span id="ver"></span></p><h1>Every tie, in a table you can sort</h1><p class="lede">One row per documented tie between named people, offices and firms: who, their office, the tie, grade, date and source. A tie is a documented link, not proof of intent. <a href="powermap.html">Back to the power map page and pictures</a>.</p></section>
+<div class="dl" id="dl"><span class="mut">Downloads:</span>
+<a href="powermap/powermap-table.csv" download>ties.csv</a><a href="powermap/powermap-table.txt" download>ties.txt (plain text)</a><a href="powermap/powermap-people.csv" download>people.csv</a><a href="powermap/powermap.jsonld" download>powermap.jsonld</a><a href="powermap/powermap.ttl" download>powermap.ttl</a><a href="powermap/powermap-ties.jsonl" download>ties.jsonl</a></div>
+<div class="tabs"><button id="tt" class="on">Ties</button><button id="tp">People &amp; offices</button></div>
+<div class="filters toolbar"><input id="q" placeholder="Search names, offices, tie, claim, source…" autocomplete="off">
+<select id="fg"><option value="">All grades</option><option value="V">V verified</option><option value="I">I partly supported</option><option value="context">Context</option></select>
+<select id="fd"><option value="">SAID + DONE</option><option value="DONE">DONE</option><option value="SAID">SAID</option><option value="BOTH">BOTH</option></select>
+<select id="fc"><option value="">All categories</option></select><select id="fs"><option value="">All statuses</option></select><select id="fk"><option value="">All clusters</option></select>
+<select id="so"></select><button class="sm" id="dir" title="Reverse the sort">↕</button><button class="sm" id="csv">Download this view (CSV)</button><span id="cnt"></span></div>
+<table class="tbl" id="tbl"><thead id="th"></thead><tbody id="tb"></tbody></table>
+<button class="more sm" id="more" style="display:none">Show 100 more</button>
+<p class="mut small" id="foot"></p>
+</main><footer class="foot"><div class="wrap footin"><div><a class="brand" href="index.html"><img src="signal.svg" alt="" width="26" height="26"><span>Civilization <b>Curve</b></span></a><p class="mut">An open instrument by Signal. SAID vs DONE, with receipts. Not trading advice.</p></div>
+<div class="social"><a href="https://medium.com/@signaloftheeye" target="_blank" rel="noopener">Medium</a><a href="https://x.com/signaloftheeye" target="_blank" rel="noopener">X</a><a href="https://www.tiktok.com/@signaloftheeye" target="_blank" rel="noopener">TikTok</a></div>
+<p class="mut small" id="stamp">Register last updated 2026-12-12 09:34 EST · site built 2026-12-12 09:34 EST</p></div></footer><script src="app.js?v=1797086095" defer></script><script src="powermap-table.js" defer></script></body></html>

@@ -1,0 +1,206 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//signaloftheeye//powermap v53//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Power map - next dated decision points
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2ba2e3b32710d315@signaloftheeye.powermap
+DTSTAMP:20261209T044650Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:[DONE] Nvidia's Rule 12b-25 extension for the Q3 FY27 10-Q ends
+DESCRIPTION:What would resolve it: A Form 10-Q (or an 8-K Item 4.01/4.02) o
+ n EDGAR\; none filed as of Dec 8 5:20 PM EST (register row).\nBasis: DONE 
+ (date fixed by a record). Origin: curated. Ties: #550 nvidia-nt10q-materia
+ l-weaknesses-huang-puri-investigation-icfr-nonreliance-2026-12-04\nA date 
+ to look\, not a prediction. Data: https://signaloftheeye.github.io/civcurv
+ e/powermap/powermap.json -> watch_index
+CATEGORIES:powermap,DONE,curated
+URL:https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy
+ 27nt10-q.htm
+X-POWERMAP-TIES:nvidia-nt10q-material-weaknesses-huang-puri-investigation-i
+ cfr-nonreliance-2026-12-04
+END:VEVENT
+BEGIN:VEVENT
+UID:7297a0d9d6eb2269@signaloftheeye.powermap
+DTSTAMP:20261209T044650Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:[SAID] Netanyahu's protest outside the Knesset against the Eisenkot
+  government
+DESCRIPTION:What would resolve it: Whether the rally is held and what is sa
+ id there.\nBasis: SAID (scheduled or announced date). Origin: curated. Tie
+ s: #581 netanyahu-said-fight-to-end-knesset-protest-vs-eisenkot-government
+ -2026-12-08\nA date to look\, not a prediction. Data: https://signalofthee
+ ye.github.io/civcurve/powermap/powermap.json -> watch_index
+CATEGORIES:powermap,SAID,curated
+URL:https://www.ynetnews.com/article/9rowtjree
+X-POWERMAP-TIES:netanyahu-said-fight-to-end-knesset-protest-vs-eisenkot-gov
+ ernment-2026-12-08
+END:VEVENT
+BEGIN:VEVENT
+UID:7b429b99de58c520@signaloftheeye.powermap
+DTSTAMP:20261209T044650Z
+DTSTART;TZID=America/New_York:20261210T140000
+DURATION:PT1H
+SUMMARY:[SAID] HPSCI closed hearing with Jensen Huang (Capitol)
+DESCRIPTION:What would resolve it: Hearing held (committee statement)\; any
+  release of a summary or of the reason it was classified (hole v50 hpsci-d
+ ec10-reason).\nBasis: SAID (scheduled or announced date). Origin: curated.
+  Ties: #553 crawford-hpsci-huang-classified-hearing-moved-dec10-agreed-202
+ 6-12-04\nA date to look\, not a prediction. Data: https://signaloftheeye.g
+ ithub.io/civcurve/powermap/powermap.json -> watch_index
+CATEGORIES:powermap,SAID,curated
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632
+X-POWERMAP-TIES:crawford-hpsci-huang-classified-hearing-moved-dec10-agreed-
+ 2026-12-04
+END:VEVENT
+BEGIN:VEVENT
+UID:f41aa795e786e638@signaloftheeye.powermap
+DTSTAMP:20261209T044650Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:[SAID] Knesset confidence vote + swearing-in of the Eisenkot govern
+ ment (afternoon\, Israel time)
+DESCRIPTION:What would resolve it: Knesset vote record: government sworn in
+  or not.\nBasis: SAID (scheduled or announced date). Origin: curated. Ties
+ : #573 eisenkot-notifies-herzog-formed-38th-government-2026-12-06\, #581 n
+ etanyahu-said-fight-to-end-knesset-protest-vs-eisenkot-government-2026-12-
+ 08\nA date to look\, not a prediction. Data: https://signaloftheeye.github
+ .io/civcurve/powermap/powermap.json -> watch_index
+CATEGORIES:powermap,SAID,curated
+URL:https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bl
+ oc-new-government-will-be-sworn-in-thursday-afternoon/
+X-POWERMAP-TIES:eisenkot-notifies-herzog-formed-38th-government-2026-12-06 
+ netanyahu-said-fight-to-end-knesset-protest-vs-eisenkot-government-2026-12
+ -08
+END:VEVENT
+BEGIN:VEVENT
+UID:39818fb77a114a29@signaloftheeye.powermap
+DTSTAMP:20261209T044650Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+TRANSP:TRANSPARENT
+SUMMARY:[DONE] EFTA II (H.R. 185): last day of the 10-day window (Sundays e
+ xcepted) after presentment on Dec 4
+DESCRIPTION:What would resolve it: BILLSTATUS shows signed\, vetoed\, or be
+ came law without signature (a pocket veto only if Congress adjourns and pr
+ events return).\nBasis: DONE (date fixed by a record). Origin: curated. Ti
+ es: #528 merkley-efta2-passes-senate-unanimous-consent-heads-to-trump-2026
+ -12-02\, #561 trump-said-efta2-not-on-desk-not-involved-names-hoffman-clin
+ ton-enrolled-unpresented-2026-12-04\nA date to look\, not a prediction. Da
+ ta: https://signaloftheeye.github.io/civcurve/powermap/powermap.json -> wa
+ tch_index
+CATEGORIES:powermap,DONE,curated
+URL:https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.
+ xml
+X-POWERMAP-TIES:merkley-efta2-passes-senate-unanimous-consent-heads-to-trum
+ p-2026-12-02 trump-said-efta2-not-on-desk-not-involved-names-hoffman-clint
+ on-enrolled-unpresented-2026-12-04
+END:VEVENT
+BEGIN:VEVENT
+UID:38da4f10695deb5f@signaloftheeye.powermap
+DTSTAMP:20261209T044650Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:[SAID] Lutnick before Senate Banking (format disputed: committee cl
+ osed sworn interview vs Lutnick 'public')\; subpoena authorized if he skip
+ s
+DESCRIPTION:What would resolve it: Appearance held\, format on record\, or 
+ the subpoena issued.\nBasis: SAID (scheduled or announced date). Origin: c
+ urated. Ties: #526 lutnick-agrees-senate-banking-dec17-sworn-interview-pub
+ lic-dispute-2026-12-02\, #539 tillis-gallego-banking-authorizes-lutnick-su
+ bpoena-dec17-2026-12-03\, #577 lutnick-said-bis-megaspeed-investigation-le
+ d-to-shao-charges-2026-12-08\nA date to look\, not a prediction. Data: htt
+ ps://signaloftheeye.github.io/civcurve/powermap/powermap.json -> watch_ind
+ ex
+CATEGORIES:powermap,SAID,curated
+URL:https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-com
+ mittee-nvidia/
+X-POWERMAP-TIES:lutnick-agrees-senate-banking-dec17-sworn-interview-public-
+ dispute-2026-12-02 tillis-gallego-banking-authorizes-lutnick-subpoena-dec1
+ 7-2026-12-03 lutnick-said-bis-megaspeed-investigation-led-to-shao-charges-
+ 2026-12-08
+END:VEVENT
+BEGIN:VEVENT
+UID:65d50270e3a72ae9@signaloftheeye.powermap
+DTSTAMP:20261209T044650Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:[SAID] gate in status note (to Dec 19): boehly-lukoil-consortium
+DESCRIPTION:What would resolve it: Definitive agreement signed Nov 25 (Eldr
+ idge-led consortium with DFC\, Catena\, Xtellus\; ~$10B Lukoil-share swap\
+ ; 60-day exclusivity)\; OFAC approval pending\; GL 131L negotiation window
+  to Dec 19.\nBasis: SAID (scheduled or announced date). Origin: deadline. 
+ Ties: #92 boehly-lukoil-consortium\nA date to look\, not a prediction. Dat
+ a: https://signaloftheeye.github.io/civcurve/powermap/powermap.json -> wat
+ ch_index
+CATEGORIES:powermap,SAID,deadline
+URL:https://www.smh.com.au/world/europe/us-russia-talks-on-ukraine-now-invo
+ lve-an-oil-deal-tied-to-trump-allies-20261004-p612ot.html
+X-POWERMAP-TIES:boehly-lukoil-consortium
+END:VEVENT
+BEGIN:VEVENT
+UID:60237002c9b67d53@signaloftheeye.powermap
+DTSTAMP:20261209T044650Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:[SAID] Mike Waltz starts as White House Press Secretary (announced)
+DESCRIPTION:What would resolve it: Waltz briefs as press secretary\; UN Amb
+ assador successor named (hole v50).\nBasis: SAID (scheduled or announced d
+ ate). Origin: curated. Ties: #556 trump-names-waltz-white-house-press-secr
+ etary-jan1-2027-2026-12-04\nA date to look\, not a prediction. Data: https
+ ://signaloftheeye.github.io/civcurve/powermap/powermap.json -> watch_index
+CATEGORIES:powermap,SAID,curated
+URL:https://www.whitehouse.gov/releases/2026/12/president-trump-names-decor
+ ated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secreta
+ ry/
+X-POWERMAP-TIES:trump-names-waltz-white-house-press-secretary-jan1-2027-202
+ 6-12-04
+END:VEVENT
+BEGIN:VEVENT
+UID:3ff7aa2e1e121e89@signaloftheeye.powermap
+DTSTAMP:20261209T044650Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:[SAID] ADT special meeting: stockholder vote on the Thrive Holdings
+  take-private
+DESCRIPTION:What would resolve it: Vote result 8-K\; closing expected Q1 20
+ 27.\nBasis: SAID (scheduled or announced date). Origin: curated. Ties: #32
+ 0 thrive-holdings-adt-acquisition-2026\, #529 thrive-adt-defm14a-jan7-vote
+ -go-shop-no-bid-hsr-dec14-2026-12-02\nA date to look\, not a prediction. D
+ ata: https://signaloftheeye.github.io/civcurve/powermap/powermap.json -> w
+ atch_index
+CATEGORIES:powermap,SAID,curated
+URL:https://www.sec.gov/Archives/edgar/data/1703056/000162828026076564/adt-
+ defm14a.htm
+X-POWERMAP-TIES:thrive-holdings-adt-acquisition-2026 thrive-adt-defm14a-jan
+ 7-vote-go-shop-no-bid-hsr-dec14-2026-12-02
+END:VEVENT
+END:VCALENDAR
