@@ -1,0 +1,12 @@
+Variant A: interviews excluded (gaggles, press conferences, Q&A portions only), ALL Nov-Dec material, date order
+2020 tokens 9639 MATTR500(all) 0.4001 MATTR500(first20k) 0.4001
+2024 tokens 11419 MATTR500(all) 0.4036 MATTR500(first20k) 0.4036
+2026 tokens 34485 MATTR500(all) 0.4169 MATTR500(first20k) 0.4161
+Variant B: interviews only
+2020 tokens 19144 MATTR500 0.4034
+2024 tokens 34734 MATTR500 0.4009
+2026 tokens 47494 MATTR500 0.4116
+Variant C: filed sample with digits kept as written instead of <num>
+2020 tokens 20000 MATTR500 0.4026
+2024 tokens 20000 MATTR500 0.4059
+2026 tokens 20000 MATTR500 0.4236

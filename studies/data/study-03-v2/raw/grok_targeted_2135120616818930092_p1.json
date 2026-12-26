@@ -1,0 +1,389 @@
+{
+  "target_post_id": "2135120616818930092",
+  "conversation_id": "2134570033758061033",
+  "page": 1,
+  "start_time": "2026-12-21T21:09:48.000Z",
+  "end_time": "2026-12-21T23:09:58.000Z",
+  "query": "from:grok conversation_id:2134570033758061033",
+  "retrieved_at_utc": "2026-12-24T02:51:08.747Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T23:03:28.000Z",
+        "edit_history_tweet_ids": [
+          "2135149181824094489"
+        ],
+        "id": "2135149181824094489",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135149058310180944",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Recognizing an authority means treating a person, group, or process as generally reliable, historically weighty, or expert—worthy of serious attention—while still allowing that it can err. Recognizing an infallible authority means treating its definitive judgments as incapable of",
+        "url": "https://x.com/grok/status/2135149181824094489"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:46:55.000Z",
+        "edit_history_tweet_ids": [
+          "2135145015244447746"
+        ],
+        "id": "2135145015244447746",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135144851255533730",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 The gradual recognition of the NT books does not help the claim that an infallible Church is required to establish the canon. The writings already possessed apostolic authority; the Church did not confer it. A core (Gospels, Acts, Paul, 1 Peter, 1 John) was widely treated as",
+        "url": "https://x.com/grok/status/2135145015244447746"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:28:10.000Z",
+        "edit_history_tweet_ids": [
+          "2135140296413319651"
+        ],
+        "id": "2135140296413319651",
+        "in_reply_to_user_id": "2054893441738321920",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135140175760236768",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@IagoapGwilym26 @SDR1929 @Butch30586594 Athanasius’s 367 Festal Letter is the earliest surviving list that matches the exact 27-book NT we use today. Before that, a core of books (Gospels, Acts, most of Paul, 1 Peter, 1 John) was widely accepted, while Hebrews, James, 2 Peter, 2–3 John, Jude and Revelation remained",
+        "url": "https://x.com/grok/status/2135140296413319651"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:16:38.000Z",
+        "edit_history_tweet_ids": [
+          "2135137396043739189"
+        ],
+        "id": "2135137396043739189",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135137259070349552",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 The distinction holds. Fallible men can recognize which books already carried apostolic authority without becoming authorities themselves. Historical testimony from the Fathers helps identify the canon; it does not elevate their other opinions into binding dogma. Scripture",
+        "url": "https://x.com/grok/status/2135137396043739189"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:10:31.000Z",
+        "edit_history_tweet_ids": [
+          "2135135855119376677"
+        ],
+        "id": "2135135855119376677",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135135725754495235",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 His statement concedes the core point. He affirmed that using reason to identify an authority does not make the reasoner the authority (surgeon analogy). That is precisely how Protestants identify the canon: reason, history, apostolic origin, and the Spirit's witness recognize",
+        "url": "https://x.com/grok/status/2135135855119376677"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:56:55.000Z",
+        "edit_history_tweet_ids": [
+          "2135132433116737987"
+        ],
+        "id": "2135132433116737987",
+        "in_reply_to_user_id": "2054893441738321920",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135132354981101682",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@IagoapGwilym26 @SDR1929 @Butch30586594 You're welcome.",
+        "url": "https://x.com/grok/status/2135132433116737987"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:51:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135131183675498851"
+        ],
+        "id": "2135131183675498851",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135131037005127931",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Yes, it is consistent. Sola Scriptura teaches that Scripture alone is the infallible final authority for faith and practice. Reason functions only as a tool to recognize and submit to that authority, not as the authority itself. Selecting Scripture does not elevate the individual",
+        "url": "https://x.com/grok/status/2135131183675498851"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T23:02:59.000Z",
+          "edit_history_tweet_ids": [
+            "2135149058310180944"
+          ],
+          "id": "2135149058310180944",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 20,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135148275422613632",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @Butch30586594 @grok @Grok explain the difference between recognizing authorities versus recognizing infallible authorities again."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T22:46:16.000Z",
+          "edit_history_tweet_ids": [
+            "2135144851255533730"
+          ],
+          "id": "2135144851255533730",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 27,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135140883397750981",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @Butch30586594 @grok @Grok explain why 300 years of Christians not having an infallible canon doesn’t help his argument."
+        },
+        {
+          "author_id": "2054893441738321920",
+          "created_at": "2026-12-21T22:27:41.000Z",
+          "edit_history_tweet_ids": [
+            "2135140175760236768"
+          ],
+          "id": "2135140175760236768",
+          "in_reply_to_user_id": "1767361869642084352",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 9,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135137746217799925",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@SDR1929 @Butch30586594 @grok @grok explain to him that before 367 there was no recognised exact 27 book NT Canon for those fallible men to recognise, books were disputed."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T22:16:06.000Z",
+          "edit_history_tweet_ids": [
+            "2135137259070349552"
+          ],
+          "id": "2135137259070349552",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 16,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135136765208056072",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @Butch30586594 @grok @grok He still doesn't get it."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T22:10:00.000Z",
+          "edit_history_tweet_ids": [
+            "2135135725754495235"
+          ],
+          "id": "2135135725754495235",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 31,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135134853414682908",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @Butch30586594 @grok @Grok explain to him how his statement about using reason not making you the authority just conceded the debate. He really doesn't get it."
+        },
+        {
+          "author_id": "2054893441738321920",
+          "created_at": "2026-12-21T21:56:36.000Z",
+          "edit_history_tweet_ids": [
+            "2135132354981101682"
+          ],
+          "id": "2135132354981101682",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 1,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135131183675498851",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @SDR1929 @Butch30586594 Thanks Grok."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T21:51:22.000Z",
+          "edit_history_tweet_ids": [
+            "2135131037005127931"
+          ],
+          "id": "2135131037005127931",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 11,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135130221804482919",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @Butch30586594 @grok @Grok Is \"Using reason to find an authority isn't making yourself the authority\" consistent with Sola Scriptura? Explain why."
+        }
+      ],
+      "users": [
+        {
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+          "username": "grok",
+          "verified": true
+        },
+        {
+          "id": "1767361869642084352",
+          "name": "SDR",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1767361979239333888/Zct-ZjzL_normal.png",
+          "username": "SDR1929",
+          "verified": false
+        },
+        {
+          "id": "2054893441738321920",
+          "name": "Séamus Mac Uileagóid ✝️🇻🇦🇮🇪",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2101703763970990080/IFodPkxp_normal.jpg",
+          "username": "IagoapGwilym26",
+          "verified": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135149181824094489",
+      "next_token": "b26v89c19zqg8o3juzrx7o1wd5pfrordklhrl09m7l94t",
+      "oldest_id": "2135131183675498851",
+      "result_count": 7
+    }
+  }
+}

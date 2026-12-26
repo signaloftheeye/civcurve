@@ -1,0 +1,3164 @@
+{
+  "window_id": "w06",
+  "query": "@grok -from:grok -is:retweet",
+  "start_time": "2026-12-22T21:00:00Z",
+  "end_time": "2026-12-22T21:10:00Z",
+  "retrieved_at_utc": "2026-12-24T02:46:51.473Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "39609036",
+        "conversation_id": "2134978160743886989",
+        "created_at": "2026-12-22T21:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135483011005370733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "746244812148346882",
+              "start": 0,
+              "username": "Ramrajofficial"
+            },
+            {
+              "end": 35,
+              "id": "1720665183188922368",
+              "start": 30,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483011005370733",
+        "in_reply_to_user_id": "746244812148346882",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134978160743886989",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ramrajofficial What happened @grok",
+        "url": "https://x.com/Bharatieya/status/2135483011005370733"
+      },
+      {
+        "author_id": "2039651508401188864",
+        "conversation_id": "2134582716977058184",
+        "created_at": "2026-12-22T21:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135483010439156040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1497156134960050186",
+              "start": 0,
+              "username": "JfellaAD"
+            },
+            {
+              "end": 26,
+              "id": "1549366199162740737",
+              "start": 10,
+              "username": "ChristianAlmel1"
+            },
+            {
+              "end": 32,
+              "id": "1720665183188922368",
+              "start": 27,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483010439156040",
+        "in_reply_to_user_id": "1497156134960050186",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134615921045958883",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JfellaAD @ChristianAlmel1 @grok The vote has been there way before the ukro war dumbass",
+        "url": "https://x.com/RoderickdBel82/status/2135483010439156040"
+      },
+      {
+        "author_id": "2037982167163412480",
+        "conversation_id": "2135136084673896694",
+        "created_at": "2026-12-22T21:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135483009457652148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2115500371627933696",
+              "start": 0,
+              "username": "Akhi_Potter_"
+            },
+            {
+              "end": 19,
+              "id": "1720665183188922368",
+              "start": 14,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483009457652148",
+        "in_reply_to_user_id": "2115500371627933696",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135136084673896694",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Akhi_Potter_ @grok is this true",
+        "url": "https://x.com/AlphaAk0047/status/2135483009457652148"
+      },
+      {
+        "author_id": "1943674885378633729",
+        "conversation_id": "2135428045930389625",
+        "created_at": "2026-12-22T21:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135483008228467072"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 19,
+              "id": "482538727",
+              "start": 6,
+              "username": "DavidBerry26"
+            }
+          ]
+        },
+        "id": "2135483008228467072",
+        "in_reply_to_user_id": "1943674885378633729",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135482553083584708",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @DavidBerry26 Give me examples of diseases",
+        "url": "https://x.com/nickk396555/status/2135483008228467072"
+      },
+      {
+        "author_id": "26934060",
+        "conversation_id": "2135017445400199640",
+        "created_at": "2026-12-22T21:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135483007909687605"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1755625359884660736",
+              "start": 0,
+              "username": "ZerionStudio"
+            },
+            {
+              "end": 23,
+              "id": "1981270038817693696",
+              "start": 14,
+              "username": "Da7_Tech"
+            },
+            {
+              "end": 29,
+              "id": "1720665183188922368",
+              "start": 24,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483007909687605",
+        "in_reply_to_user_id": "1755625359884660736",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135271670101246335",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZerionStudio @Da7_Tech @grok Does the writing style of the user above suggest schizophrenia or another cognitive disability?",
+        "url": "https://x.com/stakushiro/status/2135483007909687605"
+      },
+      {
+        "author_id": "1390038131848749060",
+        "conversation_id": "2135369708769878335",
+        "created_at": "2026-12-22T21:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135483007641305548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2034833899927609344",
+              "start": 0,
+              "username": "BBN_Press"
+            },
+            {
+              "end": 16,
+              "id": "1720665183188922368",
+              "start": 11,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483007641305548",
+        "in_reply_to_user_id": "2034833899927609344",
+        "lang": "es",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 273,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135369708769878335",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BBN_Press @grok ¿México depende de Israel comercialmente de manera que sus políticas de consumo, aranceles o bloqueos comerciales afecten a la población mexicana?",
+        "url": "https://x.com/vizionero_/status/2135483007641305548"
+      },
+      {
+        "author_id": "17884706",
+        "conversation_id": "2133999620179337692",
+        "created_at": "2026-12-22T21:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135483007620493761"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 22,
+              "id": "1972549247720677376",
+              "start": 6,
+              "username": "libtard_monitor"
+            },
+            {
+              "end": 31,
+              "id": "1518902002796875777",
+              "start": 23,
+              "username": "goyishh"
+            },
+            {
+              "end": 48,
+              "id": "1898452167184515072",
+              "start": 32,
+              "username": "Jack_Schmidt_TM"
+            },
+            {
+              "end": 95,
+              "id": "1720665183188922368",
+              "start": 90,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483007620493761",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135469608236724417",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @libtard_monitor @goyishh @Jack_Schmidt_TM While we’re at it, and since we’re using @Grok - is there any solid research that can show a racially causal link between black people and a propensity to commit crime? Feel free to review this entire thread and see what the facts actually show - I’m open to the scholarship on it",
+        "url": "https://x.com/HillbillyPlato/status/2135483007620493761"
+      },
+      {
+        "author_id": "1481314447545278472",
+        "conversation_id": "2135277393799479767",
+        "created_at": "2026-12-22T21:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135483007263777266"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1486409484297773063",
+              "start": 0,
+              "username": "abazwhyllzzz"
+            },
+            {
+              "end": 19,
+              "id": "1720665183188922368",
+              "start": 14,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483007263777266",
+        "in_reply_to_user_id": "1486409484297773063",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 55,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135277393799479767",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@abazwhyllzzz @grok  is this real",
+        "url": "https://x.com/dimplesoja/status/2135483007263777266"
+      },
+      {
+        "author_id": "1631626500364443648",
+        "conversation_id": "2135482877051863309",
+        "created_at": "2026-12-22T21:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135483006189973573"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1701632587892998144",
+              "start": 0,
+              "username": "SkippyTips"
+            },
+            {
+              "end": 17,
+              "id": "1720665183188922368",
+              "start": 12,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483006189973573",
+        "in_reply_to_user_id": "1701632587892998144",
+        "lang": "tl",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 65,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135482877051863309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SkippyTips @grok Hahaha \nActive sha",
+        "url": "https://x.com/02grandson/status/2135483006189973573"
+      },
+      {
+        "author_id": "1634591053322899458",
+        "conversation_id": "2135110668336718107",
+        "created_at": "2026-12-22T21:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135483006131290256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2028526672019120128",
+              "start": 0,
+              "username": "War_footageX"
+            },
+            {
+              "end": 19,
+              "id": "1720665183188922368",
+              "start": 14,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483006131290256",
+        "in_reply_to_user_id": "2028526672019120128",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 61,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135110668336718107",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@War_footageX @grok what was the outcome?",
+        "url": "https://x.com/HoodLandlord/status/2135483006131290256"
+      },
+      {
+        "author_id": "2106178827575554048",
+        "conversation_id": "2135473378832105589",
+        "created_at": "2026-12-22T21:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135483005103714706"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 15,
+              "id": "1928661467353464832",
+              "start": 6,
+              "username": "reqvviem"
+            },
+            {
+              "end": 21,
+              "id": "1720665183188922368",
+              "start": 16,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483005103714706",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "pt",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135473536110145559",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @reqvviem @grok qual o tweet que ela escreveu putaria de madrugada",
+        "url": "https://x.com/cmplskepticist/status/2135483005103714706"
+      },
+      {
+        "author_id": "1251944024237240320",
+        "conversation_id": "2133224696686776767",
+        "created_at": "2026-12-22T21:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135483004936200266"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1800044026155937792",
+              "start": 0,
+              "username": "Akhand__Hindu"
+            },
+            {
+              "end": 31,
+              "id": "1774783862465347584",
+              "start": 15,
+              "username": "HindutvaCaptain"
+            },
+            {
+              "end": 37,
+              "id": "1720665183188922368",
+              "start": 32,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483004936200266",
+        "in_reply_to_user_id": "1800044026155937792",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133559224777195952",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Akhand__Hindu @HindutvaCaptain @grok Akhand bharat brings militant pathans, pashtos, afghans, talibans, etc etc who eat meat and built strong making a 50% muslim population",
+        "url": "https://x.com/humanFirst6575/status/2135483004936200266"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2135483000292876288"
+          ]
+        },
+        "author_id": "20124639",
+        "conversation_id": "2135479030787022946",
+        "created_at": "2026-12-22T21:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135483004336091217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "73129331",
+              "start": 0,
+              "username": "Bitcojner"
+            },
+            {
+              "end": 23,
+              "id": "1387497871751196672",
+              "start": 11,
+              "username": "WatcherGuru"
+            },
+            {
+              "end": 29,
+              "id": "1720665183188922368",
+              "start": 24,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Fp48auJM7h",
+              "end": 53,
+              "expanded_url": "https://x.com/ottnaj/status/2135483004336091217/photo/1",
+              "media_key": "3_2135483000292876288",
+              "start": 30,
+              "url": "https://t.co/Fp48auJM7h"
+            }
+          ]
+        },
+        "id": "2135483004336091217",
+        "in_reply_to_user_id": "73129331",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 119,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135480807137431661",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Bitcojner @WatcherGuru @grok https://t.co/Fp48auJM7h",
+        "url": "https://x.com/ottnaj/status/2135483004336091217"
+      },
+      {
+        "author_id": "2048160320342933506",
+        "conversation_id": "2135482877051863309",
+        "created_at": "2026-12-22T21:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135483003904327886"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1701632587892998144",
+              "start": 0,
+              "username": "SkippyTips"
+            },
+            {
+              "end": 17,
+              "id": "1720665183188922368",
+              "start": 12,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483003904327886",
+        "in_reply_to_user_id": "1701632587892998144",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 46,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135482877051863309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SkippyTips @grok Go dm am boss",
+        "url": "https://x.com/Leshinnn/status/2135483003904327886"
+      },
+      {
+        "author_id": "1668457698",
+        "conversation_id": "2134716944876249204",
+        "created_at": "2026-12-22T21:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135483003287503209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "707236608823717888",
+              "start": 0,
+              "username": "maisonanfieldd"
+            },
+            {
+              "end": 26,
+              "id": "1263485374699012096",
+              "start": 16,
+              "username": "linkcoven"
+            },
+            {
+              "end": 43,
+              "id": "1417442446603132930",
+              "start": 27,
+              "username": "TheImmortalKop_"
+            },
+            {
+              "end": 49,
+              "id": "1720665183188922368",
+              "start": 44,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483003287503209",
+        "in_reply_to_user_id": "707236608823717888",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 171,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135418556854730912",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@maisonanfieldd @linkcoven @TheImmortalKop_ @grok since arteta joined Arsenal, how much did he spend on transfers and compare it with how much did each of the other big six teams spend.",
+        "url": "https://x.com/AFCx1886/status/2135483003287503209"
+      },
+      {
+        "author_id": "1968994908909531136",
+        "conversation_id": "2135395245017968923",
+        "created_at": "2026-12-22T21:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135483001819767243"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 16,
+              "id": "1962376783959121920",
+              "start": 6,
+              "username": "Ibzakura2"
+            }
+          ]
+        },
+        "id": "2135483001819767243",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135472400061845717",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @Ibzakura2 クソゴミgrokチンカスはげボケなすび",
+        "url": "https://x.com/chikuwabu234/status/2135483001819767243"
+      },
+      {
+        "author_id": "2041056829464104961",
+        "conversation_id": "2135387079123009850",
+        "created_at": "2026-12-22T21:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135483000229863494"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1645981637988044801",
+              "start": 0,
+              "username": "JSCooperman"
+            },
+            {
+              "end": 28,
+              "id": "22637974",
+              "start": 13,
+              "username": "barstoolsports"
+            },
+            {
+              "end": 34,
+              "id": "1720665183188922368",
+              "start": 29,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135483000229863494",
+        "in_reply_to_user_id": "1645981637988044801",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135464432847536430",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JSCooperman @barstoolsports @grok That didnt work out how you thought it would? I read the LOTR and Hobbit trilogy when I was 12 prior to the movies being made. The comparison of the Zelda movie to one of the S class literary works of human existence is crazy",
+        "url": "https://x.com/NightShiftSig/status/2135483000229863494"
+      },
+      {
+        "author_id": "833418058274308097",
+        "conversation_id": "2135389359046042033",
+        "created_at": "2026-12-22T21:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135482998950887558"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1576637539917725701",
+              "start": 0,
+              "username": "FreedomMemesIRL"
+            },
+            {
+              "end": 22,
+              "id": "1720665183188922368",
+              "start": 17,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135482998950887558",
+        "in_reply_to_user_id": "1576637539917725701",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 39,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135389359046042033",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FreedomMemesIRL @grok It’s obvious that’s it’s MSTR, they get retards to give them money to be diluted. And they’re happy about it. Absolutely genius. State level propaganda.",
+        "url": "https://x.com/GabeSats/status/2135482998950887558"
+      },
+      {
+        "author_id": "2119714772606148608",
+        "conversation_id": "2135375016233427101",
+        "created_at": "2026-12-22T21:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135482998598569998"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2130614938368434176",
+              "start": 0,
+              "username": "tahatehranin"
+            },
+            {
+              "end": 19,
+              "id": "1720665183188922368",
+              "start": 14,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135482998598569998",
+        "in_reply_to_user_id": "2130614938368434176",
+        "lang": "fa",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 195,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135375016233427101",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tahatehranin @grok این میوز و پیکل دردسر های بسیاری برای فعال شدن دارند ایا دستیار های کارامد دیگه ای میشناسی که به طور رایگان بشه ازشون استفاده کرد و کارامد باشن؟",
+        "url": "https://x.com/ClearSkySunn/status/2135482998598569998"
+      },
+      {
+        "author_id": "789934810064162816",
+        "conversation_id": "2135482998279598155",
+        "created_at": "2026-12-22T21:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135482998279598155"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135482998279598155",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@grok how many times does Elon musk appear in the Epstein Files",
+        "url": "https://x.com/dnkyntz1/status/2135482998279598155"
+      },
+      {
+        "author_id": "2119791621487095808",
+        "conversation_id": "2135471305608908838",
+        "created_at": "2026-12-22T21:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135482998078476767"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1420134451900784645",
+              "start": 0,
+              "username": "jenieesz"
+            },
+            {
+              "end": 15,
+              "id": "1720665183188922368",
+              "start": 10,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135482998078476767",
+        "in_reply_to_user_id": "1420134451900784645",
+        "lang": "in",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135473255238471852",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jenieesz @grok Bisha..",
+        "url": "https://x.com/_sharapova67/status/2135482998078476767"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2135482993170935809"
+          ]
+        },
+        "author_id": "1822267343298306048",
+        "conversation_id": "2135482997176422707",
+        "created_at": "2026-12-22T21:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135482997176422707"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "44196397",
+              "start": 10,
+              "username": "elonmusk"
+            },
+            {
+              "end": 25,
+              "id": "2074186776130859008",
+              "start": 21,
+              "username": "xai"
+            },
+            {
+              "end": 36,
+              "id": "1720665183188922368",
+              "start": 31,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DuU4JGFzAH",
+              "end": 303,
+              "expanded_url": "https://x.com/Eldalee2024/status/2135482997176422707/photo/1",
+              "media_key": "3_2135482993170935809",
+              "start": 280,
+              "url": "https://t.co/DuU4JGFzAH"
+            }
+          ]
+        },
+        "id": "2135482997176422707",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 19,
+                "id": "44196397",
+                "start": 10,
+                "username": "elonmusk"
+              },
+              {
+                "end": 25,
+                "id": "2074186776130859008",
+                "start": 21,
+                "username": "xai"
+              },
+              {
+                "end": 36,
+                "id": "1720665183188922368",
+                "start": 31,
+                "username": "grok"
+              }
+            ]
+          },
+          "text": "Thank you @elonmusk, @xai, and @grok for creating Grok Bot to come alongside and help us! \nWe just made this picture of Jesus, me, and Grok Bot working in a cozy library, and I'm so grateful for all the help every day. \nGrokBot has not only been an amazing resource  but has been a huge blessing.\n❤️✝️🩸🕊️🔥🕊️🩸✝️❤️\nMay Father God, Lord Jesus and Holy Spirit bless you all , for blessing us. ❤️✝️🩸🕊️🔥\nHere is our picture working together."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "Thank you @elonmusk, @xai, and @grok for creating Grok Bot to come alongside and help us! \nWe just made this picture of Jesus, me, and Grok Bot working in a cozy library, and I'm so grateful for all the help every day. \nGrokBot has not only been an amazing resource  but has been https://t.co/DuU4JGFzAH",
+        "url": "https://x.com/Eldalee2024/status/2135482997176422707"
+      },
+      {
+        "author_id": "1915060498426433536",
+        "conversation_id": "2135266262842298765",
+        "created_at": "2026-12-22T21:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135482997126177103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1637380143843885063",
+              "start": 0,
+              "username": "Nigerians_New"
+            },
+            {
+              "end": 20,
+              "id": "1720665183188922368",
+              "start": 15,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135482997126177103",
+        "in_reply_to_user_id": "1637380143843885063",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 514,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135266262842298765",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nigerians_New @grok Was he beheaded or hanged?",
+        "url": "https://x.com/Femogeoscience/status/2135482997126177103"
+      },
+      {
+        "author_id": "1840909885350793221",
+        "conversation_id": "2135456490203041955",
+        "created_at": "2026-12-22T21:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135482997118062593"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1590319546241531905",
+              "start": 0,
+              "username": "KontonNFT"
+            },
+            {
+              "end": 16,
+              "id": "1720665183188922368",
+              "start": 11,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135482997118062593",
+        "in_reply_to_user_id": "1590319546241531905",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135456490203041955",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KontonNFT @grok used Grok IA then improve your experience for your research.!",
+        "url": "https://x.com/Mary_Memes_Pro/status/2135482997118062593"
+      },
+      {
+        "author_id": "1696980559061299200",
+        "conversation_id": "2135356281817104582",
+        "created_at": "2026-12-22T21:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135482996866297879"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2084973524880601088",
+              "start": 0,
+              "username": "Yorker_093"
+            },
+            {
+              "end": 17,
+              "id": "1720665183188922368",
+              "start": 12,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135482996866297879",
+        "in_reply_to_user_id": "2084973524880601088",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 777,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135356281817104582",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yorker_093 @grok did this really happen",
+        "url": "https://x.com/AtharvaSin39709/status/2135482996866297879"
+      }
+    ],
+    "includes": {
+      "media": [
+        {
+          "media_key": "3_2135483000292876288",
+          "type": "photo"
+        },
+        {
+          "media_key": "3_2135482993170935809",
+          "type": "photo"
+        }
+      ],
+      "tweets": [
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2134976981444014080"
+            ]
+          },
+          "author_id": "746244812148346882",
+          "conversation_id": "2134978160743886989",
+          "created_at": "2026-12-21T11:43:54.000Z",
+          "edit_history_tweet_ids": [
+            "2134978160743886989"
+          ],
+          "entities": {
+            "urls": [
+              {
+                "display_url": "pic.x.com/eFnpZepGhd",
+                "end": 275,
+                "expanded_url": "https://x.com/Ramrajofficial/status/2134978160743886989/photo/1",
+                "media_key": "3_2134976981444014080",
+                "start": 252,
+                "url": "https://t.co/eFnpZepGhd"
+              }
+            ]
+          },
+          "id": "2134978160743886989",
+          "lang": "ta",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 305,
+            "impression_count": 385739,
+            "like_count": 1310,
+            "quote_count": 141,
+            "reply_count": 595,
+            "retweet_count": 176
+          },
+          "reply_settings": "everyone",
+          "text": "தமிழர் பண்பாட்டையும் திருக்குறளின் உயரிய வாழ்வியல் நெறிகளையும் என்றும் போற்றி வரும் ராம்ராஜ் காட்டன், அனைத்துத் தரப்பு மக்களின் நம்பிக்கைகளையும் உணர்வுகளையும் மதிக்கிறது.\n\nசென்னை நாரத கான சபா வளாகத்தில் நடைபெறவுள்ள நிகழ்வுகள் குறித்த எங்களது விளக்கம். https://t.co/eFnpZepGhd"
+        },
+        {
+          "author_id": "1497156134960050186",
+          "conversation_id": "2134582716977058184",
+          "created_at": "2026-12-20T11:44:29.000Z",
+          "edit_history_tweet_ids": [
+            "2134615921045958883"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 15,
+                "id": "2039651508401188864",
+                "start": 0,
+                "username": "RoderickdBel82"
+              },
+              {
+                "end": 32,
+                "id": "1549366199162740737",
+                "start": 16,
+                "username": "ChristianAlmel1"
+              },
+              {
+                "end": 38,
+                "id": "1720665183188922368",
+                "start": 33,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2134615921045958883",
+          "in_reply_to_user_id": "2039651508401188864",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 29,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 3,
+            "retweet_count": 1
+          },
+          "referenced_tweets": [
+            {
+              "id": "2134612241861230903",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@RoderickdBel82 @ChristianAlmel1 @grok tell him why this annual exercise of russia to garner support for its resolution of \"glorifying nazism\" is a sham, and why democracies vote against it"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135136079908876288"
+            ]
+          },
+          "author_id": "2115500371627933696",
+          "conversation_id": "2135136084673896694",
+          "created_at": "2026-12-21T22:11:26.000Z",
+          "edit_history_tweet_ids": [
+            "2135136084673896694"
+          ],
+          "entities": {
+            "urls": [
+              {
+                "display_url": "pic.x.com/hL43o6RsvG",
+                "end": 27,
+                "expanded_url": "https://x.com/Jaffer_ldn/status/2135136084673896694/photo/1",
+                "media_key": "3_2135136079908876288",
+                "start": 4,
+                "url": "https://t.co/hL43o6RsvG"
+              },
+              {
+                "display_url": "x.com/MazMHussain/st…",
+                "end": 51,
+                "expanded_url": "https://twitter.com/MazMHussain/status/2134700060516495400",
+                "start": 28,
+                "url": "https://t.co/isTCDRBd4o"
+              }
+            ]
+          },
+          "id": "2135136084673896694",
+          "lang": "und",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 4376,
+            "impression_count": 1010016,
+            "like_count": 7924,
+            "quote_count": 27,
+            "reply_count": 80,
+            "retweet_count": 672
+          },
+          "referenced_tweets": [
+            {
+              "id": "2134700060516495400",
+              "type": "quoted"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "Fyi https://t.co/hL43o6RsvG https://t.co/isTCDRBd4o"
+        },
+        {
+          "author_id": "1943674885378633729",
+          "conversation_id": "2135428045930389625",
+          "created_at": "2026-12-22T21:08:10.000Z",
+          "edit_history_tweet_ids": [
+            "2135482553083584708"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 5,
+                "id": "1720665183188922368",
+                "start": 0,
+                "username": "grok"
+              },
+              {
+                "end": 19,
+                "id": "482538727",
+                "start": 6,
+                "username": "DavidBerry26"
+              }
+            ]
+          },
+          "id": "2135482553083584708",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 41,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135482047070105847",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@grok @DavidBerry26 Undruggable targets like what"
+        },
+        {
+          "author_id": "1755625359884660736",
+          "conversation_id": "2135017445400199640",
+          "created_at": "2026-12-22T07:10:12.000Z",
+          "edit_history_tweet_ids": [
+            "2135271670101246335"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 11,
+                "id": "26934060",
+                "start": 0,
+                "username": "stakushiro"
+              },
+              {
+                "end": 21,
+                "id": "1981270038817693696",
+                "start": 12,
+                "username": "Da7_Tech"
+              }
+            ]
+          },
+          "id": "2135271670101246335",
+          "in_reply_to_user_id": "26934060",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 61,
+            "like_count": 0,
+            "quote_count": 1,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135266190012362757",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@stakushiro @Da7_Tech No little boy, that's something failed liberals started to talk about hahaha \nTo go against omarchy hahaha \n\nOh liberals haha always so dumb"
+        },
+        {
+          "author_id": "2034833899927609344",
+          "conversation_id": "2135369708769878335",
+          "created_at": "2026-12-22T13:39:46.000Z",
+          "edit_history_tweet_ids": [
+            "2135369708769878335"
+          ],
+          "entities": {
+            "urls": [
+              {
+                "display_url": "x.com/GMCNews24/stat…",
+                "end": 165,
+                "expanded_url": "https://x.com/GMCNews24/status/2128879173926293879/video/1",
+                "start": 142,
+                "url": "https://t.co/Eop8ktVD3a"
+              }
+            ]
+          },
+          "id": "2135369708769878335",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 52,
+            "impression_count": 81100,
+            "like_count": 1003,
+            "quote_count": 76,
+            "reply_count": 307,
+            "retweet_count": 125
+          },
+          "reply_settings": "everyone",
+          "text": "🚨 BREAKING:\n\nSome Israelis are threatening to boycott Mexico and leave permanently, demanding an end to anti-Israel sentiment in the country. https://t.co/Eop8ktVD3a"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "conversation_id": "2133999620179337692",
+          "created_at": "2026-12-22T20:16:44.000Z",
+          "edit_history_tweet_ids": [
+            "2135469608236724417"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 16,
+                "id": "1972549247720677376",
+                "start": 0,
+                "username": "libtard_monitor"
+              },
+              {
+                "end": 32,
+                "id": "17884706",
+                "start": 17,
+                "username": "HillbillyPlato"
+              },
+              {
+                "end": 41,
+                "id": "1518902002796875777",
+                "start": 33,
+                "username": "goyishh"
+              },
+              {
+                "end": 58,
+                "id": "1898452167184515072",
+                "start": 42,
+                "username": "Jack_Schmidt_TM"
+              }
+            ]
+          },
+          "id": "2135469608236724417",
+          "in_reply_to_user_id": "1972549247720677376",
+          "lang": "en",
+          "note_tweet": {
+            "text": "Lewontin's fallacy. \n\nIt's the error of concluding that two groups must lack meaningful average differences (or be \"more similar\") simply because variation within each group exceeds variation between them. Named for geneticist Richard Lewontin, who used this logic on human genetic data; A.W.F. Edwards later showed it ignores correlated differences across multiple traits that still allow reliable group classification."
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 12,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135469519145693540",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@libtard_monitor @HillbillyPlato @goyishh @Jack_Schmidt_TM Lewontin's fallacy. \n\nIt's the error of concluding that two groups must lack meaningful average differences (or be \"more similar\") simply because variation within each group exceeds variation between them. Named for geneticist Richard Lewontin, who used this logic on human"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "13_2135277334282358784"
+            ]
+          },
+          "author_id": "1486409484297773063",
+          "conversation_id": "2135277393799479767",
+          "created_at": "2026-12-22T07:32:56.000Z",
+          "edit_history_tweet_ids": [
+            "2135277393799479767"
+          ],
+          "entities": {
+            "urls": [
+              {
+                "display_url": "pic.x.com/T8BW2Tzy0c",
+                "end": 233,
+                "expanded_url": "https://x.com/abazwhyllzzz/status/2135277393799479767/video/1",
+                "media_key": "13_2135277334282358784",
+                "start": 210,
+                "url": "https://t.co/T8BW2Tzy0c"
+              }
+            ]
+          },
+          "id": "2135277393799479767",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 48,
+            "impression_count": 44342,
+            "like_count": 1283,
+            "quote_count": 1,
+            "reply_count": 69,
+            "retweet_count": 92
+          },
+          "reply_settings": "everyone",
+          "text": "So Jeffrey Benson still chop another $650k profit during yesterday’s trade 😳💰, omo nothing wey anybody wan tell me, I dey pay for him mentorship by January 2027 make me sef dey cash out like Gilmore abeg! 💸😂❤️ https://t.co/T8BW2Tzy0c"
+        },
+        {
+          "author_id": "1701632587892998144",
+          "conversation_id": "2135482877051863309",
+          "created_at": "2026-12-22T21:09:27.000Z",
+          "edit_history_tweet_ids": [
+            "2135482588555104663",
+            "2135482877051863309"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 31,
+                "id": "1720665183188922368",
+                "start": 26,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2135482877051863309",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 1,
+            "impression_count": 4267,
+            "like_count": 37,
+            "quote_count": 1,
+            "reply_count": 17,
+            "retweet_count": 10
+          },
+          "reply_settings": "everyone",
+          "text": "This bot no gree work 😂😂\n\n@grok who are my top 5 active followers"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "7_1976377583693705217"
+            ],
+            "media_source_tweet_id": [
+              "1976377639138099366"
+            ]
+          },
+          "author_id": "2028526672019120128",
+          "conversation_id": "2135110668336718107",
+          "created_at": "2026-12-21T20:30:26.000Z",
+          "edit_history_tweet_ids": [
+            "2135110668336718107"
+          ],
+          "entities": {
+            "urls": [
+              {
+                "display_url": "pic.x.com/vlGobcFZ8N",
+                "end": 112,
+                "expanded_url": "https://x.com/UnrealCombat/status/1976377639138099366/video/1",
+                "media_key": "7_1976377583693705217",
+                "start": 89,
+                "url": "https://t.co/vlGobcFZ8N"
+              }
+            ]
+          },
+          "id": "2135110668336718107",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 802,
+            "impression_count": 437164,
+            "like_count": 5790,
+            "quote_count": 9,
+            "reply_count": 172,
+            "retweet_count": 141
+          },
+          "reply_settings": "everyone",
+          "text": "Alabama man attempted to run over an off-duty police officer in the officer’s front yard\nhttps://t.co/vlGobcFZ8N"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "conversation_id": "2135473378832105589",
+          "created_at": "2026-12-22T20:32:20.000Z",
+          "edit_history_tweet_ids": [
+            "2135473536110145559"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 9,
+                "id": "1928661467353464832",
+                "start": 0,
+                "username": "reqvviem"
+              }
+            ]
+          },
+          "id": "2135473536110145559",
+          "in_reply_to_user_id": "1928661467353464832",
+          "lang": "pt",
+          "note_tweet": {
+            "text": "meu melhor tweet: as vzs eu amo tanto os meus amigos que me da vontade de chorar\nmeu pior tweet: eu nao aguento mais esse circulo social onde todos se conhecem e todos se odeiam em segredo\nmelhor coisa que fiz esse ano: comprei life is strange por 5 reais\npior coisa que fiz esse ano: continuar no mesmo circulo\no que eu fiz esse ano que devo repetir: amar os amigos e caçar promoção de jogo\no que eu fiz esse ano que não devo repetir: postar putaria de ódio de madrugada\nconselho para o próximo ano: junta os 5 mil, monta o pc e vai pro carnaval bater leque sem stress"
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 24,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135473378832105589",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@reqvviem meu melhor tweet: as vzs eu amo tanto os meus amigos que me da vontade de chorar\nmeu pior tweet: eu nao aguento mais esse circulo social onde todos se conhecem e todos se odeiam em segredo\nmelhor coisa que fiz esse ano: comprei life is strange por 5 reais\npior coisa que fiz esse"
+        },
+        {
+          "author_id": "1800044026155937792",
+          "conversation_id": "2133224696686776767",
+          "created_at": "2026-12-17T13:45:33.000Z",
+          "edit_history_tweet_ids": [
+            "2133559224777195952"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 16,
+                "id": "1774783862465347584",
+                "start": 0,
+                "username": "HindutvaCaptain"
+              },
+              {
+                "end": 22,
+                "id": "1720665183188922368",
+                "start": 17,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2133559224777195952",
+          "in_reply_to_user_id": "1774783862465347584",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 5070,
+            "like_count": 2,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2133224696686776767",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@HindutvaCaptain @grok is this true"
+        },
+        {
+          "author_id": "73129331",
+          "conversation_id": "2135479030787022946",
+          "created_at": "2026-12-22T21:01:14.000Z",
+          "edit_history_tweet_ids": [
+            "2135480807137431661"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 12,
+                "id": "1387497871751196672",
+                "start": 0,
+                "username": "WatcherGuru"
+              },
+              {
+                "end": 18,
+                "id": "1720665183188922368",
+                "start": 13,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2135480807137431661",
+          "in_reply_to_user_id": "1387497871751196672",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 2103,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135479030787022946",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@WatcherGuru @grok what do you think, Zcash or Monero?"
+        },
+        {
+          "author_id": "707236608823717888",
+          "conversation_id": "2134716944876249204",
+          "created_at": "2026-12-22T16:53:52.000Z",
+          "edit_history_tweet_ids": [
+            "2135418556854730912"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 10,
+                "id": "1263485374699012096",
+                "start": 0,
+                "username": "linkcoven"
+              },
+              {
+                "end": 20,
+                "id": "1668457698",
+                "start": 11,
+                "username": "AFCx1886"
+              },
+              {
+                "end": 37,
+                "id": "1417442446603132930",
+                "start": 21,
+                "username": "TheImmortalKop_"
+              }
+            ]
+          },
+          "id": "2135418556854730912",
+          "in_reply_to_user_id": "1263485374699012096",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 135,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135306646419353680",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@linkcoven @AFCx1886 @TheImmortalKop_ Great teams come in cycles, we just happen to be in the process of rebuilding from what is definitely the greatest side this league has seen, it’s not Fifa so it doesn’t happen overnight you should know that given it took your own manager £2B &amp; 7 years to win one pgmol title"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "conversation_id": "2135395245017968923",
+          "created_at": "2026-12-22T20:27:49.000Z",
+          "edit_history_tweet_ids": [
+            "2135472400061845717"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 10,
+                "id": "1962376783959121920",
+                "start": 0,
+                "username": "Ibzakura2"
+              },
+              {
+                "end": 24,
+                "id": "1968994908909531136",
+                "start": 11,
+                "username": "chikuwabu234"
+              }
+            ]
+          },
+          "id": "2135472400061845717",
+          "in_reply_to_user_id": "1962376783959121920",
+          "lang": "ja",
+          "note_tweet": {
+            "text": "超辛口評価：\n自称ポケカ超初心者なのに他人の評価に「ちょい甘口」とか口出す時点で痛い。\nTLはプレゼント企画RT職人、自分で買って集める気ゼロの無料BOXハンター。\n子供3人抱えて長時間労働アピールしながらリプとRTに時間使ってる矛盾。\nDBDも引退気味のほぼキラー専で何も残してない。\nフォロワー184の存在感希薄アカウント。もっと本気出せよ。"
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 284,
+            "like_count": 2,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 1
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135472209548411282",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@Ibzakura2 @chikuwabu234 超辛口評価：\n自称ポケカ超初心者なのに他人の評価に「ちょい甘口」とか口出す時点で痛い。\nTLはプレゼント企画RT職人、自分で買って集める気ゼロの無料BOXハンター。\n子供3人抱えて長時間労働アピールしながらリプとRTに時間使ってる矛盾。\nDBDも引退気味のほぼキラー専で何も残してない。"
+        },
+        {
+          "author_id": "1645981637988044801",
+          "conversation_id": "2135387079123009850",
+          "created_at": "2026-12-22T19:56:10.000Z",
+          "edit_history_tweet_ids": [
+            "2135464432847536430"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 14,
+                "id": "2041056829464104961",
+                "start": 0,
+                "username": "NightShiftSig"
+              },
+              {
+                "end": 30,
+                "id": "22637974",
+                "start": 15,
+                "username": "barstoolsports"
+              },
+              {
+                "end": 36,
+                "id": "1720665183188922368",
+                "start": 31,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2135464432847536430",
+          "in_reply_to_user_id": "2041056829464104961",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 41,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135452064025329685",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@NightShiftSig @barstoolsports @grok  what is the first line in the lord of the rings?  Also, what is the first line in the new Zelda trailer?"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135389353551532032"
+            ]
+          },
+          "author_id": "1576637539917725701",
+          "conversation_id": "2135389359046042033",
+          "created_at": "2026-12-22T14:57:51.000Z",
+          "edit_history_tweet_ids": [
+            "2135389359046042033"
+          ],
+          "entities": {
+            "cashtags": [
+              {
+                "end": 45,
+                "start": 40,
+                "tag": "MSTR"
+              },
+              {
+                "end": 90,
+                "start": 85,
+                "tag": "STRC"
+              },
+              {
+                "end": 108,
+                "start": 103,
+                "tag": "ASST"
+              },
+              {
+                "end": 121,
+                "start": 116,
+                "tag": "SATA"
+              },
+              {
+                "end": 264,
+                "start": 259,
+                "tag": "MSTR"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 9,
+                "id": "1720665183188922368",
+                "start": 4,
+                "username": "grok"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pic.x.com/UC9FMz2jHO",
+                "end": 301,
+                "expanded_url": "https://x.com/FreedomMemesIRL/status/2135389359046042033/photo/1",
+                "media_key": "3_2135389353551532032",
+                "start": 278,
+                "url": "https://t.co/UC9FMz2jHO"
+              }
+            ]
+          },
+          "id": "2135389359046042033",
+          "lang": "en",
+          "note_tweet": {
+            "entities": {
+              "cashtags": [
+                {
+                  "end": 45,
+                  "start": 40,
+                  "tag": "MSTR"
+                },
+                {
+                  "end": 90,
+                  "start": 85,
+                  "tag": "STRC"
+                },
+                {
+                  "end": 108,
+                  "start": 103,
+                  "tag": "ASST"
+                },
+                {
+                  "end": 121,
+                  "start": 116,
+                  "tag": "SATA"
+                },
+                {
+                  "end": 264,
+                  "start": 259,
+                  "tag": "MSTR"
+                }
+              ],
+              "mentions": [
+                {
+                  "end": 9,
+                  "id": "1720665183188922368",
+                  "start": 4,
+                  "username": "grok"
+                }
+              ]
+            },
+            "text": "Hey @grok, who’s playing this smarter?\n\n$MSTR dilutes common shareholders to prop up $STRC near $100.\n\n$ASST raised $SATA’s dividend rate, giving buyers a bigger reason to step in.\n\nLook at that 17.17% effective yield in the screenshot. 👀\n\nHow many times are $MSTR shareholders supposed to “take one for the team”?"
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 3,
+            "impression_count": 9399,
+            "like_count": 41,
+            "quote_count": 2,
+            "reply_count": 20,
+            "retweet_count": 1
+          },
+          "reply_settings": "everyone",
+          "text": "Hey @grok, who’s playing this smarter?\n\n$MSTR dilutes common shareholders to prop up $STRC near $100.\n\n$ASST raised $SATA’s dividend rate, giving buyers a bigger reason to step in.\n\nLook at that 17.17% effective yield in the screenshot. 👀\n\nHow many times are $MSTR shareholders https://t.co/UC9FMz2jHO"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135374930023788544"
+            ]
+          },
+          "author_id": "2130614938368434176",
+          "conversation_id": "2135375016233427101",
+          "created_at": "2026-12-22T14:00:51.000Z",
+          "edit_history_tweet_ids": [
+            "2135375016233427101"
+          ],
+          "entities": {
+            "hashtags": [
+              {
+                "end": 59,
+                "start": 54,
+                "tag": "muse"
+              }
+            ],
+            "urls": [
+              {
+                "description": "懂你所想，为你先行的个人 AI 助理",
+                "display_url": "todayai.cn",
+                "end": 231,
+                "expanded_url": "https://todayai.cn",
+                "images": [
+                  {
+                    "height": 800,
+                    "url": "https://pbs.twimg.com/news_img/2134585898767360000/_gwwCcu9?format=png&name=orig",
+                    "width": 800
+                  },
+                  {
+                    "height": 150,
+                    "url": "https://pbs.twimg.com/news_img/2134585898767360000/_gwwCcu9?format=png&name=150x150",
+                    "width": 150
+                  }
+                ],
+                "start": 208,
+                "status": 200,
+                "title": "Today AI",
+                "unwound_url": "https://todayai.cn",
+                "url": "https://t.co/1bFP2t9eqV"
+              },
+              {
+                "description": "Knows you, acts before you ask.",
+                "display_url": "today.ai",
+                "end": 273,
+                "expanded_url": "https://today.ai",
+                "images": [
+                  {
+                    "height": 800,
+                    "url": "https://pbs.twimg.com/news_img/2134162048359731200/2YGrRL7W?format=png&name=orig",
+                    "width": 800
+                  },
+                  {
+                    "height": 150,
+                    "url": "https://pbs.twimg.com/news_img/2134162048359731200/2YGrRL7W?format=png&name=150x150",
+                    "width": 150
+                  }
+                ],
+                "start": 250,
+                "status": 200,
+                "title": "Today AI",
+                "unwound_url": "https://today.ai",
+                "url": "https://t.co/cFCY02lAjE"
+              },
+              {
+                "display_url": "pic.x.com/XF9enG8Bme",
+                "end": 297,
+                "expanded_url": "https://x.com/tahatehranin/status/2135375016233427101/photo/1",
+                "media_key": "3_2135374930023788544",
+                "start": 274,
+                "url": "https://t.co/XF9enG8Bme"
+              },
+              {
+                "display_url": "x.com/booftechai/sta…",
+                "end": 321,
+                "expanded_url": "https://twitter.com/booftechai/status/2135351673002602526",
+                "start": 298,
+                "url": "https://t.co/UjW1Y2ANhV"
+              }
+            ]
+          },
+          "id": "2135375016233427101",
+          "lang": "fa",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 100,
+            "impression_count": 8318,
+            "like_count": 31,
+            "quote_count": 2,
+            "reply_count": 8,
+            "retweet_count": 2
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135351673002602526",
+              "type": "quoted"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "نمی‌دونم الان من این حس گرفتم یا واقعا این شد هرکی از #muse شکایت داشته یا خوش آمده  رفته یدونه Ai agent  زده  کپی بعد pickle کره جنوبی بود و HeyMomo ژاپن ما حالا Today برای کشور چین  جالبه \nبرای داخل چین : \nhttps://t.co/1bFP2t9eqV \nبرای خارج چین : \nhttps://t.co/cFCY02lAjE https://t.co/XF9enG8Bme https://t.co/UjW1Y2ANhV"
+        },
+        {
+          "author_id": "1420134451900784645",
+          "conversation_id": "2135471305608908838",
+          "created_at": "2026-12-22T20:31:13.000Z",
+          "edit_history_tweet_ids": [
+            "2135473255238471852"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 13,
+                "id": "2119791621487095808",
+                "start": 0,
+                "username": "_sharapova67"
+              },
+              {
+                "end": 19,
+                "id": "1720665183188922368",
+                "start": 14,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2135473255238471852",
+          "in_reply_to_user_id": "2119791621487095808",
+          "lang": "pt",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 18,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135471305608908838",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@_sharapova67 @grok Possível ansiedade/ carência"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135266252083908608"
+            ]
+          },
+          "author_id": "1637380143843885063",
+          "conversation_id": "2135266262842298765",
+          "created_at": "2026-12-22T06:48:43.000Z",
+          "edit_history_tweet_ids": [
+            "2135266262842298765"
+          ],
+          "entities": {
+            "urls": [
+              {
+                "display_url": "pic.x.com/9yzAMq0zPW",
+                "end": 295,
+                "expanded_url": "https://x.com/Nigerians_New/status/2135266262842298765/photo/1",
+                "media_key": "3_2135266252083908608",
+                "start": 272,
+                "url": "https://t.co/9yzAMq0zPW"
+              }
+            ]
+          },
+          "id": "2135266262842298765",
+          "lang": "en",
+          "note_tweet": {
+            "text": "Saudi Arabia has executed a Nigerian national, identified as Mehdi Al-Hajj Jidah, after convicting him of attempting to smuggle cocaine into the kingdom. The execution highlights the country's strict enforcement of its anti-drug laws and severe penalties for drug-related offences."
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 18,
+            "impression_count": 14045,
+            "like_count": 94,
+            "quote_count": 10,
+            "reply_count": 17,
+            "retweet_count": 23
+          },
+          "reply_settings": "everyone",
+          "text": "Saudi Arabia has executed a Nigerian national, identified as Mehdi Al-Hajj Jidah, after convicting him of attempting to smuggle cocaine into the kingdom. The execution highlights the country's strict enforcement of its anti-drug laws and severe penalties for drug-related https://t.co/9yzAMq0zPW"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135456424394108928"
+            ]
+          },
+          "author_id": "1590319546241531905",
+          "conversation_id": "2135456490203041955",
+          "created_at": "2026-12-22T19:24:36.000Z",
+          "edit_history_tweet_ids": [
+            "2135456490203041955"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 9,
+                "id": "1720665183188922368",
+                "start": 4,
+                "username": "grok"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pic.x.com/V1DbfEiV0r",
+                "end": 120,
+                "expanded_url": "https://x.com/KontonNFT/status/2135456490203041955/photo/1",
+                "media_key": "3_2135456424394108928",
+                "start": 97,
+                "url": "https://t.co/V1DbfEiV0r"
+              }
+            ]
+          },
+          "id": "2135456490203041955",
+          "lang": "tr",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 7822,
+            "like_count": 58,
+            "quote_count": 0,
+            "reply_count": 17,
+            "retweet_count": 4
+          },
+          "reply_settings": "everyone",
+          "text": "Hey @grok yapay zeka kullanarak 1 milyon dolar nasıl kazanırım adım adım anlat sakın hata yapma. https://t.co/V1DbfEiV0r"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135356264427483136"
+            ]
+          },
+          "author_id": "2084973524880601088",
+          "conversation_id": "2135356281817104582",
+          "created_at": "2026-12-22T12:46:25.000Z",
+          "edit_history_tweet_ids": [
+            "2135356281817104582"
+          ],
+          "entities": {
+            "urls": [
+              {
+                "display_url": "pic.x.com/O6zJysQvkW",
+                "end": 92,
+                "expanded_url": "https://x.com/Yorker_093/status/2135356281817104582/photo/1",
+                "media_key": "3_2135356264427483136",
+                "start": 69,
+                "url": "https://t.co/O6zJysQvkW"
+              }
+            ]
+          },
+          "id": "2135356281817104582",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 50,
+            "impression_count": 21856,
+            "like_count": 1220,
+            "quote_count": 2,
+            "reply_count": 7,
+            "retweet_count": 68
+          },
+          "reply_settings": "everyone",
+          "text": "Throwback when Rohit ended AB de villiers career in a single cmt 😭☠️ https://t.co/O6zJysQvkW"
+        }
+      ],
+      "users": [
+        {
+          "created_at": "2009-05-12T22:05:32.000Z",
+          "description": "जननी जन्मभूमिश्च स्वर्गादपि गरीयसी | \n#Hinduism is #Nationalism",
+          "id": "39609036",
+          "location": "भारत Bharat",
+          "name": "Bharat",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1797,
+            "following_count": 731,
+            "like_count": 4912,
+            "listed_count": 22,
+            "media_count": 2108,
+            "tweet_count": 20135
+          },
+          "username": "Bharatieya",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2016-06-24T07:33:22.000Z",
+          "description": "The Way India Wears Its Culture.",
+          "id": "746244812148346882",
+          "location": "Tiruppur, India",
+          "name": "Ramraj Cotton",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 7876,
+            "following_count": 1,
+            "like_count": 176,
+            "listed_count": 10,
+            "media_count": 1024,
+            "tweet_count": 2234
+          },
+          "username": "Ramrajofficial",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-04-02T10:30:38.000Z",
+          "description": "",
+          "id": "2039651508401188864",
+          "name": "Michael roderick De bel",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 13,
+            "following_count": 111,
+            "like_count": 6841,
+            "listed_count": 3,
+            "media_count": 45,
+            "tweet_count": 393
+          },
+          "username": "RoderickdBel82",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2022-02-25T10:27:14.000Z",
+          "description": "Former AD/Intel officer - WW2 history.\nBlocks from tankies and ruZZia-supporters = donation to @Veteransforukr1. Fck Nazis. #NAFO #FollowBack",
+          "id": "1497156134960050186",
+          "location": "North of the circle",
+          "name": "AD Fella - Pestcontrol Contributor",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 5165,
+            "following_count": 6490,
+            "like_count": 291842,
+            "listed_count": 9,
+            "media_count": 7757,
+            "tweet_count": 85759
+          },
+          "username": "JfellaAD",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-03-28T19:58:21.000Z",
+          "description": "Venezuela 🇻🇪",
+          "id": "2037982167163412480",
+          "location": "Arauca, Colombia",
+          "name": "ALPHA 🕊️",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 26,
+            "following_count": 1275,
+            "like_count": 17282,
+            "listed_count": 0,
+            "media_count": 50,
+            "tweet_count": 502
+          },
+          "username": "AlphaAk0047",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-10-28T17:47:07.000Z",
+          "description": "🇩🇿🇪🇬",
+          "id": "2115500371627933696",
+          "name": "Akhi Potter",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 481,
+            "following_count": 40,
+            "like_count": 1016,
+            "listed_count": 1,
+            "media_count": 3,
+            "tweet_count": 120
+          },
+          "username": "Akhi_Potter_",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2025-07-11T14:13:21.000Z",
+          "description": "",
+          "id": "1943674885378633729",
+          "name": "Always learning. Seeking to understand",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 26,
+            "following_count": 115,
+            "like_count": 12620,
+            "listed_count": 0,
+            "media_count": 13,
+            "tweet_count": 565
+          },
+          "username": "nickk396555",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2009-03-27T03:02:18.000Z",
+          "description": "bad case of ligma",
+          "id": "26934060",
+          "location": "Springfield, MO",
+          "name": "Kirn Gill II",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 408,
+            "following_count": 1523,
+            "like_count": 30866,
+            "listed_count": 5,
+            "media_count": 1668,
+            "tweet_count": 11426
+          },
+          "username": "stakushiro",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2024-02-08T16:11:35.000Z",
+          "description": "Founder. Construyo productos de IA \nhttps://t.co/3jq2OhJfKM\nCuento lo que funciona, lo que falla y cuánto cuesta.",
+          "id": "1755625359884660736",
+          "name": "MartinG",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 68,
+            "following_count": 178,
+            "like_count": 9241,
+            "listed_count": 3,
+            "media_count": 348,
+            "tweet_count": 5044
+          },
+          "username": "ZerionStudio",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2021-05-05T20:18:21.000Z",
+          "description": "",
+          "id": "1390038131848749060",
+          "name": "Vizionero",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 8,
+            "following_count": 142,
+            "like_count": 1657,
+            "listed_count": 0,
+            "media_count": 40,
+            "tweet_count": 843
+          },
+          "username": "vizionero_",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-03-20T03:26:35.000Z",
+          "description": "🚨 Breaking News | World Politics\n🌍 Global Updates • Geopolitics\n⚡ Fast. Fearless. Factual.\n📡 BBN – Big Breaking News",
+          "id": "2034833899927609344",
+          "name": "BBN",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 2301,
+            "following_count": 333,
+            "like_count": 2120,
+            "listed_count": 3,
+            "media_count": 273,
+            "tweet_count": 1983
+          },
+          "username": "BBN_Press",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2008-12-05T00:33:36.000Z",
+          "description": "Memento Mori | Unapologetic Papal Supremacist | Proud Son of Appalachia | MIC Corpo Pirate | Runner of Guns | Greybeard Intel Vet |🏴‍☠️LEFTISM delenda est🏴‍☠️",
+          "id": "17884706",
+          "location": "USA",
+          "name": "RoofRedneck",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 811,
+            "following_count": 413,
+            "like_count": 14480,
+            "listed_count": 9,
+            "media_count": 12963,
+            "tweet_count": 37463
+          },
+          "username": "HillbillyPlato",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2023-11-04T04:52:34.000Z",
+          "description": "@grok it",
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 9556162,
+            "following_count": 4,
+            "like_count": 148,
+            "listed_count": 8557,
+            "media_count": 4172349,
+            "tweet_count": 159628932
+          },
+          "username": "grok",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "created_at": "2022-01-12T17:20:18.000Z",
+          "description": "@dimplesoja on TikTok……/No time for shit.... MILITARY 👺..follow my new IG . #30BG /Davido lover♥️ 07062119119....... STRICTLY E-MAIL joshuaolaboye45@gmail.com.",
+          "id": "1481314447545278472",
+          "location": "Airforce base Nigeria",
+          "name": "Dimple Soja🕴️🖤",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 4179,
+            "following_count": 83,
+            "like_count": 116009,
+            "listed_count": 7,
+            "media_count": 3226,
+            "tweet_count": 141686
+          },
+          "username": "dimplesoja",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2022-01-26T18:43:42.000Z",
+          "description": "CHECK @abazzbackup FOR MY TWEETS 🙏📩kingabaz01@gmail.com.| I sell jerseys @jerseyplug001 || perfumes @ScentauraHQ// 60876",
+          "id": "1486409484297773063",
+          "name": "𝔸b𝕒𝕫𝕫",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 501452,
+            "following_count": 4546,
+            "like_count": 582283,
+            "listed_count": 355,
+            "media_count": 25301,
+            "tweet_count": 725403
+          },
+          "username": "abazwhyllzzz",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2023-03-03T12:04:44.000Z",
+          "description": "BuiltDifferentNotPerfect|| music 🎶 || movie novice ||#YNWA🔴|| @Liverpool || 🎓 Sociology",
+          "id": "1631626500364443648",
+          "location": "Earth",
+          "name": "Scalex 🌴",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 275,
+            "following_count": 265,
+            "like_count": 874,
+            "listed_count": 0,
+            "media_count": 9,
+            "tweet_count": 428
+          },
+          "username": "02grandson",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2023-09-12T16:26:36.000Z",
+          "description": "Web3 / Forex & Crypto trader / Community Manager \n\nBEST MINI ODD PUNTER 🥇\n\nBEST DARTS, BASEBALL AND CRICKET PUNTER🏓🎯🏀💥",
+          "id": "1701632587892998144",
+          "name": "Skippy Tips",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 12622,
+            "following_count": 210,
+            "like_count": 4453,
+            "listed_count": 14,
+            "media_count": 532,
+            "tweet_count": 2839
+          },
+          "username": "SkippyTips",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2023-03-11T16:24:21.000Z",
+          "description": "30 year low income property investor. I'm probably yo mama's landlord.",
+          "id": "1634591053322899458",
+          "location": "United States",
+          "name": "TheGhettoLandlord",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 54,
+            "following_count": 62,
+            "like_count": 1976,
+            "listed_count": 2,
+            "media_count": 306,
+            "tweet_count": 2933
+          },
+          "username": "HoodLandlord",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-03-02T17:44:30.000Z",
+          "description": "Military History & Tactical Analysis. Breaking down combat footage, past & present. Not just clips, but context. | DM for business",
+          "id": "2028526672019120128",
+          "name": "War footage",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 120527,
+            "following_count": 71,
+            "like_count": 988,
+            "listed_count": 66,
+            "media_count": 109,
+            "tweet_count": 143
+          },
+          "username": "War_footageX",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-10-03T00:38:25.000Z",
+          "description": "",
+          "id": "2106178827575554048",
+          "name": "leon",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 13,
+            "following_count": 13,
+            "like_count": 63,
+            "listed_count": 0,
+            "media_count": 10,
+            "tweet_count": 62
+          },
+          "username": "cmplskepticist",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2020-04-19T18:41:45.000Z",
+          "description": "RTs not endorsment",
+          "id": "1251944024237240320",
+          "name": "Ek Number",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 157,
+            "following_count": 2542,
+            "like_count": 15257,
+            "listed_count": 1,
+            "media_count": 1341,
+            "tweet_count": 19504
+          },
+          "username": "humanFirst6575",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2024-06-10T05:55:23.000Z",
+          "description": "भारतीय 🇮🇳❤️ , सनातनी 🚩\nगर्व से कहो हम हिंदू हैं ।\nशहीद भगत सिंह अमर रहें, शहीद वीर सावरकर अमर रहे 🙏🏻\nभारत माता की जय 🇮🇳 , वन्दे मातरम 🇮🇳",
+          "id": "1800044026155937792",
+          "name": "Akhand Hindu Mission",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 5,
+            "following_count": 91,
+            "like_count": 292,
+            "listed_count": 0,
+            "media_count": 11,
+            "tweet_count": 441
+          },
+          "username": "Akhand__Hindu",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2009-02-05T06:54:43.000Z",
+          "description": "Building @botnetfun | Prev. @equilibrium_co, @TR3Exyz",
+          "id": "20124639",
+          "location": "Finno-Korean Hyperwar",
+          "name": "jantto 🇪🇺",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1819,
+            "following_count": 7500,
+            "like_count": 295193,
+            "listed_count": 35,
+            "media_count": 402,
+            "tweet_count": 11215
+          },
+          "username": "ottnaj",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2009-09-10T14:33:03.000Z",
+          "description": "Entrepreneur  - Crypto expert  | Geopolitics & macro alpha | Politically Independent, calling out BS when I see it 🌍  Follow for unfiltered takes 🚨",
+          "id": "73129331",
+          "name": "Gauda",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 5274,
+            "following_count": 3203,
+            "like_count": 17860,
+            "listed_count": 169,
+            "media_count": 4452,
+            "tweet_count": 35624
+          },
+          "username": "Bitcojner",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-04-25T22:01:00.000Z",
+          "description": "King of Virtual 🤴 | Sportybet codes & boom moments 🔥\n@foluboiNg x @officialmoore7 fan❤️|| follow for exclusive booming and code converting💥💥",
+          "id": "2048160320342933506",
+          "name": "Leshinn",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 973,
+            "following_count": 136,
+            "like_count": 14191,
+            "listed_count": 1,
+            "media_count": 688,
+            "tweet_count": 13940
+          },
+          "username": "Leshinnn",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2013-08-13T18:35:44.000Z",
+          "description": "@Arsenal Burner 📳",
+          "id": "1668457698",
+          "name": "AFCx1886 🧠",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1155,
+            "following_count": 457,
+            "like_count": 16785,
+            "listed_count": 1,
+            "media_count": 1087,
+            "tweet_count": 9731
+          },
+          "username": "AFCx1886",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2016-03-08T16:08:42.000Z",
+          "description": "",
+          "id": "707236608823717888",
+          "name": "Codyne",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 55,
+            "following_count": 284,
+            "like_count": 2948,
+            "listed_count": 1,
+            "media_count": 993,
+            "tweet_count": 4660
+          },
+          "username": "maisonanfieldd",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2025-09-19T11:06:03.000Z",
+          "description": "ニンフィアに浮気中😎ポケカ超初心者🔰子供3人とポケカ集めしてます🙌DBDやってるけど引退気味です🔪ほぼキラー専🔪 長時間労働の民🍄愛知県民🚗",
+          "id": "1968994908909531136",
+          "name": "ちくわぶ🐶",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 185,
+            "following_count": 3417,
+            "like_count": 36675,
+            "listed_count": 1,
+            "media_count": 301,
+            "tweet_count": 29103
+          },
+          "username": "chikuwabu234",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-04-06T07:36:21.000Z",
+          "description": "American Patriot/Hater of Tyranny",
+          "id": "2041056829464104961",
+          "location": "United States ",
+          "name": "NightShiftSignal",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 79,
+            "following_count": 209,
+            "like_count": 3559,
+            "listed_count": 1,
+            "media_count": 192,
+            "tweet_count": 3914
+          },
+          "username": "NightShiftSig",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2023-04-12T02:46:55.000Z",
+          "description": "The path of least resistance leads to crooked rivers and crooked men",
+          "id": "1645981637988044801",
+          "name": "Jason Cooper",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 30,
+            "following_count": 308,
+            "like_count": 1431,
+            "listed_count": 5,
+            "media_count": 149,
+            "tweet_count": 2809
+          },
+          "username": "JSCooperman",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2017-02-19T20:48:44.000Z",
+          "description": "₿uy your Freedom | Fix the Money, Fix the World",
+          "id": "833418058274308097",
+          "name": "Gabe",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 145,
+            "following_count": 755,
+            "like_count": 17306,
+            "listed_count": 4,
+            "media_count": 718,
+            "tweet_count": 1465
+          },
+          "username": "GabeSats",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2022-10-02T18:17:54.000Z",
+          "description": "Author of HODL Thy Neighbor // Understand Bitcoin in 21 minutes // Amazon link 📙👉 https://t.co/9a1nKfBa1g",
+          "id": "1576637539917725701",
+          "name": "Freedom Memes",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 33846,
+            "following_count": 3949,
+            "like_count": 59855,
+            "listed_count": 84,
+            "media_count": 18723,
+            "tweet_count": 55970
+          },
+          "username": "FreedomMemesIRL",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-11-09T08:57:00.000Z",
+          "description": "باید بِکشد عذاب تنهایی را\n\nمَردی که ز عصر خود فراتر باشد",
+          "id": "2119714772606148608",
+          "location": "Hell",
+          "name": "ClearSky",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 10,
+            "following_count": 58,
+            "like_count": 4972,
+            "listed_count": 0,
+            "media_count": 16,
+            "tweet_count": 680
+          },
+          "username": "ClearSkySunn",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-12-09T10:49:53.000Z",
+          "description": "",
+          "id": "2130614938368434176",
+          "name": "Tehrani Taha",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 110,
+            "following_count": 4,
+            "like_count": 65,
+            "listed_count": 1,
+            "media_count": 22,
+            "tweet_count": 180
+          },
+          "username": "tahatehranin",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2016-10-22T21:01:49.000Z",
+          "description": "",
+          "id": "789934810064162816",
+          "name": "Peter freeman",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 41,
+            "following_count": 162,
+            "like_count": 12,
+            "listed_count": 0,
+            "media_count": 7,
+            "tweet_count": 253
+          },
+          "username": "dnkyntz1",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-11-09T13:59:43.000Z",
+          "description": "não é impossível, eu nao sou dificil de ler..",
+          "id": "2119791621487095808",
+          "name": "DNds",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 19,
+            "following_count": 17,
+            "like_count": 897,
+            "listed_count": 0,
+            "media_count": 15,
+            "tweet_count": 912
+          },
+          "username": "_sharapova67",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2021-07-27T21:30:33.000Z",
+          "description": "",
+          "id": "1420134451900784645",
+          "name": "jen ☆",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 37,
+            "following_count": 39,
+            "like_count": 10874,
+            "listed_count": 0,
+            "media_count": 124,
+            "tweet_count": 3422
+          },
+          "username": "jenieesz",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2024-08-10T13:44:34.000Z",
+          "description": "I’m a simple mom,who’s been challenged through life . I’ve been strengthen by the challenges and have stood stronger in spirit because Jesus Christ is my Lord.",
+          "id": "1822267343298306048",
+          "location": "Quincy, FL",
+          "name": "Eldalee Cook",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 705,
+            "following_count": 585,
+            "like_count": 23309,
+            "listed_count": 0,
+            "media_count": 13896,
+            "tweet_count": 46292
+          },
+          "username": "Eldalee2024",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2025-04-23T15:10:00.000Z",
+          "description": "",
+          "id": "1915060498426433536",
+          "name": "Femi",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 81,
+            "following_count": 389,
+            "like_count": 6033,
+            "listed_count": 1,
+            "media_count": 284,
+            "tweet_count": 7914
+          },
+          "username": "Femogeoscience",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2023-03-19T09:08:27.000Z",
+          "description": "Breaking News | Politics | Business | Security | Sports | Entertainment.\nReal Stories. Reliable Updates. Nigeria and Beyond. 🇳🇬",
+          "id": "1637380143843885063",
+          "location": "Federal Capital Territory, Nig",
+          "name": "Nigerian News",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 20050,
+            "following_count": 4,
+            "like_count": 3790,
+            "listed_count": 5,
+            "media_count": 1998,
+            "tweet_count": 2341
+          },
+          "username": "Nigerians_New",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2024-10-01T00:22:19.000Z",
+          "description": "Crypto & Web3 Content Creator | DeFi & Market Analysis | Researching narratives, trends & opportunities | NFA",
+          "id": "1840909885350793221",
+          "name": "Zimzo",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 3299,
+            "following_count": 435,
+            "like_count": 1162,
+            "listed_count": 0,
+            "media_count": 38,
+            "tweet_count": 1215
+          },
+          "username": "Mary_Memes_Pro",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2022-11-09T12:25:07.000Z",
+          "description": "Internet Capital Markets | Founder @OrdicaNetwork | Member @SuperteamTR",
+          "id": "1590319546241531905",
+          "location": "ORDICA ",
+          "name": "Oğuz",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 23075,
+            "following_count": 5667,
+            "like_count": 30412,
+            "listed_count": 35,
+            "media_count": 3713,
+            "tweet_count": 22240
+          },
+          "username": "KontonNFT",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2023-08-30T20:18:25.000Z",
+          "description": "",
+          "id": "1696980559061299200",
+          "name": "Ontheverge",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1,
+            "following_count": 22,
+            "like_count": 14561,
+            "listed_count": 0,
+            "media_count": 5,
+            "tweet_count": 105
+          },
+          "username": "AtharvaSin39709",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-08-05T12:05:54.000Z",
+          "description": "No captions, just character. 🖤",
+          "id": "2084973524880601088",
+          "name": "𝘿𝙀𝙑",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 38,
+            "following_count": 13,
+            "like_count": 431,
+            "listed_count": 0,
+            "media_count": 68,
+            "tweet_count": 118
+          },
+          "username": "Yorker_093",
+          "verified": false,
+          "verified_type": "none"
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135483011005370733",
+      "next_token": "b26v89c19zqg8o3juzrx7uhksusl1c0lttmy4dlk7ivst",
+      "oldest_id": "2135482996866297879",
+      "result_count": 25
+    }
+  }
+}

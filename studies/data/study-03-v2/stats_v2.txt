@@ -1,0 +1,105 @@
+STUDY 03 v2.0 (STUDY-2026-12-23-03) STATISTICAL SUMMARY (100% HYDRATED, 0 TRUNCATED)
+================================================================================
+Public cross-user sample: N=246 posts (246 unique authors, 241 conversations, 10 UTC windows Dec 21-23, 2026)
+  Silent:  91/246 = 37.0% (95% Wilson CI: 31.2% to 43.2%)
+  Replied: 155/246 = 63.0% (median latency: 35.0s, IQR: [27.0, 43.0]s)
+  Across 10 UTC windows: chi2=14.11, p=0.1184 (range 12.0% to 52.0%)
+
+@signaloftheeye sample: N=94 posts (37 conversations, Dec 4-23, 2026)
+  All posts silent: 25/94 = 26.6% (95% CI: 18.7% to 36.3%), median latency: 42.0s
+  Raw @signaloftheeye vs Public: OR=0.617, Fisher p=0.07468
+  English-only: @signaloftheeye 17/70 (24.3%) vs Public 48/139 (34.5%), OR=0.608, p=0.15510
+  Inside v1.0 thread 2082680419174973836: 11/16 = 68.8% silent (vs Public OR=3.747, p=0.01615)
+  Direct reply to @grok (all): @signaloftheeye 9/52 (17.3%) vs Public 2/60 (3.3%), OR=6.070, Fisher p=0.02246
+  Direct reply to @grok (non-bare, >=1 prompt word): @signaloftheeye 6/40 (15.0%) vs Public 0/58 (0.0%), OR=inf, Fisher p=0.003647
+  Outside v1.0 thread (78 posts): 14/78 = 17.9% silent (vs Public OR=0.373, p=0.00143)
+
+PUBLIC BINARY CONTRASTS (sorted by Fisher p-value):
+  reply_to_grok            | True:   2/ 60 (  3.3%) | False:  89/186 ( 47.8%) | diff= -44.5pp | OR= 0.038 | p=0.00000
+  reply_to_other           | True:  82/161 ( 50.9%) | False:   9/ 85 ( 10.6%) | diff=  40.3pp | OR= 8.765 | p=0.00000
+  is_bare_grok             | True:   7/  7 (100.0%) | False:  84/239 ( 35.1%) | diff=  64.9pp | OR=   inf | p=0.00082
+  has_question_mark        | True:  15/ 70 ( 21.4%) | False:  76/176 ( 43.2%) | diff= -21.8pp | OR= 0.359 | p=0.00131
+  has_fact_cue             | True:   1/ 19 (  5.3%) | False:  90/227 ( 39.6%) | diff= -34.4pp | OR= 0.085 | p=0.00218
+  is_root                  | True:   2/ 20 ( 10.0%) | False:  89/226 ( 39.4%) | diff= -29.4pp | OR= 0.171 | p=0.00774
+  multi_grok_mention       | True:   1/ 15 (  6.7%) | False:  90/231 ( 39.0%) | diff= -32.3pp | OR= 0.112 | p=0.01166
+  grok_elsewhere_in_convo  | True:  41/ 97 ( 42.3%) | False:  50/149 ( 33.6%) | diff=   8.7pp | OR=  1.45 | p=0.17864
+  reply_to_self            | True:   5/  9 ( 55.6%) | False:  86/237 ( 36.3%) | diff=  19.3pp | OR= 2.195 | p=0.29717
+  author_verified_any      | True:  19/ 60 ( 31.7%) | False:  72/186 ( 38.7%) | diff=  -7.0pp | OR= 0.734 | p=0.35905
+  is_english               | True:  48/139 ( 34.5%) | False:  43/107 ( 40.2%) | diff=  -5.7pp | OR= 0.785 | p=0.42435
+  is_quote                 | True:   5/ 13 ( 38.5%) | False:  86/233 ( 36.9%) | diff=   1.6pp | OR= 1.068 | p=1.00000
+  has_any_url              | True:  10/ 26 ( 38.5%) | False:  81/220 ( 36.8%) | diff=   1.6pp | OR= 1.073 | p=1.00000
+  has_external_url         | True:   1/  2 ( 50.0%) | False:  90/244 ( 36.9%) | diff=  13.1pp | OR= 1.711 | p=1.00000
+  has_media                | True:   4/ 11 ( 36.4%) | False:  87/235 ( 37.0%) | diff=  -0.7pp | OR= 0.972 | p=1.00000
+
+PUBLIC CONTINUOUS CONTRASTS (Mann-Whitney U):
+  other_mention_count      | Silent med=2.0 (IQR [1.0, 2.0]) | Replied med=1.0 (IQR [1.0, 2.0]) | p=0.00000
+  like_count               | Silent med=0.0 (IQR [0.0, 1.0]) | Replied med=0.0 (IQR [0.0, 0.0]) | p=0.02803
+  clean_word_count         | Silent med=8.0 (IQR [3.0, 25.0]) | Replied med=11.0 (IQR [5.0, 22.0]) | p=0.18171
+  grok_convo_other_count   | Silent med=0.0 (IQR [0.0, 3.0]) | Replied med=0.0 (IQR [0.0, 2.0]) | p=0.23131
+  author_age_days          | Silent med=1173.8 (IQR [263.6, 3042.1]) | Replied med=1383.3 (IQR [595.8, 3631.9]) | p=0.23310
+  clean_char_len           | Silent med=47.0 (IQR [20.5, 132.5]) | Replied med=59.0 (IQR [26.0, 125.5]) | p=0.29178
+  impression_count         | Silent med=22.0 (IQR [13.0, 56.0]) | Replied med=28.0 (IQR [11.0, 107.5]) | p=0.39111
+  author_tweets            | Silent med=526.0 (IQR [0.0, 7675.5]) | Replied med=253.0 (IQR [0.0, 9565.5]) | p=0.40964
+  author_following         | Silent med=227.0 (IQR [60.0, 801.0]) | Replied med=285.0 (IQR [58.5, 1012.0]) | p=0.57831
+  char_len                 | Silent med=86.0 (IQR [51.5, 174.0]) | Replied med=83.0 (IQR [48.5, 147.0]) | p=0.68236
+  author_followers         | Silent med=134.0 (IQR [14.0, 1022.0]) | Replied med=173.0 (IQR [24.0, 753.0]) | p=0.83315
+
+TOPIC SILENCE RATES (multi-label):
+  geopolitics_war        | Pub:  3/  7 ( 42.9%, vs rest p=0.7118) | Sig:  0/ 4 (  0.0%, vs pub p=0.2364)
+  us_politics            | Pub:  3/  7 ( 42.9%, vs rest p=0.7118) | Sig:  0/ 5 (  0.0%, vs pub p=0.2046)
+  finance_crypto         | Pub:  3/  7 ( 42.9%, vs rest p=0.7118) | Sig:  0/ 9 (  0.0%, vs pub p=0.0625)
+  ai_grok_meta           | Pub:  5/ 12 ( 41.7%, vs rest p=0.7646) | Sig:  4/13 ( 30.8%, vs pub p=0.6882)
+  sports_entertainment   | Pub:  2/  5 ( 40.0%, vs rest p=1.0000) | Sig:  1/ 1 (100.0%, vs pub p=1.0000)
+  general_other          | Pub: 73/196 ( 37.2%, vs rest p=1.0000) | Sig: 20/69 ( 29.0%, vs pub p=0.2426)
+  media_image_edit       | Pub:  2/ 12 ( 16.7%, vs rest p=0.2193) | Sig:  1/ 4 ( 25.0%, vs pub p=1.0000)
+  science_tech_general   | Pub:  1/  8 ( 12.5%, vs rest p=0.2641) | Sig:  1/ 8 ( 12.5%, vs pub p=1.0000)
+
+TOP PUBLIC KEYWORD ENRICHMENTS (df >= 5):
+  good                 | df= 5 | silent= 4 ( 80.0%) | OR_ha=  5.30 | p=0.06394 | q_FDR=0.3517
+  give                 | df= 5 | silent= 4 ( 80.0%) | OR_ha=  5.30 | p=0.06394 | q_FDR=0.3517
+  que                  | df=13 | silent= 2 ( 15.4%) | OR_ha=  0.35 | p=0.14018 | q_FDR=0.3539
+  list                 | df= 5 | silent= 0 (  0.0%) | OR_ha=  0.15 | p=0.16087 | q_FDR=0.3539
+  para                 | df= 5 | silent= 0 (  0.0%) | OR_ha=  0.15 | p=0.16087 | q_FDR=0.3539
+  please               | df= 6 | silent= 1 ( 16.7%) | OR_ha=  0.45 | p=0.41733 | q_FDR=0.7427
+  people               | df= 8 | silent= 4 ( 50.0%) | OR_ha=  1.73 | p=0.47260 | q_FDR=0.7427
+  hey                  | df= 5 | silent= 1 ( 20.0%) | OR_ha=  0.56 | p=0.65413 | q_FDR=0.7830
+  real                 | df= 6 | silent= 3 ( 50.0%) | OR_ha=  1.72 | p=0.67279 | q_FDR=0.7830
+  need                 | df= 7 | silent= 3 ( 42.9%) | OR_ha=  1.33 | p=0.71178 | q_FDR=0.7830
+  true                 | df= 6 | silent= 2 ( 33.3%) | OR_ha=  0.94 | p=1.00000 | q_FDR=1.0000
+
+TOP @signaloftheeye CONVERSATIONS:
+  convo 2082680419174973836: 11/16 silent (68.8%)
+  convo 2135488160285020283: 1/8 silent (12.5%)
+  convo 2128573438034137132: 1/7 silent (14.3%)
+  convo 2135584222051979352: 0/6 silent (0.0%)
+  convo 2132666523047371043: 2/6 silent (33.3%)
+  convo 2131252071210889559: 0/5 silent (0.0%)
+  convo 2130466150773395611: 4/5 silent (80.0%)
+  convo 2129307515301302683: 0/4 silent (0.0%)
+
+LOGISTIC REGRESSION #1: COMBINED (N=340, McFadden R2=0.1734, LR p=0.000000):
+  intercept                      | beta=+0.5917 | OR= 1.807 (95% CI 0.85-3.84) | z= +1.54 | p=0.12355
+  is_signaloftheeye              | beta=-0.0293 | OR= 0.971 (95% CI 0.44-2.15) | z= -0.07 | p=0.94225
+  is_root                        | beta=-1.8443 | OR= 0.158 (95% CI 0.05-0.49) | z= -3.19 | p=0.00141
+  reply_to_grok                  | beta=-2.1687 | OR= 0.114 (95% CI 0.06-0.24) | z= -5.87 | p=0.00000
+  log1p_clean_chars              | beta=-0.0949 | OR= 0.909 (95% CI 0.75-1.11) | z= -0.95 | p=0.34225
+  has_any_url                    | beta=+0.3764 | OR= 1.457 (95% CI 0.57-3.76) | z= +0.78 | p=0.43604
+  has_media                      | beta=+0.0878 | OR= 1.092 (95% CI 0.32-3.78) | z= +0.14 | p=0.88970
+  has_question_mark              | beta=-0.7303 | OR= 0.482 (95% CI 0.26-0.90) | z= -2.29 | p=0.02217
+  is_english                     | beta=-0.2031 | OR= 0.816 (95% CI 0.46-1.45) | z= -0.70 | p=0.48665
+  multi_grok_mention             | beta=+0.1895 | OR= 1.209 (95% CI 0.48-3.04) | z= +0.40 | p=0.68750
+  topic_geopolitics_or_politics  | beta=+0.1592 | OR= 1.173 (95% CI 0.38-3.64) | z= +0.28 | p=0.78283
+
+LOGISTIC REGRESSION #2: PUBLIC ONLY (N=246, McFadden R2=0.265, LR p=0.000000):
+  intercept                      | beta=+0.4160 | OR= 1.516 (95% CI 0.46-5.02) | z= +0.68 | p=0.49570
+  is_root                        | beta=-4.2205 | OR= 0.015 (95% CI 0.00-0.15) | z= -3.55 | p=0.00039
+  reply_to_grok                  | beta=-4.0614 | OR= 0.017 (95% CI 0.00-0.10) | z= -4.52 | p=0.00001
+  log1p_clean_chars              | beta=+0.0087 | OR= 1.009 (95% CI 0.77-1.32) | z= +0.06 | p=0.94897
+  has_any_url                    | beta=+2.7222 | OR=15.213 (95% CI 2.05-112.77) | z= +2.66 | p=0.00773
+  has_media                      | beta=-0.7015 | OR= 0.496 (95% CI 0.04-6.20) | z= -0.54 | p=0.58635
+  has_question_mark              | beta=-1.2211 | OR= 0.295 (95% CI 0.14-0.64) | z= -3.08 | p=0.00205
+  is_english                     | beta=-0.3182 | OR= 0.728 (95% CI 0.37-1.42) | z= -0.93 | p=0.35128
+  log1p_followers                | beta=+0.0398 | OR= 1.041 (95% CI 0.89-1.21) | z= +0.51 | p=0.60933
+  author_verified_any            | beta=-0.5208 | OR= 0.594 (95% CI 0.24-1.45) | z= -1.14 | p=0.25310
+  author_age_years               | beta=-0.0131 | OR= 0.987 (95% CI 0.93-1.05) | z= -0.41 | p=0.68358
+  topic_geopolitics_or_politics  | beta=+0.7987 | OR= 2.223 (95% CI 0.53-9.35) | z= +1.09 | p=0.27577

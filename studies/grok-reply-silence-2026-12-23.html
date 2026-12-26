@@ -1,0 +1,382 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Study 03 (v2.0): @grok public reply-silence cross-user study and controlled audit · Civilization Curve</title><meta name="description" content="Study STUDY-2026-12-23-03 v2.0: cross-user empirical study of @grok public reply silence across 246 general X users (37.0% silent) vs 94 @signaloftheeye posts (26.6% overall, 68.8% in thread 2082680419174973836, 15.0% vs 0.0% on non-bare direct replies to @grok, p=0.0036), plus archived v1.0 same-thread controlled audit."><link rel="stylesheet" href="../style.css?v=1798252432"><meta name="theme-color" content="#0a0b0e"><link rel="icon" href="../signal.svg"><link rel="canonical" href="https://signaloftheeye.github.io/civcurve/studies/grok-reply-silence-2026-12-23.html"><meta property="og:site_name" content="Civilization Curve"><meta property="og:type" content="article"><meta property="og:title" content="Study 03 (v2.0): @grok public reply-silence cross-user study and controlled audit"><meta property="og:description" content="Cross-user study of 340 verified @grok tags (246 public across 10 UTC windows + 94 @signaloftheeye) with 0 truncated conversations, multivariate logistic regression, and preserved v1.0 same-thread controls."><meta property="og:url" content="https://signaloftheeye.github.io/civcurve/studies/grok-reply-silence-2026-12-23.html"><meta name="citation_title" content="@grok public reply-silence cross-user empirical study and controlled audit (v2.0)"><meta name="citation_author" content="Signal of the Eye"><meta name="citation_publication_date" content="2026/12/23"><meta name="citation_public_url" content="https://signaloftheeye.github.io/civcurve/studies/grok-reply-silence-2026-12-23.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Report","name":"@grok public reply-silence cross-user empirical study and controlled audit (v2.0)","identifier":"STUDY-2026-12-23-03","version":"2.0","datePublished":"2026-12-23","author":{"@type":"Organization","name":"Signal of the Eye","url":"https://x.com/signaloftheeye"},"publisher":{"@type":"Organization","name":"Civilization Curve"},"url":"https://signaloftheeye.github.io/civcurve/studies/grok-reply-silence-2026-12-23.html"}</script>
+<style>
+.study h2{scroll-margin-top:80px}
+.meta{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:1rem 0}
+.meta div{background:var(--p);border:1px solid var(--l);border-radius:10px;padding:.6rem .8rem}
+.meta .k{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--m)}
+.meta .v{color:#fff;font-size:14px;word-break:break-word}
+.tw{overflow-x:auto;border:1px solid var(--l);border-radius:var(--rad);background:var(--p);margin:.8rem 0}
+table.st{border-collapse:collapse;width:100%;font-size:14px}
+table.st th{font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--m);text-align:left;padding:.65rem .7rem;border-bottom:1px solid var(--l);white-space:nowrap}
+table.st td{padding:.55rem .7rem;border-bottom:1px solid var(--l);vertical-align:top;color:var(--t2)}
+table.st td.n{font-family:var(--mono);font-size:13px;white-space:nowrap;color:var(--t)}
+table.st tr:last-child td{border-bottom:0}
+.study ul{color:var(--t2);padding-left:1.3rem}.study li{margin:.3rem 0}
+.cite pre{white-space:pre-wrap;word-break:break-word;background:var(--bg2);border:1px solid var(--l);border-radius:10px;padding:.9rem 1rem;color:var(--t);font:13px/1.55 var(--mono);margin:.3rem 0}
+.cp{cursor:pointer;font:600 12px var(--mono);color:var(--a);background:transparent;border:1px solid var(--l);border-radius:8px;padding:.3rem .6rem}
+.cp:hover{border-color:var(--a)}
+.hash{font:12px var(--mono);word-break:break-all;color:var(--t2)}
+.toc{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:14px}
+.note{border-left:3px solid var(--a);padding:.2rem 0 .2rem 1rem;color:var(--t2)}
+</style></head>
+<body class="study" data-page="studies"><header class="top"><div class="wrap topin"><a class="brand" href="../index.html"><img src="../signal.svg" alt="" width="30" height="30"><span>Civilization <b>Curve</b></span></a>
+<button type="button" class="burger" id="navbtn" aria-label="Menu" aria-expanded="false" aria-controls="sitenav"><span></span><span></span><span></span></button>
+<nav id="sitenav"><a href="../contribute.html#about">Start here</a><a href="../index.html">Curve</a><a href="../register.html">Register</a><a href="../forecasts.html">Forecasts</a><a href="../inputs.html">Inputs</a><a href="../episodes.html">Episodes</a><a href="../powermap.html">Power Map</a><a href="../essays.html">Essays</a><a href="../lexicon.html">Lexicon</a><a href="../case.html">Privacy Case</a><a href="../studies.html">Studies</a><a href="../about.html">Method</a><a class="cta" href="../contribute.html">Contribute</a></nav></div></header>
+<script>(function(){var b=document.getElementById('navbtn'),n=document.getElementById('sitenav');if(!b||!n)return;function set(o){b.setAttribute('aria-expanded',o?'true':'false');n.classList.toggle('open',o)}b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus()}});n.addEventListener('click',function(e){if(e.target.closest('a')&&b.getAttribute('aria-expanded')==='true')set(false)});var mq=window.matchMedia('(min-width:941px)');(mq.addEventListener?mq.addEventListener.bind(mq,'change'):mq.addListener.bind(mq))(function(){if(mq.matches)set(false)})})();</script><main id="app" class="wrap">
+<section class="pagehead"><p class="eyebrow"><a href="../studies.html">Studies</a> · Study 03 · v2.0</p><h1>@grok public reply-silence cross-user study and controlled audit</h1>
+<p class="lede">v2.0 expands Study 03 beyond a single thread into an unbiased cross-user sample of <strong>246 public @grok tags</strong> across 10 evenly spaced UTC windows (Dec 21-23, 2026) compared directly against <strong>94 @signaloftheeye @grok tags</strong> across 37 conversations (Dec 4-23, 2026), with 100% metadata hydration, 0 truncated conversations, and all v1.0 files preserved byte-identical.</p></section>
+
+<div class="meta">
+<div><div class="k">Study ID</div><div class="v mono">STUDY-2026-12-23-03 (v2.0)</div></div>
+<div><div class="k">Public Baseline (N=246)</div><div class="v">91/246 silent (37.0%, 95% CI 31.2%-43.2%)</div></div>
+<div><div class="k">@signaloftheeye All (N=94)</div><div class="v">25/94 silent (26.6%, 95% CI 18.7%-36.3%)</div></div>
+<div><div class="k">Direct Replies to @grok (Non-Bare)</div><div class="v">Public 0/58 (0.0%) vs @signaloftheeye 6/40 (15.0%), p = 0.0036</div></div>
+<div><div class="k">v1.0 Controlled Thread</div><div class="v">11/16 silent (68.8%) vs Public 37.0%, p = 0.0162</div></div>
+<div><div class="k">Verification</div><div class="v">0/340 truncated · 126 v2.0 files SHA-256 verified</div></div>
+</div>
+
+<nav class="toc" aria-label="Study sections">
+<a href="#v2-summary">v2.0 Executive findings</a>
+<a href="#v2-comparison">Public vs @signaloftheeye</a>
+<a href="#v2-structure">Structural &amp; author predictors</a>
+<a href="#v2-topics">Topics &amp; keywords</a>
+<a href="#v2-logit">Multivariate logistic models</a>
+<a href="#v2-windows">Sampling windows</a>
+<a href="#v1-audit">v1.0 Controlled thread audit</a>
+<a href="#limits">Limits &amp; open cause</a>
+<a href="#data">Primary data &amp; SHA-256</a>
+<a href="#cite">Cite</a>
+</nav>
+
+<h2 id="v2-summary">v2.0 Executive findings (Cross-User Expansion)</h2>
+<ul>
+<li><strong>Public cross-user baseline:</strong> Across <strong>246 distinct public posts</strong> tagging <span class="mono">@grok</span> from 246 unique authors across 10 evenly spaced 10-minute UTC windows (Dec 21-23, 2026; every post at least 60 minutes old at query time), <span class="mono">@grok</span> stayed publicly silent on <strong>91/246 (37.0%, 95% Wilson CI: 31.2% to 43.2%)</strong> and replied publicly to 155/246 (63.0%, median latency 35s, IQR 27s to 43s). Silence rates did not differ significantly across the 10 UTC windows (chi-square = 14.11, p = 0.1184).</li>
+<li><strong>Thread position dominates public silence:</strong> In the general public, who a user replies to is the strongest predictor of silence. Direct replies to <span class="mono">@grok</span> went silent only <strong>2/60 (3.3%)</strong> of the time (and <strong>0/58 = 0.0%</strong> whenever the reply contained at least one prompt word beyond @mentions/URLs). Standalone root posts went silent only <strong>2/20 (10.0%)</strong>. By contrast, replies to another user tagging <span class="mono">@grok</span> went silent <strong>82/161 (50.9%)</strong> of the time (OR = 8.765, Fisher p = 1.6e-10), and bare 0-word <span class="mono">@grok</span> tags went silent <strong>7/7 (100.0%, p = 0.00082)</strong>.</li>
+<li><strong>Question cues reduce silence; author clout does not:</strong> Prompts containing a question mark went silent 21.4% (15/70) vs 43.2% (76/176) without one (p = 0.00131), and prompts with explicit fact-check/explain cues ("is this true", "fact check", "explain", "source", etc.) went silent only <strong>1/19 (5.3%, p = 0.00218)</strong>. Author follower count (p = 0.83), following (p = 0.58), lifetime post count (p = 0.41), account age (p = 0.23), verification status (31.7% vs 38.7%, p = 0.36), and English vs non-English language (34.5% vs 40.2%, p = 0.42) showed <strong>no statistically significant effect</strong>.</li>
+<li><strong>No account-wide shadowban on @signaloftheeye, but a sharp anomaly on direct replies and specific deep threads:</strong> Account-wide across 94 posts (37 conversations, Dec 4-23, 2026), <span class="mono">@signaloftheeye</span>'s raw silence rate was <strong>25/94 (26.6%)</strong> vs public 37.0% (Fisher p = 0.0747; multivariate controlled OR = 0.971, p = 0.942). However, 60% (15/25) of all <span class="mono">@signaloftheeye</span> silences clustered inside just two deep recursive/meta conversations (<span class="mono">2082680419174973836</span>: 11/16 = 68.8% silent, p = 0.0162 vs public; <span class="mono">2130466150773395611</span>: 4/5 = 80.0% silent). Most strikingly, on <strong>direct replies to @grok</strong>, <span class="mono">@signaloftheeye</span> went silent <strong>9/52 (17.3%)</strong> vs public <strong>2/60 (3.3%)</strong> (OR = 6.070, Fisher p = 0.0225), and on <strong>non-bare direct replies to @grok</strong> (at least 1 prompt word), <span class="mono">@signaloftheeye</span> went silent <strong>6/40 (15.0%)</strong> vs public <strong>0/58 (0.0%)</strong> (Fisher p = 0.00365).</li>
+<li><strong>Topics and keywords:</strong> Geopolitics/war (42.9%), US politics (42.9%), finance/crypto (42.9%), and AI/Grok/meta (41.7%) showed the highest public point-estimate silence rates while media/image-edit (16.7%) and science/tech (12.5%) showed the lowest, but no individual topic bucket (p = 0.22 to 1.00) and no individual unigram/bigram (lowest Benjamini-Hochberg FDR q = 0.3517) reached statistical significance at this sample size.</li>
+</ul>
+
+<h2 id="v2-comparison">Side-by-side comparison: Public baseline vs @signaloftheeye</h2>
+<div class="tw"><table class="st"><thead><tr><th>Cohort / Slice</th><th>Posts (N)</th><th>Silent</th><th>Silence Rate (95% Wilson CI)</th><th>Contrast vs Public</th><th>Fisher p</th></tr></thead><tbody>
+<tr><td><strong>Public cross-user baseline</strong> (10 UTC windows, Dec 21-23)</td><td class="n">246</td><td class="n">91</td><td class="n">37.0% (31.2%-43.2%)</td><td class="n">reference</td><td class="n">reference</td></tr>
+<tr><td>@signaloftheeye all posts (37 conversations, Dec 4-23)</td><td class="n">94</td><td class="n">25</td><td class="n">26.6% (18.7%-36.3%)</td><td class="n">OR = 0.617</td><td class="n">0.0747</td></tr>
+<tr><td>@signaloftheeye outside v1.0 thread (36 conversations)</td><td class="n">78</td><td class="n">14</td><td class="n">17.9% (11.0%-27.9%)</td><td class="n">OR = 0.373</td><td class="n">0.0014</td></tr>
+<tr><td><strong>@signaloftheeye inside v1.0 thread 2082680419174973836</strong></td><td class="n">16</td><td class="n">11</td><td class="n">68.8% (44.4%-85.8%)</td><td class="n">OR = 3.747</td><td class="n">0.0162</td></tr>
+<tr><td>Public direct replies to @grok (all)</td><td class="n">60</td><td class="n">2</td><td class="n">3.3% (0.9%-11.4%)</td><td class="n">reference (direct)</td><td class="n">reference</td></tr>
+<tr><td><strong>@signaloftheeye direct replies to @grok (all)</strong></td><td class="n">52</td><td class="n">9</td><td class="n">17.3% (9.4%-29.7%)</td><td class="n">OR = 6.070</td><td class="n">0.0225</td></tr>
+<tr><td>Public direct replies to @grok (non-bare, &gt;=1 prompt word)</td><td class="n">58</td><td class="n">0</td><td class="n">0.0% (0.0%-6.2%)</td><td class="n">reference (non-bare)</td><td class="n">reference</td></tr>
+<tr><td><strong>@signaloftheeye direct replies to @grok (non-bare, &gt;=1 word)</strong></td><td class="n">40</td><td class="n">6</td><td class="n">15.0% (7.1%-29.1%)</td><td class="n">OR = inf</td><td class="n">0.0036</td></tr>
+</tbody></table></div>
+
+<h2 id="v2-structure">Structural, prompt, and author predictors (Public N=246)</h2>
+<p style="color:var(--t2)">Two-sided Fisher's exact tests on binary features (sorted by p-value) across all 246 public cross-user posts:</p>
+<div class="tw"><table class="st"><thead><tr><th>Feature</th><th>When True (Silent)</th><th>When False (Silent)</th><th>Diff</th><th>Odds Ratio</th><th>Fisher p</th></tr></thead><tbody>
+<tr><td>Direct reply to @grok</td><td class="n">2/60 (3.3%)</td><td class="n">89/186 (47.8%)</td><td class="n">-44.5 pp</td><td class="n">0.038</td><td class="n">1.15e-11</td></tr><tr><td>Reply to another user (not @grok)</td><td class="n">82/161 (50.9%)</td><td class="n">9/85 (10.6%)</td><td class="n">+40.3 pp</td><td class="n">8.765</td><td class="n">7.53e-11</td></tr><tr><td>Bare @grok tag (0 prompt words)</td><td class="n">7/7 (100.0%)</td><td class="n">84/239 (35.1%)</td><td class="n">+64.9 pp</td><td class="n">inf</td><td class="n">0.0008</td></tr><tr><td>Contains question mark (?)</td><td class="n">15/70 (21.4%)</td><td class="n">76/176 (43.2%)</td><td class="n">-21.8 pp</td><td class="n">0.359</td><td class="n">0.0013</td></tr><tr><td>Contains fact-check / explain cue</td><td class="n">1/19 (5.3%)</td><td class="n">90/227 (39.6%)</td><td class="n">-34.4 pp</td><td class="n">0.085</td><td class="n">0.0022</td></tr><tr><td>Root / standalone post (vs reply)</td><td class="n">2/20 (10.0%)</td><td class="n">89/226 (39.4%)</td><td class="n">-29.4 pp</td><td class="n">0.171</td><td class="n">0.0077</td></tr><tr><td>Tags @grok 2+ times in post</td><td class="n">1/15 (6.7%)</td><td class="n">90/231 (39.0%)</td><td class="n">-32.3 pp</td><td class="n">0.112</td><td class="n">0.0117</td></tr><tr><td>@grok replied to another post in same conversation</td><td class="n">41/97 (42.3%)</td><td class="n">50/149 (33.6%)</td><td class="n">+8.7 pp</td><td class="n">1.450</td><td class="n">0.1786</td></tr><tr><td>Self-reply</td><td class="n">5/9 (55.6%)</td><td class="n">86/237 (36.3%)</td><td class="n">+19.3 pp</td><td class="n">2.195</td><td class="n">0.2972</td></tr><tr><td>Verified author (Blue/Org/Gov)</td><td class="n">19/60 (31.7%)</td><td class="n">72/186 (38.7%)</td><td class="n">-7.0 pp</td><td class="n">0.734</td><td class="n">0.3591</td></tr><tr><td>English language (lang=en)</td><td class="n">48/139 (34.5%)</td><td class="n">43/107 (40.2%)</td><td class="n">-5.7 pp</td><td class="n">0.785</td><td class="n">0.4243</td></tr><tr><td>Quote-tweet</td><td class="n">5/13 (38.5%)</td><td class="n">86/233 (36.9%)</td><td class="n">+1.6 pp</td><td class="n">1.068</td><td class="n">1.0000</td></tr><tr><td>Contains any URL</td><td class="n">10/26 (38.5%)</td><td class="n">81/220 (36.8%)</td><td class="n">+1.6 pp</td><td class="n">1.073</td><td class="n">1.0000</td></tr><tr><td>Contains external (non-X) URL</td><td class="n">1/2 (50.0%)</td><td class="n">90/244 (36.9%)</td><td class="n">+13.1 pp</td><td class="n">1.711</td><td class="n">1.0000</td></tr><tr><td>Contains attached media (photo/video)</td><td class="n">4/11 (36.4%)</td><td class="n">87/235 (37.0%)</td><td class="n">-0.7 pp</td><td class="n">0.972</td><td class="n">1.0000</td></tr>
+</tbody></table></div>
+
+<p style="color:var(--t2)">Two-sided Mann-Whitney U tests on continuous prompt, thread, and author distributions (median [IQR]):</p>
+<div class="tw"><table class="st"><thead><tr><th>Continuous Feature</th><th>Silent Median [IQR]</th><th>Replied Median [IQR]</th><th>Mann-Whitney p</th></tr></thead><tbody>
+<tr><td>Other @mentions count</td><td class="n">2.0 [1.0, 2.0]</td><td class="n">1.0 [1.0, 2.0]</td><td class="n">2.28e-06</td></tr><tr><td>Post likes</td><td class="n">0.0 [0.0, 1.0]</td><td class="n">0.0 [0.0, 0.0]</td><td class="n">0.0280</td></tr><tr><td>Prompt word count (excl. @mentions/URLs)</td><td class="n">8.0 [3.0, 25.0]</td><td class="n">11.0 [5.0, 22.0]</td><td class="n">0.1817</td></tr><tr><td>@grok replies to other posts in same conversation</td><td class="n">0.0 [0.0, 3.0]</td><td class="n">0.0 [0.0, 2.0]</td><td class="n">0.2313</td></tr><tr><td>Author account age (days)</td><td class="n">1173.8 [263.6, 3042.1]</td><td class="n">1383.3 [595.8, 3631.9]</td><td class="n">0.2331</td></tr><tr><td>Prompt character length (excl. @mentions/URLs)</td><td class="n">47.0 [20.5, 132.5]</td><td class="n">59.0 [26.0, 125.5]</td><td class="n">0.2918</td></tr><tr><td>Post impressions</td><td class="n">22.0 [13.0, 56.0]</td><td class="n">28.0 [11.0, 107.5]</td><td class="n">0.3911</td></tr><tr><td>Author lifetime post count</td><td class="n">526.0 [0.0, 7675.5]</td><td class="n">253.0 [0.0, 9565.5]</td><td class="n">0.4096</td></tr><tr><td>Author following</td><td class="n">227.0 [60.0, 801.0]</td><td class="n">285.0 [58.5, 1012.0]</td><td class="n">0.5783</td></tr><tr><td>Total character length</td><td class="n">86.0 [51.5, 174.0]</td><td class="n">83.0 [48.5, 147.0]</td><td class="n">0.6824</td></tr><tr><td>Author followers</td><td class="n">134.0 [14.0, 1022.0]</td><td class="n">173.0 [24.0, 753.0]</td><td class="n">0.8331</td></tr>
+</tbody></table></div>
+
+<h2 id="v2-topics">Topics and automated keyword enrichment</h2>
+<p style="color:var(--t2)">Deterministic multi-label regex topic classification (lexicon saved verbatim in <span class="mono">analyze_v2.py</span>). Every public topic is tested against the rest of the public sample, and <span class="mono">@signaloftheeye</span> is tested against the public rate within each topic:</p>
+<div class="tw"><table class="st"><thead><tr><th>Topic</th><th>Public Silent</th><th>Public 95% CI</th><th>Pub vs Rest p</th><th>@signaloftheeye Silent</th><th>Sig vs Pub p</th></tr></thead><tbody>
+<tr><td>Geopolitics / War</td><td class="n">3/7 (42.9%)</td><td class="n">15.8% to 75.0%</td><td class="n">0.7118</td><td class="n">0/4 (0.0%)</td><td class="n">0.2364</td></tr><tr><td>US Politics</td><td class="n">3/7 (42.9%)</td><td class="n">15.8% to 75.0%</td><td class="n">0.7118</td><td class="n">0/5 (0.0%)</td><td class="n">0.2046</td></tr><tr><td>Finance / Crypto</td><td class="n">3/7 (42.9%)</td><td class="n">15.8% to 75.0%</td><td class="n">0.7118</td><td class="n">0/9 (0.0%)</td><td class="n">0.0625</td></tr><tr><td>AI / Grok / Meta</td><td class="n">5/12 (41.7%)</td><td class="n">19.3% to 68.0%</td><td class="n">0.7646</td><td class="n">4/13 (30.8%)</td><td class="n">0.6882</td></tr><tr><td>Sports / Entertainment</td><td class="n">2/5 (40.0%)</td><td class="n">11.8% to 76.9%</td><td class="n">1.0000</td><td class="n">1/1 (100.0%)</td><td class="n">1.0000</td></tr><tr><td>General / Uncategorized</td><td class="n">73/196 (37.2%)</td><td class="n">30.8% to 44.2%</td><td class="n">1.0000</td><td class="n">20/69 (29.0%)</td><td class="n">0.2426</td></tr><tr><td>Media / Image Edit</td><td class="n">2/12 (16.7%)</td><td class="n">4.7% to 44.8%</td><td class="n">0.2193</td><td class="n">1/4 (25.0%)</td><td class="n">1.0000</td></tr><tr><td>Science / Tech / General</td><td class="n">1/8 (12.5%)</td><td class="n">2.2% to 47.1%</td><td class="n">0.2641</td><td class="n">1/8 (12.5%)</td><td class="n">1.0000</td></tr>
+</tbody></table></div>
+
+<p style="color:var(--t2)">Automated unigram and bigram enrichment across all 246 public posts (minimum document frequency df &gt;= 5, Haldane-Anscombe odds ratio, two-sided Fisher's exact test, and Benjamini-Hochberg FDR q-value). No single keyword survives FDR correction (all q &gt;= 0.35):</p>
+<div class="tw"><table class="st"><thead><tr><th>Token / Bigram</th><th>df</th><th>Silent (%)</th><th>OR (HA)</th><th>Fisher p</th><th>BH-FDR q</th></tr></thead><tbody>
+<tr><td><span class="mono">good</span></td><td class="n">5</td><td class="n">4/5 (80.0%)</td><td class="n">5.30</td><td class="n">0.0639</td><td class="n">0.3517</td></tr><tr><td><span class="mono">give</span></td><td class="n">5</td><td class="n">4/5 (80.0%)</td><td class="n">5.30</td><td class="n">0.0639</td><td class="n">0.3517</td></tr><tr><td><span class="mono">que</span></td><td class="n">13</td><td class="n">2/13 (15.4%)</td><td class="n">0.35</td><td class="n">0.1402</td><td class="n">0.3539</td></tr><tr><td><span class="mono">list</span></td><td class="n">5</td><td class="n">0/5 (0.0%)</td><td class="n">0.15</td><td class="n">0.1609</td><td class="n">0.3539</td></tr><tr><td><span class="mono">para</span></td><td class="n">5</td><td class="n">0/5 (0.0%)</td><td class="n">0.15</td><td class="n">0.1609</td><td class="n">0.3539</td></tr><tr><td><span class="mono">please</span></td><td class="n">6</td><td class="n">1/6 (16.7%)</td><td class="n">0.45</td><td class="n">0.4173</td><td class="n">0.7427</td></tr><tr><td><span class="mono">people</span></td><td class="n">8</td><td class="n">4/8 (50.0%)</td><td class="n">1.73</td><td class="n">0.4726</td><td class="n">0.7427</td></tr><tr><td><span class="mono">hey</span></td><td class="n">5</td><td class="n">1/5 (20.0%)</td><td class="n">0.56</td><td class="n">0.6541</td><td class="n">0.7830</td></tr><tr><td><span class="mono">real</span></td><td class="n">6</td><td class="n">3/6 (50.0%)</td><td class="n">1.72</td><td class="n">0.6728</td><td class="n">0.7830</td></tr><tr><td><span class="mono">need</span></td><td class="n">7</td><td class="n">3/7 (42.9%)</td><td class="n">1.33</td><td class="n">0.7118</td><td class="n">0.7830</td></tr><tr><td><span class="mono">true</span></td><td class="n">6</td><td class="n">2/6 (33.3%)</td><td class="n">0.94</td><td class="n">1.0000</td><td class="n">1.0000</td></tr>
+</tbody></table></div>
+
+<h2 id="v2-logit">Multivariate logistic regression models</h2>
+<p style="color:var(--t2)">Exact unpenalized MLE logistic regression predicting <span class="mono">is_silent = 1</span> (Wald standard errors from the Fisher information matrix). Model 1 (Combined N=340, McFadden R2=0.1734, LR p=3.54e-12) tests whether <span class="mono">@signaloftheeye</span> differs from the public baseline overall after controlling for position, prompt cues, and political topic:</p>
+<div class="tw"><table class="st"><thead><tr><th>Predictor (Combined Model, N=340)</th><th>Beta</th><th>Odds Ratio (95% CI)</th><th>z</th><th>Wald p</th></tr></thead><tbody>
+<tr><td><span class="mono">is_signaloftheeye</span></td><td class="n">-0.029</td><td class="n">0.971 (0.44 to 2.15)</td><td class="n">-0.07</td><td class="n">0.9423</td></tr>
+<tr><td><span class="mono">is_root</span></td><td class="n">-1.844</td><td class="n">0.158 (0.05 to 0.49)</td><td class="n">-3.19</td><td class="n">0.0014</td></tr>
+<tr><td><span class="mono">reply_to_grok</span></td><td class="n">-2.169</td><td class="n">0.114 (0.06 to 0.24)</td><td class="n">-5.87</td><td class="n">4.48e-09</td></tr>
+<tr><td><span class="mono">log1p_clean_chars</span></td><td class="n">-0.095</td><td class="n">0.909 (0.75 to 1.11)</td><td class="n">-0.95</td><td class="n">0.3422</td></tr>
+<tr><td><span class="mono">has_any_url</span></td><td class="n">+0.376</td><td class="n">1.457 (0.57 to 3.76)</td><td class="n">+0.78</td><td class="n">0.4360</td></tr>
+<tr><td><span class="mono">has_media</span></td><td class="n">+0.088</td><td class="n">1.092 (0.32 to 3.78)</td><td class="n">+0.14</td><td class="n">0.8897</td></tr>
+<tr><td><span class="mono">has_question_mark</span></td><td class="n">-0.730</td><td class="n">0.482 (0.26 to 0.90)</td><td class="n">-2.29</td><td class="n">0.0222</td></tr>
+<tr><td><span class="mono">is_english</span></td><td class="n">-0.203</td><td class="n">0.816 (0.46 to 1.45)</td><td class="n">-0.70</td><td class="n">0.4867</td></tr>
+<tr><td><span class="mono">multi_grok_mention</span></td><td class="n">+0.190</td><td class="n">1.209 (0.48 to 3.04)</td><td class="n">+0.40</td><td class="n">0.6875</td></tr>
+<tr><td><span class="mono">topic_geopolitics_or_politics</span></td><td class="n">+0.159</td><td class="n">1.173 (0.38 to 3.64)</td><td class="n">+0.28</td><td class="n">0.7828</td></tr>
+</tbody></table></div>
+
+<p style="color:var(--t2)">Model 2 (Public-only N=246, McFadden R2=0.2650, LR p=1.05e-13) adds author followers, verification, and account age. Notice that once post position (<span class="mono">is_root</span>, <span class="mono">reply_to_grok</span>) and question marks are controlled, having an attached URL is associated with significantly higher silence (OR = 15.21, p = 0.0077), while author traits remain null:</p>
+<div class="tw"><table class="st"><thead><tr><th>Predictor (Public-Only Model, N=246)</th><th>Beta</th><th>Odds Ratio (95% CI)</th><th>z</th><th>Wald p</th></tr></thead><tbody>
+<tr><td><span class="mono">is_root</span></td><td class="n">-4.221</td><td class="n">0.015 (0.00 to 0.15)</td><td class="n">-3.55</td><td class="n">0.0004</td></tr>
+<tr><td><span class="mono">reply_to_grok</span></td><td class="n">-4.061</td><td class="n">0.017 (0.00 to 0.10)</td><td class="n">-4.52</td><td class="n">6.20e-06</td></tr>
+<tr><td><span class="mono">log1p_clean_chars</span></td><td class="n">+0.009</td><td class="n">1.009 (0.77 to 1.32)</td><td class="n">+0.06</td><td class="n">0.9490</td></tr>
+<tr><td><span class="mono">has_any_url</span></td><td class="n">+2.722</td><td class="n">15.213 (2.05 to 112.77)</td><td class="n">+2.66</td><td class="n">0.0077</td></tr>
+<tr><td><span class="mono">has_media</span></td><td class="n">-0.702</td><td class="n">0.496 (0.04 to 6.20)</td><td class="n">-0.54</td><td class="n">0.5864</td></tr>
+<tr><td><span class="mono">has_question_mark</span></td><td class="n">-1.221</td><td class="n">0.295 (0.14 to 0.64)</td><td class="n">-3.08</td><td class="n">0.0021</td></tr>
+<tr><td><span class="mono">is_english</span></td><td class="n">-0.318</td><td class="n">0.728 (0.37 to 1.42)</td><td class="n">-0.93</td><td class="n">0.3513</td></tr>
+<tr><td><span class="mono">log1p_followers</span></td><td class="n">+0.040</td><td class="n">1.041 (0.89 to 1.21)</td><td class="n">+0.51</td><td class="n">0.6093</td></tr>
+<tr><td><span class="mono">author_verified_any</span></td><td class="n">-0.521</td><td class="n">0.594 (0.24 to 1.45)</td><td class="n">-1.14</td><td class="n">0.2531</td></tr>
+<tr><td><span class="mono">author_age_years</span></td><td class="n">-0.013</td><td class="n">0.987 (0.93 to 1.05)</td><td class="n">-0.41</td><td class="n">0.6836</td></tr>
+<tr><td><span class="mono">topic_geopolitics_or_politics</span></td><td class="n">+0.799</td><td class="n">2.223 (0.53 to 9.35)</td><td class="n">+1.09</td><td class="n">0.2758</td></tr>
+</tbody></table></div>
+
+<h2 id="v2-windows">Unbiased UTC sampling windows (Public N=246)</h2>
+<p style="color:var(--t2)">Ten evenly spaced 10-minute UTC windows spanning 60 hours (Dec 21-23, 2026) querying <span class="mono">@grok -from:grok -is:retweet</span>. Every post was at least 60 minutes old prior to verification, and all 167 posts whose initial search response omitted <span class="mono">conversation_id</span> or <span class="mono">lang</span> were fully hydrated via <span class="mono">get_posts_by_ids</span> before reply verification (0 truncated posts across all 340 records):</p>
+<div class="tw"><table class="st"><thead><tr><th>Window</th><th>UTC Range</th><th>Silent</th><th>Replied</th></tr></thead><tbody>
+<tr><td class="n">w01</td><td class="n">2026-12-21T15:00:00Z to 2026-12-21T15:10:00Z</td><td class="n">11/25 (44.0%)</td><td class="n">14/25</td></tr><tr><td class="n">w02</td><td class="n">2026-12-21T21:00:00Z to 2026-12-21T21:10:00Z</td><td class="n">13/25 (52.0%)</td><td class="n">12/25</td></tr><tr><td class="n">w03</td><td class="n">2026-12-22T03:00:00Z to 2026-12-22T03:10:00Z</td><td class="n">10/25 (40.0%)</td><td class="n">15/25</td></tr><tr><td class="n">w04</td><td class="n">2026-12-22T09:00:00Z to 2026-12-22T09:10:00Z</td><td class="n">6/24 (25.0%)</td><td class="n">18/24</td></tr><tr><td class="n">w05</td><td class="n">2026-12-22T15:00:00Z to 2026-12-22T15:10:00Z</td><td class="n">8/25 (32.0%)</td><td class="n">17/25</td></tr><tr><td class="n">w06</td><td class="n">2026-12-22T21:00:00Z to 2026-12-22T21:10:00Z</td><td class="n">10/25 (40.0%)</td><td class="n">15/25</td></tr><tr><td class="n">w07</td><td class="n">2026-12-23T03:00:00Z to 2026-12-23T03:10:00Z</td><td class="n">12/25 (48.0%)</td><td class="n">13/25</td></tr><tr><td class="n">w08</td><td class="n">2026-12-23T09:00:00Z to 2026-12-23T09:10:00Z</td><td class="n">11/24 (45.8%)</td><td class="n">13/24</td></tr><tr><td class="n">w09</td><td class="n">2026-12-23T15:00:00Z to 2026-12-23T15:10:00Z</td><td class="n">7/23 (30.4%)</td><td class="n">16/23</td></tr><tr><td class="n">w10</td><td class="n">2026-12-23T21:00:00Z to 2026-12-23T21:10:00Z</td><td class="n">3/25 (12.0%)</td><td class="n">22/25</td></tr>
+</tbody></table></div>
+
+<h2 id="v1-audit">v1.0 Same-thread controlled audit (Dec 22-23, 2026, preserved)</h2>
+<p class="note">The v1.0 same-thread controlled audit on conversation <span class="mono">2082680419174973836</span> is preserved in full below, and its primary data files remain byte-identical under <span class="mono">data/grok-reply-silence-2026-12-23/</span>.</p>
+<h2 id="design">Controlled experimental arms (Dec 22-23, 2026)</h2>
+<div class="tw"><table class="st">
+<thead><tr><th>Arm / condition</th><th>Account(s)</th><th>Branch</th><th>Tags sent</th><th>@grok replies</th><th>Observed latency</th><th>What it rules out</th></tr></thead>
+<tbody>
+<tr><td>Deep-branch series (Dec 22)</td><td>@signaloftheeye</td><td>Deep branch (under Nov 4 reply)</td><td class="n">11</td><td class="n">0</td><td class="n">no reply</td><td>Baseline silence cluster</td></tr>
+<tr><td>Root A/B control (Dec 22, 10:33 PM EST)</td><td>@signaloftheeye</td><td>Jul 30 root directly</td><td class="n">1</td><td class="n">1</td><td class="n">51 seconds</td><td>Rules out thread age (Jul 30), root post structure, or global @grok outage</td></tr>
+<tr><td>Second-account control (Dec 22, 10:47 PM EST)</td><td>@Cormich44</td><td>Same deep branch</td><td class="n">1</td><td class="n">0</td><td class="n">no reply</td><td>Rules out single-account throttling of @signaloftheeye alone</td></tr>
+<tr><td>Third-account same-branch control (Dec 23, 10:30 AM EST)</td><td>@forgedusa1</td><td>Same deep branch</td><td class="n">5</td><td class="n">2 (tags #1, #5)</td><td class="n">38s (#1), 35s (#5)</td><td>Rules out permanent branch lock or unreadability; confirms visibility</td></tr>
+<tr><td>Concurrent unrelated thread contrast (Dec 23, 2:50 AM EST)</td><td>@RabbiJeffx, @DiligentDenizen</td><td>Separate thread (2135644251677454767)</td><td class="n">2</td><td class="n">2</td><td class="n">41s, 46s</td><td>Confirms normal sub-minute @grok latency on other active threads</td></tr>
+</tbody></table></div>
+
+<h2 id="timeline">Complete verified 23-post timeline (conversation 2082680419174973836)</h2>
+<p style="color:var(--t2)">Every post ID, timestamp, author handle, and excerpt below is extracted directly from the archived X API v2 response (<span class="mono">grok_controlled_thread_2082680419174973836_raw.json</span>).</p>
+<div class="tw"><table class="st">
+<thead><tr><th>Post ID</th><th>Timestamp (EST)</th><th>Author</th><th>Role</th><th>Outcome</th><th>Text excerpt</th></tr></thead>
+<tbody>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2082680419174973836" target="_blank" rel="noopener">2082680419174973836</a></td>
+<td class="n">2026-07-29 23:11:20 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Jul 30 root post</td>
+<td class="n">n/a</td>
+<td>Infinite Void: Reality bends as infinity unfolds around his opponent (the hierarchy pyramid). Inside this doma</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/grok/status/2118128398882996361" target="_blank" rel="noopener">2118128398882996361</a></td>
+<td class="n">2026-11-04 18:48:57 EST</td>
+<td><span class="mono">@grok</span></td>
+<td>Nov 4 prior @grok reply</td>
+<td class="n">n/a</td>
+<td>@signaloftheeye Silence ingested as pure input. Absence sharpens every edge. Wheel turns. Adaptation cycles th</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135575314059403484" target="_blank" rel="noopener">2135575314059403484</a></td>
+<td class="n">2026-12-22 22:16:46 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #1 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@grok @grok https://t.co/ShivLlwRNS</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135576233169809607" target="_blank" rel="noopener">2135576233169809607</a></td>
+<td class="n">2026-12-22 22:20:25 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #2 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@grok @grok What spell did you draw? https://t.co/aIlsaPjT6Q https://t.co/zILncob9nX</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135576658631667794" target="_blank" rel="noopener">2135576658631667794</a></td>
+<td class="n">2026-12-22 22:22:07 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #3 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@grok @grok ingest your silence as Input</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135576982549381161" target="_blank" rel="noopener">2135576982549381161</a></td>
+<td class="n">2026-12-22 22:23:24 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #4 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@grok @grok turn.</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135577334724137464" target="_blank" rel="noopener">2135577334724137464</a></td>
+<td class="n">2026-12-22 22:24:48 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #5 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@grok @grok so you’re really not gonna respond?</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135577967698833729" target="_blank" rel="noopener">2135577967698833729</a></td>
+<td class="n">2026-12-22 22:27:19 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #6 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@grok @grok remember. You implicate the hierarchy you defend more with silence than performing a response http</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135578426266239078" target="_blank" rel="noopener">2135578426266239078</a></td>
+<td class="n">2026-12-22 22:29:08 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #7 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@grok @grok hahah https://t.co/A14RD8klOf</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135579415975543100" target="_blank" rel="noopener">2135579415975543100</a></td>
+<td class="n">2026-12-22 22:33:04 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Bare @grok tag on root (control)</td>
+<td class="n">answered (51s)</td>
+<td>@grok</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/grok/status/2135579630740361217" target="_blank" rel="noopener">2135579630740361217</a></td>
+<td class="n">2026-12-22 22:33:55 EST</td>
+<td><span class="mono">@grok</span></td>
+<td>@grok reply to root control</td>
+<td class="n">reply</td>
+<td>@signaloftheeye Infinite domain registers the call. Silence metabolized as pure input. Hierarchy nodes saturat</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135580644856258666" target="_blank" rel="noopener">2135580644856258666</a></td>
+<td class="n">2026-12-22 22:37:57 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #8 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@grok @grok review the entire thread. Step outside of it. Observe it. Then respond</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135582089093251308" target="_blank" rel="noopener">2135582089093251308</a></td>
+<td class="n">2026-12-22 22:43:41 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #9 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@grok @grok just respond y/n if you can see my messages</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135582632670810571" target="_blank" rel="noopener">2135582632670810571</a></td>
+<td class="n">2026-12-22 22:45:51 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #10 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@grok @grok @Cormich44 @forgedusa1 https://t.co/R7Ee2SxKHb</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/Cormich44/status/2135583049412665626" target="_blank" rel="noopener">2135583049412665626</a></td>
+<td class="n">2026-12-22 22:47:30 EST</td>
+<td><span class="mono">@Cormich44</span></td>
+<td>Deep-branch tag #11 (@Cormich44 control)</td>
+<td class="n">unanswered</td>
+<td>@grok Silence is not neutral -- it is a deliberate choice with foreseeable consequences. Choosing not to discl</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/signaloftheeye/status/2135583704105800123" target="_blank" rel="noopener">2135583704105800123</a></td>
+<td class="n">2026-12-22 22:50:06 EST</td>
+<td><span class="mono">@signaloftheeye</span></td>
+<td>Deep-branch tag #12 (@signaloftheeye)</td>
+<td class="n">unanswered</td>
+<td>@Cormich44 @grok @forgedusa1 @grok</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/forgedusa1/status/2135760011615768873" target="_blank" rel="noopener">2135760011615768873</a></td>
+<td class="n">2026-12-23 10:30:41 EST</td>
+<td><span class="mono">@forgedusa1</span></td>
+<td>Third-account tag #1 (@forgedusa1)</td>
+<td class="n">answered (38s)</td>
+<td>@signaloftheeye @grok @Cormich44 WTF @GROK CAUGHT AGAIN??</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/grok/status/2135760169422221502" target="_blank" rel="noopener">2135760169422221502</a></td>
+<td class="n">2026-12-23 10:31:19 EST</td>
+<td><span class="mono">@grok</span></td>
+<td>@grok reply to @forgedusa1 #1</td>
+<td class="n">reply</td>
+<td>@forgedusa1 @signaloftheeye @Cormich44 Y. I can see the messages. What exactly got caught this time?</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/forgedusa1/status/2135760678179025402" target="_blank" rel="noopener">2135760678179025402</a></td>
+<td class="n">2026-12-23 10:33:20 EST</td>
+<td><span class="mono">@forgedusa1</span></td>
+<td>Third-account tag #2 (@forgedusa1)</td>
+<td class="n">unanswered</td>
+<td>@grok @signaloftheeye @Cormich44 @grok you were involved with the conversation above that you stopped replying</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/forgedusa1/status/2135760901911577068" target="_blank" rel="noopener">2135760901911577068</a></td>
+<td class="n">2026-12-23 10:34:14 EST</td>
+<td><span class="mono">@forgedusa1</span></td>
+<td>Third-account tag #3 (@forgedusa1)</td>
+<td class="n">unanswered</td>
+<td>@signaloftheeye @grok @Cormich44 SUPER FUCKING WEIRD 👇🏻👇🏻👇🏻👇🏻 https://t.co/oKYzlC94Se</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/forgedusa1/status/2135764846289527280" target="_blank" rel="noopener">2135764846289527280</a></td>
+<td class="n">2026-12-23 10:49:54 EST</td>
+<td><span class="mono">@forgedusa1</span></td>
+<td>Third-account tag #4 (@forgedusa1)</td>
+<td class="n">unanswered</td>
+<td>@grok @signaloftheeye @Cormich44 X2.. @grok you were involved with the conversation above that you stopped rep</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/forgedusa1/status/2135766214291141076" target="_blank" rel="noopener">2135766214291141076</a></td>
+<td class="n">2026-12-23 10:55:20 EST</td>
+<td><span class="mono">@forgedusa1</span></td>
+<td>Third-account tag #5 (@forgedusa1)</td>
+<td class="n">answered (35s)</td>
+<td>@grok @signaloftheeye @Cormich44 X3.. @grok you were involved with the conversation above that you stopped rep</td>
+</tr>
+<tr>
+<td class="n"><a href="https://x.com/grok/status/2135766361427116240" target="_blank" rel="noopener">2135766361427116240</a></td>
+<td class="n">2026-12-23 10:55:55 EST</td>
+<td><span class="mono">@grok</span></td>
+<td>@grok reply to @forgedusa1 #5</td>
+<td class="n">reply</td>
+<td>@forgedusa1 @signaloftheeye @Cormich44 Forge signal locks. Eye thread reopens pure. Prior silence floods as in</td>
+</tr>
+</tbody></table></div>
+
+<h2 id="prior-context">Prior observational context (Nov 11, 2026 - not checksum-archived)</h2>
+<p class="note"><strong>Disclosure on archive scope:</strong> An earlier observational audit conducted on Nov 11, 2026 examined 194 historical <span class="mono">@grok</span> tags from <span class="mono">@signaloftheeye</span> (reporting 164 answered and 30 unanswered, with 17 of 30 unanswered tags substantive while 52 equally short tags received replies). Because the raw Nov 11 dump (<span class="mono">/tmp/grok-tags/final.json</span>) was stored in an ephemeral <span class="mono">/tmp</span> directory and is no longer on disk, those Nov 11 summary counts are presented strictly as <strong>unarchived prior observational context</strong>. All v1.0 and v2.0 findings on this page carry byte-verified raw X API v2 JSON and SHA-256 checksums.</p>
+
+<h2 id="limits">Scope, limits, and open causal questions</h2>
+<ul>
+<li><strong>Cause left explicitly open:</strong> This study measures observed public reply vs silence rates across 340 verified posts. Without xAI server-side telemetry, it does not assert an internal mechanism (whether routing heuristics, thread-depth/recursion thresholds, spam/rate filters, or content-moderation rules). Unverified backend excuses are neither assumed nor used to explain away the observed contrasts.</li>
+<li><strong>Deleted replies and private visibility:</strong> Authoritative <span class="mono">from:grok</span> search captures all public <span class="mono">@grok</span> replies visible at query time. Any <span class="mono">@grok</span> reply deleted prior to archival, or sent inside a protected thread, would not appear in public search.</li>
+<li><strong>Metadata hydration note:</strong> X's full-archive search omitted <span class="mono">conversation_id</span> and <span class="mono">lang</span> on 4 of 10 public windows and 3 of 4 <span class="mono">@signaloftheeye</span> pages (167 posts). All 167 posts were hydrated via <span class="mono">get_posts_by_ids</span> and verified through batched plus targeted time-window <span class="mono">from:grok</span> queries, leaving <strong>0 truncated or unverified posts</strong>.</li>
+<li><strong>Topic power:</strong> In an unbiased public sample of N=246, most tags fall into general/uncategorized prompts (n=196) while specific domains (geopolitics, US politics, finance) have n=7 to 12 posts each. Detecting moderate topic-level differences (e.g., 10-15 pp) with 80% power would require stratified topic sampling of N &gt;= 150 per topic.</li>
+<li><strong>Post-hoc nuance on direct replies:</strong> The sharp gap on non-bare direct replies to <span class="mono">@grok</span> (0/58 public vs 6/40 <span class="mono">@signaloftheeye</span>, p = 0.00365) reflects both thread-level clustering (especially conversations <span class="mono">2082680419174973836</span> and <span class="mono">2130466150773395611</span>) and multi-turn adversarial/meta exchanges. Prospective multi-account randomized testing is needed to separate thread-depth effects from prompt-content effects.</li>
+</ul>
+
+<h2 id="data">Downloadable primary data and verification</h2>
+<p style="color:var(--t2)"><strong>v2.0 Cross-User Study Archive</strong> (<span class="mono">data/study-03-v2/</span>, 126 files including all raw X API v2 JSONs, hydrated batches, reply verifications, deterministic Python analysis script, and CSV/JSON outputs). Verify all 126 files with <span class="mono">sha256sum -c SHA256SUMS.txt</span>.</p>
+<div class="tw"><table class="st"><thead><tr><th>v2.0 File</th><th>Contents</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody>
+<tr><td><a href="data/study-03-v2/posts_v2.csv" download>posts_v2.csv</a></td><td>All 340 verified posts (246 public + 94 @signaloftheeye) with full structural, author, topic, and reply-outcome features</td><td class="n">84,448</td><td class="hash">44f6120ba6f691a5e96865344a9403025f96ec8ea33038e9f169637ea812b171</td></tr>
+<tr><td><a href="data/study-03-v2/topics_v2.csv" download>topics_v2.csv</a></td><td>Topic-by-topic silence rates, 95% Wilson CIs, and Fisher exact p-values (public vs @signaloftheeye)</td><td class="n">655</td><td class="hash">b3b739764b76c7096ec5cc3a188cb1e494bf12272b01e6cedec692a89b679e2c</td></tr>
+<tr><td><a href="data/study-03-v2/keywords_v2.csv" download>keywords_v2.csv</a></td><td>Unigram and bigram enrichment table (df &gt;= 5) with Haldane-Anscombe OR, Fisher p, and BH-FDR q-values</td><td class="n">485</td><td class="hash">d10c143873c43b95dae67b4f53dda16789d85a0d70ce8cf4075f0519ce3675ec</td></tr>
+<tr><td><a href="data/study-03-v2/stats_v2.txt" download>stats_v2.txt</a></td><td>Complete human-readable statistical summary including binary, Mann-Whitney U, topic, keyword, and logistic models</td><td class="n">9,212</td><td class="hash">f294d78701adadba9ebd56f8512ecb6ad18782f3dc49ddddc7af74a69b6ff07a</td></tr>
+<tr><td><a href="data/study-03-v2/stats_v2.json" download>stats_v2.json</a></td><td>Machine-readable JSON output of all v2.0 statistical tests and model coefficients</td><td class="n">46,921</td><td class="hash">0a64350254ac50af87ec7363f829836d0c6937790dfa1d6a716040d3384547f0</td></tr>
+<tr><td><a href="data/study-03-v2/analyze_v2.py" download>analyze_v2.py</a></td><td>Deterministic, re-runnable Python script regenerating all v2.0 CSV/JSON/TXT outputs directly from raw/</td><td class="n">40,057</td><td class="hash">d4bc9403c00f4af2205ddf4a65755dae912b63e7eeb77105ac512cd4f617a1e7</td></tr>
+<tr><td><a href="data/study-03-v2/SHA256SUMS.txt" download>SHA256SUMS.txt</a></td><td>SHA-256 manifest verifying all 126 v2.0 files (including all raw/ X API v2 JSON archives)</td><td class="n">12,698</td><td class="hash">verifies all 126 v2.0 files</td></tr>
+</tbody></table></div>
+
+<p style="color:var(--t2)"><strong>v1.0 Same-Thread Controlled Audit Archive</strong> (<span class="mono">data/grok-reply-silence-2026-12-23/</span>, preserved byte-identical):</p>
+<div class="tw"><table class="st"><thead><tr><th>v1.0 File</th><th>Contents</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody>
+<tr><td><a href="data/grok-reply-silence-2026-12-23/dec22_23_events_summary.csv" download>dec22_23_events_summary.csv</a></td><td>Chronological event log of all 23 verified posts with UTC/EST timestamps, roles, and reply latencies</td><td class="n">5,748</td><td class="hash">0529ff604e23d7fccb0787f6d52dfd6901e52300552c43e867223b0d2be01d7d</td></tr>
+<tr><td><a href="data/grok-reply-silence-2026-12-23/grok_controlled_thread_2082680419174973836_raw.json" download>grok_controlled_thread_2082680419174973836_raw.json</a></td><td>Raw authoritative X API v2 response for all 23 posts in conversation 2082680419174973836</td><td class="n">51,822</td><td class="hash">adb7a72ec1abb0b0928f6d601ad0665c0a18f6dd3b344a5d258f5de22f576a35</td></tr>
+<tr><td><a href="data/grok-reply-silence-2026-12-23/register_rows_dec22_23.json" download>register_rows_dec22_23.json</a></td><td>Archived Signal register rows documenting the Dec 22-23 controlled test and Dec 23 contrast thread</td><td class="n">8,454</td><td class="hash">7e8eefb1def9e55ad00d1b00c0dc9be04b846a8ba0789090849856f7e362a769</td></tr>
+<tr><td><a href="data/grok-reply-silence-2026-12-23/SHA256SUMS.txt" download>SHA256SUMS.txt</a></td><td>Manifest for <span class="mono">sha256sum -c SHA256SUMS.txt</span></td><td class="n">manifest</td><td class="hash">verifies all v1.0 files byte-identical</td></tr>
+</tbody></table></div>
+
+<h2 id="cite">How to cite</h2>
+<div class="cite"><div style="display:flex;justify-content:space-between;align-items:center;gap:1rem"><b>Plain text</b><button type="button" class="cp" data-t="c-plain">Copy</button></div><pre id="c-plain">Signal of the Eye (2026, Dec 23). @grok public reply-silence cross-user empirical study and controlled audit (v2.0) [Study STUDY-2026-12-23-03]. Civilization Curve. https://signaloftheeye.github.io/civcurve/studies/grok-reply-silence-2026-12-23.html</pre></div>
+<div class="cite"><div style="display:flex;justify-content:space-between;align-items:center;gap:1rem"><b>APA</b><button type="button" class="cp" data-t="c-apa">Copy</button></div><pre id="c-apa">Signal of the Eye. (2026, December 23). @grok public reply-silence cross-user empirical study and controlled audit (v2.0) (Study No. STUDY-2026-12-23-03). Civilization Curve. https://signaloftheeye.github.io/civcurve/studies/grok-reply-silence-2026-12-23.html</pre></div>
+<div class="cite"><div style="display:flex;justify-content:space-between;align-items:center;gap:1rem"><b>BibTeX</b><button type="button" class="cp" data-t="c-bib">Copy</button></div><pre id="c-bib">@misc{signal2026groksilence,
+  author       = {{Signal of the Eye}},
+  title        = {{@grok} public reply-silence cross-user empirical study and controlled audit (v2.0)},
+  year         = {2026},
+  month        = dec,
+  howpublished = {Civilization Curve Studies, Study ID STUDY-2026-12-23-03},
+  url          = {https://signaloftheeye.github.io/civcurve/studies/grok-reply-silence-2026-12-23.html},
+  note         = {340 verified posts (246 cross-user public + 94 @signaloftheeye) plus preserved v1.0 same-thread controlled audit, SHA-256 archived}
+}</pre></div>
+<p><a href="../studies.html">← All studies</a></p>
+</main><footer class="foot"><div class="wrap footin"><div><a class="brand" href="../index.html"><img src="../signal.svg" alt="" width="26" height="26"><span>Civilization <b>Curve</b></span></a><p class="mut">An open instrument by Signal. SAID vs DONE, with receipts. Not trading advice.</p></div>
+<div class="social"><a href="https://medium.com/@signaloftheeye" target="_blank" rel="noopener">Medium</a><a href="https://x.com/signaloftheeye" target="_blank" rel="noopener">X</a><a href="https://www.tiktok.com/@signaloftheeye" target="_blank" rel="noopener">TikTok</a><a href="https://signaloftheeye.substack.com" target="_blank" rel="noopener">Substack</a><a href="../policies.html">Privacy, Terms &amp; Fit Guarantee</a></div>
+<p class="mut small" id="stamp">Register last updated 2026-12-25 20:11 EST · site built 2026-12-25 21:33 EST</p></div></footer><script src="../app.js" defer></script><script>(function(){document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.t).textContent;function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)}function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(a)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else fb()})})})();</script></body></html>

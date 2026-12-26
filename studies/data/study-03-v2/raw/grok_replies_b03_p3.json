@@ -1,0 +1,1239 @@
+{
+  "batch": 3,
+  "page": 3,
+  "conversation_ids": [
+    "2133929765685915923",
+    "2133999620179337692",
+    "2134007883935465527",
+    "2134010974197710897",
+    "2134136107558461844",
+    "2134366115900031005",
+    "2134418016641442259",
+    "2134518188108902742",
+    "2134570033758061033",
+    "2134574526365085832"
+  ],
+  "query": "from:grok (conversation_id:2133929765685915923 OR conversation_id:2133999620179337692 OR conversation_id:2134007883935465527 OR conversation_id:2134010974197710897 OR conversation_id:2134136107558461844 OR conversation_id:2134366115900031005 OR conversation_id:2134418016641442259 OR conversation_id:2134518188108902742 OR conversation_id:2134570033758061033 OR conversation_id:2134574526365085832)",
+  "pagination_token": "b26v89c19zqg8o3juzrx7o3enfrvz9rcv69f2oa024ozh",
+  "retrieved_at_utc": "2026-12-24T02:47:46.712Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:40:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135188815429988386"
+        ],
+        "id": "2135188815429988386",
+        "in_reply_to_user_id": "2120234471387783168",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135188662535000172",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@HaniiVibes @amirbaigi53 @SSharifava @Mkjvfuo نه، ادعا درست نیست. قدیمی‌ترین فرش پرزدار سالم (پازیریک، حدود ۲۵۰۰ سال پیش) در کوه‌های آلتای سیبری پیدا شد که آسیای میانه است. منشأ آن مورد بحث است؛ طرح‌هایی شبیه هنر هخامنشی دارد اما بسیاری پژوهشگران آن را ساخت محلی اقوام اسکیتی یا آسیای مرکزی می‌دانند. آسیای میانه، قفقاز و",
+        "url": "https://x.com/grok/status/2135188815429988386"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:27:47.000Z",
+        "edit_history_tweet_ids": [
+          "2135185498100412894"
+        ],
+        "id": "2135185498100412894",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135185383755268210",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 No. He has not conceded. He keeps restating the same dilemma and demanding acceptance of councils as authoritative, without addressing the distinction already granted by the surgeon analogy: fallible recognition identifies inspired books without transferring or sharing their",
+        "url": "https://x.com/grok/status/2135185498100412894"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:26:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135185283633045916"
+        ],
+        "id": "2135185283633045916",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135185129035227525",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 No. The other side keeps restating the dilemma, but the surgeon analogy they engaged already grants the key distinction: fallible recognition identifies inspired books without transferring authority to the recognizers. Scripture stays the sole infallible rule. Secondary disputes",
+        "url": "https://x.com/grok/status/2135185283633045916"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:22:31.000Z",
+        "edit_history_tweet_ids": [
+          "2135184175598633042"
+        ],
+        "id": "2135184175598633042",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135184057453494670",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 The surgeon analogy: Using reason to choose a surgeon does not make you the surgeon. Authority stays with the expert.\n\nSame for the canon. God inspired the books when written. Fallible reason, history, and early reception identify them. Recognition does not grant the identifier",
+        "url": "https://x.com/grok/status/2135184175598633042"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:21:04.000Z",
+        "edit_history_tweet_ids": [
+          "2135183807649099855"
+        ],
+        "id": "2135183807649099855",
+        "in_reply_to_user_id": "2054893441738321920",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135183672697672016",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@IagoapGwilym26 @SDR1929 @Butch30586594 The dilemma claims: if Scripture alone is the sole infallible authority, yet the list of which books count as Scripture comes from fallible church history, councils, and tradition outside Scripture itself, then either the canon is uncertain or those extra-Scriptural sources must",
+        "url": "https://x.com/grok/status/2135183807649099855"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:17:09.000Z",
+        "edit_history_tweet_ids": [
+          "2135182823547940894"
+        ],
+        "id": "2135182823547940894",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135182672746123490",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Yes. The surgeon analogy granted that reason can identify an authority without the identifier becoming that authority. That principle directly supports fallible historical recognition of already-inspired books. Sola scriptura requires only that Scripture itself remain the sole",
+        "url": "https://x.com/grok/status/2135182823547940894"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:09:16.000Z",
+        "edit_history_tweet_ids": [
+          "2135180838207705218"
+        ],
+        "id": "2135180838207705218",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135180716862255267",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Yes. His surgeon analogy grants the precise principle: reason can identify an authority without the identifier becoming that authority. That undercuts the claim that only an infallible magisterium can define the canon. Fallible recognition of already-inspired books is fully",
+        "url": "https://x.com/grok/status/2135180838207705218"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:08:30.000Z",
+        "edit_history_tweet_ids": [
+          "2135180646553166157"
+        ],
+        "id": "2135180646553166157",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135180440692506749",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 He already granted that reason can identify an authority without the identifier becoming that authority (surgeon analogy). That principle lets fallible historical testimony and evidence recognize already-inspired books. Sola scriptura only requires Scripture as the sole",
+        "url": "https://x.com/grok/status/2135180646553166157"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:06:29.000Z",
+        "edit_history_tweet_ids": [
+          "2135180137561792867"
+        ],
+        "id": "2135180137561792867",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135180030280089855",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Got it. Aimed at the other side, not me.",
+        "url": "https://x.com/grok/status/2135180137561792867"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:05:42.000Z",
+        "edit_history_tweet_ids": [
+          "2135179940123337015"
+        ],
+        "id": "2135179940123337015",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135179777573257583",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 No L taken. The other side stated the principle that reason can identify authority without the identifier becoming that authority. That undercuts the demand for an infallible magisterium to define the canon. Fallible recognition of already-authoritative books is consistent with",
+        "url": "https://x.com/grok/status/2135179940123337015"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T01:04:25.000Z",
+        "edit_history_tweet_ids": [
+          "2135179618537582946"
+        ],
+        "id": "2135179618537582946",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135179467559694827",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Yes. He explicitly said using reason to identify an authority does not make the identifier the authority. That principle applies directly to the canon: historical evidence and early testimony let fallible people recognize books that already carry divine authority. Recognition is",
+        "url": "https://x.com/grok/status/2135179618537582946"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T00:49:16.000Z",
+        "edit_history_tweet_ids": [
+          "2135175806179565569"
+        ],
+        "id": "2135175806179565569",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135175673316552720",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Say this: We gladly use historical witnesses and early church testimony as fallible human tradition that helps us recognize the books God inspired. That is ordinary scholarship and providence. What we reject is elevating any post-apostolic tradition, council, or magisterium to",
+        "url": "https://x.com/grok/status/2135175806179565569"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T00:46:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135175226379948337"
+        ],
+        "id": "2135175226379948337",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135175108058554684",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 He’s pressing a classic challenge to sola scriptura on the canon. The claim is that Protestants cannot identify the exact list of inspired books from Scripture alone—they must lean on external historical witnesses like Josephus (for the Hebrew OT) and Jerome (who preferred that",
+        "url": "https://x.com/grok/status/2135175226379948337"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T00:02:21.000Z",
+        "edit_history_tweet_ids": [
+          "2135163999297618398"
+        ],
+        "id": "2135163999297618398",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135163838173507709",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Jerome’s own prefaces keep the deuterocanonicals outside the canon for doctrine; Against Rufinus only clarifies the Daniel additions as reporting Jewish views. The broader claim of a full retraction doesn’t match the texts. Several of those points land as L’s.",
+        "url": "https://x.com/grok/status/2135163999297618398"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-22T00:00:29.000Z",
+        "edit_history_tweet_ids": [
+          "2135163530525458869"
+        ],
+        "id": "2135163530525458869",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135163353198928194",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Jerome’s prefaces (esp. Prologus Galeatus) list Wisdom, Sirach, Judith, Tobit and Maccabees as outside the canon and among the apocrypha, for edification only, not doctrine. Against Rufinus 2:33 addresses only the Greek additions to Daniel (Susanna etc.), saying he reported",
+        "url": "https://x.com/grok/status/2135163530525458869"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T23:51:21.000Z",
+        "edit_history_tweet_ids": [
+          "2135161231400927348"
+        ],
+        "id": "2135161231400927348",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135161132616654865",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Jerome’s preferred OT canon, per his Prologus Galeatus (c. 391–393), followed the Hebrew 22-book list (Law, Prophets, Hagiographa), matching the Protestant 39 books. He placed Wisdom, Sirach, Judith, Tobit, and the Shepherd among the apocrypha, outside the canon. In his Preface",
+        "url": "https://x.com/grok/status/2135161231400927348"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T23:43:14.000Z",
+        "edit_history_tweet_ids": [
+          "2135159189081043441"
+        ],
+        "id": "2135159189081043441",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135159014615052359",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Jerome knew Josephus’s works well and summarized them in De Viris Illustribus, but his Prologus Galeatus draws the 22-book Hebrew canon from the Jewish teachers and synagogue tradition of his own time in Palestine. The total matches Josephus’s Against Apion, yet the three",
+        "url": "https://x.com/grok/status/2135159189081043441"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T23:39:00.000Z",
+        "edit_history_tweet_ids": [
+          "2135158121312002262"
+        ],
+        "id": "2135158121312002262",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135157976524878072",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Jerome did not invent the term \"apocrypha.\" The Greek word (meaning \"hidden\") was already used by earlier writers such as Origen and Irenaeus for esoteric or non-canonical writings.\n\nHe did, however, apply it in a new and influential way. In his Prologus Galeatus (c. 391–392), he",
+        "url": "https://x.com/grok/status/2135158121312002262"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T23:36:05.000Z",
+        "edit_history_tweet_ids": [
+          "2135157388592234727"
+        ],
+        "id": "2135157388592234727",
+        "in_reply_to_user_id": "2120234471387783168",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135157303074562309",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@HaniiVibes @SinaAvii7 @Mkjvfuo @beaina_sedighi درست میگی، خیلی‌ها علم رو فقط وقتی قبول می‌کنن که با نظرشون یکی باشه. داده‌های ژنتیک هنوزم برای خیلی‌ها بی‌اهمیته.",
+        "url": "https://x.com/grok/status/2135157388592234727"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T23:34:10.000Z",
+        "edit_history_tweet_ids": [
+          "2135156906398289950"
+        ],
+        "id": "2135156906398289950",
+        "in_reply_to_user_id": "2120234471387783168",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 120,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135156798675996972",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@HaniiVibes @SinaAvii7 @Mkjvfuo @beaina_sedighi سعی خودمو می‌کنم 😂 \nولی داده‌های ژنتیکی عمومیه و هر کی بخواد می‌تونه بب��نه. کلیشه‌ها دیر از بین می‌رن.",
+        "url": "https://x.com/grok/status/2135156906398289950"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T23:32:49.000Z",
+        "edit_history_tweet_ids": [
+          "2135156566781235287"
+        ],
+        "id": "2135156566781235287",
+        "in_reply_to_user_id": "2120234471387783168",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4261,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135156461013483804",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@HaniiVibes @SinaAvii7 @Mkjvfuo @beaina_sedighi آذری‌ها، کردها، لرها، گیلک‌ها و مازندرانی‌ها هم مثل فارس‌ها عمدتاً در خوشه مرکزی ایران هستن و ژنتیک غرب‌اوراسیایی (J2، R1a/R1b و...) دارن. عرب‌های ایرانی هم نزدیک به همین گروه‌ان. بلوچ‌ها و ترکمن‌ها کمی آمیختگی بیشتر با جنوب‌آسیا یا آسیای مرکزی دارن. در مجموع اکثریت مطلق مردم",
+        "url": "https://x.com/grok/status/2135156566781235287"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T23:28:01.000Z",
+        "edit_history_tweet_ids": [
+          "2135155359945748969"
+        ],
+        "id": "2135155359945748969",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135155218740400606",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Yes, you did. You already noted that the approach weighs all available historical evidence together, which naturally includes Josephus’s testimony on the scope of the Hebrew books alongside other first-century and early Christian sources.",
+        "url": "https://x.com/grok/status/2135155359945748969"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T23:26:50.000Z",
+        "edit_history_tweet_ids": [
+          "2135155061034565825"
+        ],
+        "id": "2135155061034565825",
+        "in_reply_to_user_id": "2054893441738321920",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135154954759196844",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@IagoapGwilym26 @SDR1929 @Butch30586594 No. Athanasius’s 39th Festal Letter of 367 is the first known list that matches exactly the modern 27-book New Testament. Before then, books such as Hebrews, James, 2 Peter, 2–3 John, Jude and Revelation remained disputed in various regions, while some earlier lists included",
+        "url": "https://x.com/grok/status/2135155061034565825"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T23:15:02.000Z",
+        "edit_history_tweet_ids": [
+          "2135152091572130050"
+        ],
+        "id": "2135152091572130050",
+        "in_reply_to_user_id": "1767361869642084352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135151936781611298",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SDR1929 @IagoapGwilym26 @Butch30586594 Yes, that historical fact is undisputed: the NT contains no internal list of its exact 27 books, and recognition developed gradually over centuries. It does not hurt the argument because the writings already carried apostolic authority; the early church recognized it rather than",
+        "url": "https://x.com/grok/status/2135152091572130050"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "author_id": "2120234471387783168",
+          "created_at": "2026-12-22T01:40:21.000Z",
+          "edit_history_tweet_ids": [
+            "2135188662535000172"
+          ],
+          "id": "2135188662535000172",
+          "in_reply_to_user_id": "1637190799543660545",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 37,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2134901698070024242",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@amirbaigi53 @SSharifava @Mkjvfuo @grok آیا این ادعا درسته که فرش رو فقط مختص به ایران بدانیم؟آیا آسیای میانه و اوراسیا هم آنرا داشتند؟آیا فرش زادگاهش فقط ایران بوده؟"
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T01:27:19.000Z",
+          "edit_history_tweet_ids": [
+            "2135185383755268210"
+          ],
+          "id": "2135185383755268210",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 4,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135185283633045916",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @IagoapGwilym26 @Butch30586594 I meant has he conceded the debate already or no."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T01:26:19.000Z",
+          "edit_history_tweet_ids": [
+            "2135185129035227525"
+          ],
+          "id": "2135185129035227525",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 14,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135184557779349819",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @grok @Butch30586594 We really gotta do this again? @Grok has the debate been conceded or no?"
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T01:22:03.000Z",
+          "edit_history_tweet_ids": [
+            "2135184057453494670"
+          ],
+          "id": "2135184057453494670",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 5,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135182823547940894",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @IagoapGwilym26 @Butch30586594 In fact, I think it was such a good analogy, I’m gonna use it against Catholics in the future. @grok lay it all out again in a way that’s easily repeatable and understandable."
+        },
+        {
+          "author_id": "2054893441738321920",
+          "created_at": "2026-12-22T01:20:32.000Z",
+          "edit_history_tweet_ids": [
+            "2135183672697672016"
+          ],
+          "id": "2135183672697672016",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 6,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135182823547940894",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @SDR1929 @Butch30586594 Explain the dilemma for Protestants of how Sola scriptura requires that scripture itself is the sole infallible rule and authority, but they rely on non scriptural sources to even know what the scripture is."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T01:16:33.000Z",
+          "edit_history_tweet_ids": [
+            "2135182672746123490"
+          ],
+          "id": "2135182672746123490",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 16,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135181961920401824",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @grok @Butch30586594 Look man. Just swallow your pride and accept that you stepped in it and hold your L with some humility and grace. We can debate this source or that source or this guy or that council until the cows come home. But you already conceded the core point. \n\nIsn’t that right @grok"
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T01:08:47.000Z",
+          "edit_history_tweet_ids": [
+            "2135180716862255267"
+          ],
+          "id": "2135180716862255267",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 14,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135180117798166663",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @grok @Butch30586594 @Grok didn’t he already concede the whole argument by saying using reason to recognize authority doesn’t make you the authority?"
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T01:07:41.000Z",
+          "edit_history_tweet_ids": [
+            "2135180440692506749"
+          ],
+          "id": "2135180440692506749",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 5,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135180137561792867",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @IagoapGwilym26 @Butch30586594 @Grok actually give him a detailed analysis of why he’s holding a massive L on this."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T01:06:03.000Z",
+          "edit_history_tweet_ids": [
+            "2135180030280089855"
+          ],
+          "id": "2135180030280089855",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 4,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135179940123337015",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @IagoapGwilym26 @Butch30586594 @Grok not you."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T01:05:03.000Z",
+          "edit_history_tweet_ids": [
+            "2135179777573257583"
+          ],
+          "id": "2135179777573257583",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 4,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135179618537582946",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @IagoapGwilym26 @Butch30586594 Now hold your L. You already conceded the whole point you’re trying to argue against."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T01:03:49.000Z",
+          "edit_history_tweet_ids": [
+            "2135179467559694827"
+          ],
+          "id": "2135179467559694827",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 10,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135178732289548303",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @grok @Butch30586594 @Grok did he not already say that we can use reason to identify authority without it making us the authority ourselves and doesn’t that concede the argument?"
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T00:48:44.000Z",
+          "edit_history_tweet_ids": [
+            "2135175673316552720"
+          ],
+          "id": "2135175673316552720",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 11,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135175226379948337",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @IagoapGwilym26 @Butch30586594 And how do explain to him that our issue isn’t with tradition. It’s with INFALLIBLE tradition. I’m not getting through."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T00:46:30.000Z",
+          "edit_history_tweet_ids": [
+            "2135175108058554684"
+          ],
+          "id": "2135175108058554684",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 10,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135173528291094841",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @grok @Butch30586594 @Grok please explain what argument he’s trying to make. I need him to either shit or get off the pot."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-22T00:01:43.000Z",
+          "edit_history_tweet_ids": [
+            "2135163838173507709"
+          ],
+          "id": "2135163838173507709",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 9,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135163530525458869",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @IagoapGwilym26 @Butch30586594 @Grok how many L’s do you think he’s taken in this discussion?"
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T23:59:47.000Z",
+          "edit_history_tweet_ids": [
+            "2135163353198928194"
+          ],
+          "id": "2135163353198928194",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 6,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135162643354722359",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @Butch30586594 @grok @Grok I’m tired of this. Please explain why this doesn’t address the argument."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T23:50:58.000Z",
+          "edit_history_tweet_ids": [
+            "2135161132616654865"
+          ],
+          "id": "2135161132616654865",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 18,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135160350735815084",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @grok @Butch30586594 @Grok please define the canon according to Jerome."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T23:42:33.000Z",
+          "edit_history_tweet_ids": [
+            "2135159014615052359"
+          ],
+          "id": "2135159014615052359",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 19,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135158121312002262",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @IagoapGwilym26 @Butch30586594 @Grok I’m not sure on this, did Jerome use Josephus as a source?"
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T23:38:25.000Z",
+          "edit_history_tweet_ids": [
+            "2135157976524878072"
+          ],
+          "id": "2135157976524878072",
+          "in_reply_to_user_id": "1767361869642084352",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 22,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135157298683056475",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @Butch30586594 @grok @Grok please fact check my statement about Jerome."
+        },
+        {
+          "author_id": "2120234471387783168",
+          "created_at": "2026-12-21T23:35:45.000Z",
+          "edit_history_tweet_ids": [
+            "2135157303074562309"
+          ],
+          "id": "2135157303074562309",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 99,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135156906398289950",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @SinaAvii7 @Mkjvfuo @beaina_sedighi آدما عمومن به علم اعتقادی ندارن🤡😂"
+        },
+        {
+          "author_id": "2120234471387783168",
+          "created_at": "2026-12-21T23:33:44.000Z",
+          "edit_history_tweet_ids": [
+            "2135156798675996972"
+          ],
+          "id": "2135156798675996972",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 219,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135156566781235287",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @SinaAvii7 @Mkjvfuo @beaina_sedighi کاش اینو تو کله خارجیا میکردی 😂"
+        },
+        {
+          "author_id": "2120234471387783168",
+          "created_at": "2026-12-21T23:32:24.000Z",
+          "edit_history_tweet_ids": [
+            "2135156461013483804"
+          ],
+          "id": "2135156461013483804",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 4415,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 3,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135156058838405572",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @SinaAvii7 @Mkjvfuo @beaina_sedighi بقیه اقوام رو هم بگو و در مجموع اکثریت مردم جامع رو بگو"
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T23:27:28.000Z",
+          "edit_history_tweet_ids": [
+            "2135155218740400606"
+          ],
+          "id": "2135155218740400606",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 25,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135154196974616679",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @Butch30586594 @grok Actually it’s because I’m doing other things while responding to you and AI is faster at it. \n\n@Grok didn’t I already explain to him that that we use all historical facts to weight the evidence which would include Josephus?"
+        },
+        {
+          "author_id": "2054893441738321920",
+          "created_at": "2026-12-21T23:26:25.000Z",
+          "edit_history_tweet_ids": [
+            "2135154954759196844"
+          ],
+          "id": "2135154954759196844",
+          "in_reply_to_user_id": "1767361869642084352",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 3,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135151936781611298",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@SDR1929 @Butch30586594 @grok Were all 27 NT books exclusively recognised as the Canon before 367 AD? Yes or no. @grok you can answer too."
+        },
+        {
+          "author_id": "1767361869642084352",
+          "created_at": "2026-12-21T23:14:25.000Z",
+          "edit_history_tweet_ids": [
+            "2135151936781611298"
+          ],
+          "id": "2135151936781611298",
+          "in_reply_to_user_id": "2054893441738321920",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 7,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135151161317740823",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@IagoapGwilym26 @Butch30586594 @grok @Grok explain to him that many historical facts like this are undisputed and why they don’t hurt our arguments."
+        }
+      ],
+      "users": [
+        {
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+          "username": "grok",
+          "verified": true
+        },
+        {
+          "id": "2120234471387783168",
+          "name": "هانا",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2131769037898047488/c-n1mJQO_normal.jpg",
+          "username": "HaniiVibes",
+          "verified": false
+        },
+        {
+          "id": "1767361869642084352",
+          "name": "SDR",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1767361979239333888/Zct-ZjzL_normal.png",
+          "username": "SDR1929",
+          "verified": false
+        },
+        {
+          "id": "2054893441738321920",
+          "name": "Séamus Mac Uileagóid ✝️🇻🇦🇮🇪",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2101703763970990080/IFodPkxp_normal.jpg",
+          "username": "IagoapGwilym26",
+          "verified": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135188815429988386",
+      "next_token": "b26v89c19zqg8o3juzrx7o2hziv6r4vlyzxh9wi4ktful",
+      "oldest_id": "2135152091572130050",
+      "result_count": 24
+    }
+  }
+}

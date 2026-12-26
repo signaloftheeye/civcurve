@@ -1,0 +1,48 @@
+{
+ "trump": {
+  "monthly_slope_per_year": 0.0004156921506922952,
+  "se": 0.00041493836955061906,
+  "r2": 0.008226283646876498,
+  "n_months": 123,
+  "doc_n": 185,
+  "doc_slope": 0.0005461379227194938,
+  "doc_slope_se": 0.0004464952261125248,
+  "doc_r2_time": 0.008109307226639051,
+  "doc_slope_genreFE": 0.0006425594134765658,
+  "doc_slope_genreFE_se": 0.0004520774588090354,
+  "doc_r2_time_genre": 0.046506286143664255,
+  "doc_r2_genre_only": 0.03580474799602473,
+  "doc_slope_genre_topic": 0.000643561532637761,
+  "doc_topic_coef": 0.03993699096125437,
+  "doc_r2_full": 0.052236578553207735,
+  "genre_base": "Interview",
+  "genre_coefs": {
+   "Press Conference": -0.00031428513820664527,
+   "Press Gaggle": -0.009696854169131656,
+   "Q&A (from Remarks/Speech)": 0.00287754367013398
+  }
+ },
+ "biden": {
+  "monthly_slope_per_year": -1.7694288744023107e-05,
+  "se": 0.0016966017347076468,
+  "r2": 2.0522470761674683e-06,
+  "n_months": 55,
+  "doc_n": 81,
+  "doc_slope": 9.572027916573015e-05,
+  "doc_slope_se": 0.0018934984717276211,
+  "doc_r2_time": 3.234721209066649e-05,
+  "doc_slope_genreFE": -0.0002157203039195245,
+  "doc_slope_genreFE_se": 0.0018947735834179528,
+  "doc_r2_time_genre": 0.06388489984973034,
+  "doc_r2_genre_only": 0.06372524465142981,
+  "doc_slope_genre_topic": -4.1523215718362304e-05,
+  "doc_topic_coef": 0.03609412779682104,
+  "doc_r2_full": 0.0746875172202156,
+  "genre_base": "Interview",
+  "genre_coefs": {
+   "Press Conference": -0.004484674321522308,
+   "Press Gaggle": -0.01978220698364111,
+   "Q&A (from Remarks/Speech)": -0.008945317097270325
+  }
+ }
+}

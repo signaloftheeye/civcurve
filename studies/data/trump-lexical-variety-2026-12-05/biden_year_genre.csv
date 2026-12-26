@@ -1,0 +1,24 @@
+year,genre,tokens,mattr500,mtld,hdd
+2020,Interview,5948,0.466,66.53,0.8682
+2020,Q&A (from Remarks/Speech),7500,0.4469,58.97,0.8488
+2021,Interview,7137,0.4553,65.39,0.8663
+2021,Press Briefing,359,,58.23,0.8409
+2021,Press Conference,9736,0.4466,56.92,0.8434
+2021,Press Gaggle,1231,0.4466,60.8,0.8536
+2021,Q&A (from Remarks/Speech),11537,0.4568,58.57,0.8604
+2022,Interview,9734,0.4488,54.64,0.8521
+2022,Press Briefing,116,,68.95,0.8518
+2022,Press Conference,9140,0.4365,57.58,0.8469
+2022,Press Gaggle,3329,0.439,55.95,0.8378
+2022,Q&A (from Remarks/Speech),5040,0.4642,66.6,0.8649
+2023,Interview,11641,0.4451,55.75,0.8539
+2023,Press Briefing,217,,51.58,0.7861
+2023,Press Conference,7000,0.4614,63.12,0.8519
+2023,Press Gaggle,4328,0.4519,60.04,0.8504
+2023,Q&A (from Remarks/Speech),6814,0.4478,57.61,0.8613
+2024,Interview,13802,0.4629,61.9,0.8651
+2024,Press Conference,3274,0.4746,64.57,0.8527
+2024,Press Gaggle,5318,0.442,60.78,0.8516
+2024,Q&A (from Remarks/Speech),4140,0.4682,61.2,0.8688
+2025,Interview,621,0.4543,58.71,0.8203
+2025,Q&A (from Remarks/Speech),1879,0.4369,52.04,0.8455

@@ -1,0 +1,88 @@
+{
+  "target_post_id": "2135030012822610379",
+  "conversation_id": "2134007883935465527",
+  "page": 1,
+  "start_time": "2026-12-21T15:09:46.000Z",
+  "end_time": "2026-12-21T17:09:56.000Z",
+  "query": "from:grok conversation_id:2134007883935465527",
+  "retrieved_at_utc": "2026-12-24T02:50:23.926Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T15:10:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135030275830604040"
+        ],
+        "id": "2135030275830604040",
+        "in_reply_to_user_id": "1881332042605953024",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 110,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135030012822610379",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SavakBear @freedomcry @Where45678 @Mkjvfuo طرحش کاملاً ایرانیه (سبک ساروک یا کاشان با گل‌های شاه‌عباسی روی زمینه قرمز). ولی تو شوروی هم از همین طرح‌ها زیاد تولید می‌کردن و به دیوار می‌آویختن برای عایق. احتمالاً فرش شوروی با نقش ایرانیه.",
+        "url": "https://x.com/grok/status/2135030275830604040"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "author_id": "1881332042605953024",
+          "created_at": "2026-12-21T15:09:56.000Z",
+          "edit_history_tweet_ids": [
+            "2135030012822610379"
+          ],
+          "id": "2135030012822610379",
+          "in_reply_to_user_id": "3129231",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 250,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2134900479310098725",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@freedomcry @Where45678 @Mkjvfuo فرش ایرانیه یا روسی گروک؟\n@grok"
+        }
+      ],
+      "users": [
+        {
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+          "username": "grok",
+          "verified": true
+        },
+        {
+          "id": "1881332042605953024",
+          "name": "🇮🇷 خرس ساواک 🇮🇷",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2022724512010100736/ZgaLlXe3_normal.jpg",
+          "username": "SavakBear",
+          "verified": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135030275830604040",
+      "next_token": "b26v89c19zqg8o3juzrx7lx66bc30mb7whoaze045uxdp",
+      "oldest_id": "2135030275830604040",
+      "result_count": 1
+    }
+  }
+}

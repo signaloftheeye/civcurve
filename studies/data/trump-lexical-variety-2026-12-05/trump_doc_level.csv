@@ -1,0 +1,186 @@
+date,t,genre,ntok,mattr500,wh,slug
+2016-01-05,2016.011,Interview,2407,0.4029,0.0,donald-trump-interview-sean-hannity-fox-news-january-5-2016
+2016-02-21,2016.1381,Interview,1372,0.3878,0.0598,donald-trump-interview-nbc-meet-the-press-february-21-2016
+2016-02-21,2016.1381,Interview,1128,0.3743,0.0,donald-trump-interview-state-of-the-union-jake-tapper-february-21-2016
+2016-03-13,2016.1995,Interview,1146,0.4078,0.0,donald-trump-interview-state-of-the-union-jake-tapper-march-13-2016
+2016-03-13,2016.1995,Q&A (from Remarks/Speech),1354,0.3906,0.0,donald-trump-speech-cincinnati-oh-march-13-2016
+2016-04-24,2016.313,Interview,595,0.4138,0.0,donald-trump-interview-bridgeport-ct-april-24-2016
+2016-04-21,2016.3048,Interview,1905,0.4215,0.0,donald-trump-interview-nbc-the-today-show-april-21-2016
+2016-05-31,2016.4155,Interview,2500,0.4216,0.0,donald-trump-interview-david-feherty-golf-channel-podcast-may-31-2016
+2016-06-30,2016.4961,Q&A (from Remarks/Speech),2500,0.4055,0.0,donald-trump-speech-manchester-nh-june-30-2016
+2016-07-14,2016.5356,Interview,1144,0.4008,0.0,donald-trump-interview-van-susteren-fox-july-14-2016
+2016-07-27,2016.5712,Interview,764,0.5024,0.0785,donald-trump-interview-reddit-ama-july-27-2016
+2016-07-27,2016.5712,Press Conference,592,0.4005,0.0,donald-trump-press-conference-doral-fl-july-27-2016
+2016-08-02,2016.5861,Interview,2500,0.4145,0.0,donald-trump-interview-washington-post-august-2-2016
+2016-09-21,2016.7215,Q&A (from Remarks/Speech),1414,0.4054,0.0,donald-trump-speech-cleveland-heights-oh-september-21-2016
+2016-09-21,2016.7215,Interview,1086,0.3976,0.0,donald-trump-interview-sean-hannity-fox-news-september-21-2016
+2016-10-31,2016.8322,Q&A (from Remarks/Speech),2500,0.4577,0.0948,donald-trump-speech-grand-rapids-mi-october-31-2016
+2016-11-13,2016.8662,Interview,2500,0.3967,0.0,donald-trump-interview-60-minutes-november-13-2016
+2016-12-01,2016.9167,Q&A (from Remarks/Speech),1973,0.3978,0.0,donald-trump-remarks-indianapolis-in-december-1-2016
+2016-12-11,2016.9441,Interview,527,0.4175,0.0,donald-trump-interview-foxnews-december-11-2016
+2017-01-26,2017.0685,Interview,2500,0.4056,0.0,donald-trump-interview-hannity-washington-dc-january-26-2017
+2017-02-05,2017.0943,Interview,1623,0.383,0.0,donald-trump-interview-jim-gray-westwood-one-february-5-2017
+2017-03-15,2017.205,Interview,1610,0.4314,0.0,donald-trump-interview-jesse-watters-world-fox-news-november-2-2017
+2017-03-15,2017.205,Interview,890,0.401,0.0,donald-trump-interview-nick-minock-wwmt-kalamazoo-march-15-2017
+2017-04-30,2017.3295,Interview,2500,0.4093,0.0,donald-trump-interview-cbs-face-the-nation-april-30-2017
+2017-05-11,2017.3607,Interview,1847,0.3876,0.0,donald-trump-interview-nbc-lester-holt-may-11-2017
+2017-05-11,2017.3607,Interview,653,0.4091,0.0,donald-trump-interview-economist-may-11-2017
+2017-06-23,2017.4769,Interview,948,0.4202,0.0,donald-trump-interview-fox-friends-june-23-2017
+2017-06-25,2017.4824,Interview,1434,0.3974,0.0,donald-trump-interview-fox-friends-june-25-2017
+2017-07-25,2017.5658,Interview,2272,0.411,0.0431,donald-trump-interview-wsj-july-25-2017
+2017-08-11,2017.6107,Q&A (from Remarks/Speech),1484,0.4184,0.0222,donald-trump-remarks-national-security-haley-august-11-2017
+2017-08-10,2017.608,Press Conference,598,0.4003,0.1221,donald-trump-press-conference-russia-manafort-more-august-10-2017
+2017-09-28,2017.7406,Interview,1194,0.3665,0.0,donald-trump-interview-fox-and-friends-september-28-2017
+2017-09-27,2017.7379,Press Gaggle,1306,0.3731,0.0,donald-trump-press-conference-gaggle-september-27-2017
+2017-10-06,2017.7637,Interview,2492,0.4158,0.0542,donald-trump-interview-forbes-lane-dvorkin-october-6-2017
+2017-11-06,2017.847,Press Conference,1153,0.4238,0.0,donald-trump-press-conference-japan-shinzo-abe-november-6-2017
+2017-11-21,2017.8881,Press Gaggle,506,0.3683,0.0,donald-trump-press-conference-white-house-departure-november-21-2017
+2017-11-12,2017.8635,Press Conference,518,0.3941,0.0,donald-trump-press-conference-vietnam-quang-november-12-2017
+2017-12-22,2017.9742,Q&A (from Remarks/Speech),598,0.4305,0.0,donald-trump-remarks-tax-bill-signing-december-22-2017
+2017-12-28,2017.9906,Interview,950,0.3983,0.0,donald-trump-interview-nyt-december-28-2017
+2018-01-11,2018.0274,Interview,2020,0.4188,0.0228,donald-trump-interview-wsj-january-11-2018
+2018-02-22,2018.1409,Q&A (from Remarks/Speech),2500,0.4108,0.0,donald-trump-remarks-meeting-public-safety-schools-students-february-21-2018
+2018-03-15,2018.205,Q&A (from Remarks/Speech),540,0.4047,0.0,donald-trump-remarks-bilateral-meeting-ireland-march-15-2018
+2018-04-27,2018.3212,Q&A (from Remarks/Speech),681,0.3968,0.0,donald-trump-remarks-angela-merkel-germany-april-27-2018
+2018-04-27,2018.3212,Press Conference,1819,0.3992,0.0,donald-trump-press-conference-merkel-germany-april-27-2018
+2018-05-23,2018.3936,Press Gaggle,742,0.359,0.0,donald-trump-press-conference-marine-one-may-23-2018
+2018-05-24,2018.3963,Interview,1198,0.4075,0.0459,donald-trump-interview-brian-kilmeade-fox-friends-may-24-2018
+2018-06-12,2018.4468,Interview,920,0.4012,0.0,donald-trump-interview-voa-greta-van-susteren-june-12-2018
+2018-06-12,2018.4468,Press Conference,1386,0.4132,0.0,donald-trump-press-conference-singapore-north-korea-june-12-2018
+2018-07-18,2018.5466,Interview,1297,0.4016,0.0,donald-trump-jeff-glor-cbs-news-full-interview-july-18-2018
+2018-07-18,2018.5466,Q&A (from Remarks/Speech),1203,0.4265,0.0,donald-trump-remarks-cabinet-meeting-july-18-2018
+2018-08-28,2018.6573,Interview,1483,0.4119,0.0,donald-trump-interview-rfd-tv-rural-america-august-28-2018
+2018-09-29,2018.7434,Press Gaggle,544,0.3951,0.0,donald-trump-press-conference-marine-one-departure-september-29-2018
+2018-09-25,2018.7324,Q&A (from Remarks/Speech),1704,0.4161,0.0,donald-trump-remarks-bilat-duque-colombia-september-25-2018
+2018-10-31,2018.8322,Press Gaggle,1216,0.4047,0.0,donald-trump-press-gaggle-marine-one-departure-october-31-2018
+2018-10-31,2018.8322,Interview,936,0.3999,0.0,donald-trump-interview-jackie-nespral-wtvj-nbc6-miami-october-31-2018
+2018-11-26,2018.9018,Q&A (from Remarks/Speech),2500,0.3944,0.0,donald-trump-remarks-roundtable-prison-reform-gulfport-ms-november-26-2018
+2018-12-11,2018.9441,Q&A (from Remarks/Speech),737,0.3217,0.0163,donald-trump-remarks-meeting-pelosi-schumer-december-11-2018
+2018-12-11,2018.9441,Q&A (from Remarks/Speech),612,0.3848,0.0,donald-trump-remarks-bill-signing-genocide-december-11-2018
+2019-01-02,2019.0027,Q&A (from Remarks/Speech),2500,0.3964,0.0,donald-trump-remarks-cabinet-meeting-january-2-2019
+2019-02-03,2019.0888,Interview,2500,0.4207,0.0,donald-trump-interview-cbs-face-the-nation-february-3-2019
+2019-03-08,2019.1858,Press Gaggle,995,0.4143,0.1196,donald-trump-press-gaggle-marine-one-departure-march-8-2019
+2019-03-14,2019.2023,Q&A (from Remarks/Speech),951,0.3912,0.062,donald-trump-remarks-varadkar-ireland-oval-office-march-14-2019
+2019-04-17,2019.2938,Interview,1640,0.4113,0.0445,donald-trump-interview-sinclair-media-group-eric-bolling-april-17-2019
+2019-04-17,2019.2938,Interview,860,0.4376,0.0767,donald-trump-interview-larry-oconnor-radio-wmal-april-17-2019
+2019-05-10,2019.358,Interview,1373,0.3839,0.0,donald-trump-interview-politico-may-10-2019
+2019-05-19,2019.3826,Interview,1127,0.3976,0.0612,donald-trump-interview-steve-hilton-fox-telephone-may-19-2019
+2019-06-24,2019.4797,Interview,1662,0.4067,0.0,donald-trump-interview-the-hill-fabian-enjeti-june-24-2019
+2019-07-15,2019.5384,Q&A (from Remarks/Speech),1651,0.4086,0.0,donald-trump-remarks-made-in-america-showcase-july-15-2019
+2019-07-30,2019.5795,Press Gaggle,849,0.4099,0.0671,donald-trump-press-gaggle-marine-one-arrival-july-30-2019
+2019-08-21,2019.6381,Interview,990,0.4056,0.1131,donald-trump-interview-wdrb-louisville-ky-lawrence-smith-august-21-2019
+2019-08-21,2019.6381,Press Gaggle,1510,0.3897,0.2013,donald-trump-press-gaggle-marine-one-departure-august-21-2019
+2019-09-22,2019.7242,Press Gaggle,2066,0.3937,0.0329,donald-trump-press-gaggle-marine-one-departure-september-22-2019
+2019-10-25,2019.8158,Press Gaggle,2016,0.4108,0.0278,donald-trump-press-gaggle-marine-one-departure-october-25-2019
+2019-11-25,2019.8991,Q&A (from Remarks/Speech),1193,0.416,0.0,donald-trump-remarks-bilat-boyko-borissov-november-25-2019
+2019-11-09,2019.8553,Press Gaggle,654,0.3915,0.0872,donald-trump-press-gaggle-air-force-one-departure-november-9-2019
+2019-12-03,2019.9221,Q&A (from Remarks/Speech),2500,0.3969,0.0256,donald-trump-remarks-stoltenberg-working-breakfast-london-december-3-2019
+2020-01-10,2020.0247,Interview,2500,0.4281,0.0,donald-trump-interview-laura-ingraham-fox-news-january-10-2020
+2020-02-13,2020.1162,Interview,2500,0.4243,0.0,donald-trump-interview-geraldo-rivera-february-13-2020
+2020-03-27,2020.2379,Press Conference,2364,0.3908,0.0,donald-trump-press-conference-coronavirus-briefing-march-27-2020
+2020-04-06,2020.2637,Press Conference,2500,0.4159,0.0128,donald-trump-press-conference-coronavirus-briefing-april-6-2020
+2020-05-17,2020.3772,Interview,1397,0.4041,0.0,donald-trump-interview-nbc-sports-mike-tirico-golf-may-17-2020
+2020-05-11,2020.3607,Press Conference,1017,0.4173,0.0187,donald-trump-press-conference-coronavirus-testing-may-11-2020
+2020-06-17,2020.4605,Interview,980,0.4186,0.0663,donald-trump-interview-sinclair-media-group-scott-thuman-june-17-2020
+2020-06-17,2020.4605,Interview,975,0.4059,0.0677,donald-trump-interview-gray-television-jacqueline-policastro-june-17-2020
+2020-06-17,2020.4605,Interview,545,0.3779,0.0,donald-trump-interview-wsj-june-17-2020
+2020-07-20,2020.5521,Q&A (from Remarks/Speech),1083,0.4045,0.1302,donald-trump-remarks-pandemic-planning-july-20-2020
+2020-07-14,2020.5356,Interview,1417,0.3864,0.0,donald-trump-interview-cbs-catherine-herridge-july-14-2020
+2020-08-15,2020.6217,Press Conference,2500,0.4008,0.0,donald-trump-press-conference-coronavirus-briefing-august-15-2020
+2020-09-21,2020.7215,Interview,2500,0.3839,0.0,donald-trump-interview-fox-and-friends-september-21-2020
+2020-10-27,2020.8212,Press Gaggle,619,0.4039,0.0,donald-trump-press-gaggle-marine-one-departure-october-27-2020
+2020-10-27,2020.8212,Press Gaggle,699,0.3822,0.0,donald-trump-press-gaggle-air-force-one-departure-october-27-2020
+2020-10-28,2020.824,Q&A (from Remarks/Speech),577,0.4012,0.0,donald-trump-remarks-political-endorsements-nevada-october-28-2020
+2020-11-26,2020.9018,Q&A (from Remarks/Speech),2179,0.4056,0.0542,donald-trump-remarks-thanksgiving-troops-videoconference-november-26-2020
+2020-12-20,2020.9687,Interview,670,0.4046,0.0,donald-trump-interview-radio-giuliani-ryan-december-20-2020
+2020-12-07,2020.9331,Q&A (from Remarks/Speech),867,0.4291,0.0,donald-trump-remarks-dan-gable-presidential-medal-freedom-december-7-2020
+2020-12-08,2020.9358,Q&A (from Remarks/Speech),587,0.424,0.0,donald-trump-remarks-coronavirus-vaccine-summit-december-8-2020
+2021-03-22,2021.2242,Interview,2500,0.3855,0.0,donald-trump-interview-lisa-boothe-the-truth-podcast-march-22-2021
+2021-04-14,2021.2856,Interview,2500,0.398,0.0,donald-trump-interview-sebastian-gorka-america-first-podcast-april-14-2021
+2021-05-05,2021.3443,Interview,2500,0.3901,0.0,donald-trump-interview-candace-owens-podcast-may-5-2021
+2021-06-25,2021.4824,Interview,2500,0.3872,0.0,donald-trump-interview-dave-rubin-podcast-june-25-2021
+2021-07-07,2021.5164,Q&A (from Remarks/Speech),1794,0.4487,0.0,donald-trump-remarks-social-media-lawsuit-bedminster-new-jersey-july-7-2021
+2021-08-26,2021.6518,Interview,2500,0.4165,0.0,donald-trump-interview-sean-hannity-fox-news-august-26-2021
+2021-09-11,2021.6941,Q&A (from Remarks/Speech),2500,0.3925,0.0,donald-trump-remarks-police-firefighters-visit-new-york-september-11-2021
+2021-12-28,2021.9906,Interview,1492,0.4003,0.0,donald-trump-interview-michael-berry-guest-host-podcast-december-28-2021
+2021-12-02,2021.9194,Interview,1008,0.4249,0.0,donald-trump-interview-fox-and-friends-december-2-2021
+2022-01-11,2022.0274,Interview,1308,0.3947,0.0,donald-trump-interview-inskeep-npr-january-11-2022
+2022-01-05,2022.011,Interview,1192,0.4333,0.0,donald-trump-interview-glenn-beck-blaze-tv-january-5-2022
+2022-02-22,2022.1409,Interview,2500,0.4251,0.0,donald-trump-interview-clay-travis-buck-sexton-show-radio-february-22-2022
+2022-03-30,2022.2461,Interview,2500,0.4002,0.0,donald-trump-interview-john-solomon-reports-podcast-march-30-2022
+2022-06-07,2022.4331,Interview,2078,0.4116,0.0,donald-trump-interview-todd-starnes-podcast-june-7-2022
+2022-07-04,2022.5082,Interview,1777,0.4069,0.0,donald-trump-interview-ben-carson-common-sense-podcast-july-4-2022
+2022-07-28,2022.574,Interview,723,0.4165,0.0,donald-trump-interview-sara-carter-podcast-july-28-2022
+2022-09-15,2022.705,Interview,2500,0.4048,0.0,donald-trump-interview-hugh-hewitt-radio-september-15-2022
+2022-10-06,2022.7637,Interview,2500,0.3867,0.0,donald-trump-interview-john-solomon-reports-podcast-october-6-2022
+2023-01-29,2023.0767,Interview,942,0.405,0.0,donald-trump-interview-sean-mcdonald-wmur-new-hampshire-january-29-2023
+2023-01-18,2023.0466,Interview,1558,0.4009,0.0,donald-trump-interview-rich-valdes-america-at-night-podcast-january-18-2023
+2023-02-02,2023.0861,Interview,2500,0.397,0.0,donald-trump-interview-brian-glenn-right-side-broadcasting-february-2-2023
+2023-04-27,2023.3212,Q&A (from Remarks/Speech),1566,0.4045,0.0,donald-trump-speech-political-rally-manchester-new-hampshire-april-27-2023
+2023-05-03,2023.3388,Interview,2500,0.388,0.0,donald-trump-interview-nigel-farage-gb-news-scotland-may-3-2023
+2023-06-07,2023.4331,Interview,2500,0.409,0.0,donald-trump-interview-monica-crowley-podcast-june-7-2023
+2023-07-07,2023.5164,Q&A (from Remarks/Speech),1513,0.3992,0.0,donald-trump-speech-political-rally-council-bluffs-iowa-july-7-2023
+2023-07-28,2023.574,Interview,987,0.4189,0.0,donald-trump-interview-john-fredericks-real-americas-voice-july-28-2023
+2023-08-23,2023.6436,Interview,2500,0.3905,0.0292,donald-trump-interview-tucker-carlson-x-twitter-august-23-2023
+2023-09-06,2023.6804,Interview,2500,0.4187,0.0,donald-trump-interview-hugh-hewitt-radio-september-6-2023
+2023-10-24,2023.813,Press Gaggle,538,0.3764,0.0,donald-trump-press-gaggle-after-court-new-york-october-24-2023
+2023-10-02,2023.7527,Press Gaggle,1382,0.4155,0.0427,donald-trump-press-gaggle-court-break-new-york-october-2-2023
+2023-10-07,2023.7664,Interview,580,0.4441,0.0,donald-trump-interview-sean-hannity-podcast-october-7-2023
+2023-11-20,2023.8854,Interview,1972,0.3914,0.0568,donald-trump-interview-debbie-kraulidis-moms-america-november-20-2023
+2023-11-08,2023.8525,Interview,528,0.403,0.0,donald-trump-interview-clay-travis-buck-sexton-show-podcast-november-8-2023
+2023-12-08,2023.9358,Interview,2500,0.4085,0.0312,donald-trump-interview-dan-ball-real-america-podcast-december-8-2023
+2024-01-11,2024.0274,Press Conference,1032,0.4131,0.0,donald-trump-press-conference-civil-fraud-trial-new-york-new-york-january-11-2024
+2024-02-23,2024.1436,Interview,649,0.4499,0.0,donald-trump-interview-lawrence-jones-fox-news-columbia-south-carolina-february-23-2024
+2024-02-29,2024.16,Q&A (from Remarks/Speech),1851,0.4535,0.0,donald-trump-remarks-mexican-border-eagle-pass-texas-february-29-2024
+2024-03-04,2024.1749,Q&A (from Remarks/Speech),626,0.432,0.1054,donald-trump-remarks-supreme-court-colorado-ballot-palm-beach-florida-march-4-2024
+2024-03-19,2024.216,Q&A (from Remarks/Speech),676,0.414,0.0,donald-trump-remarks-vote-florida-primary-palm-beach-florida-march-19-2024
+2024-03-05,2024.1776,Interview,780,0.4425,0.0,donald-trump-interview-kilmeade-jones-fox-news-new-york-march-5-2024
+2024-04-16,2024.2911,Press Gaggle,1668,0.4067,0.0312,donald-trump-press-gaggle-bodega-harlem-new-york-april-16-2024
+2024-05-10,2024.358,Interview,1170,0.3868,0.0,donald-trump-interview-nick-kayal;-dawn-stensland-wpht-radio-new-york-may-10-2024
+2024-05-10,2024.358,Press Gaggle,1330,0.4218,0.0,donald-trump-press-gaggle-after-court-day-15-new-york-may-10-2024
+2024-06-04,2024.4249,Interview,2500,0.4237,0.0,donald-trump-interview-greg-kelly-newsmax-june-4-2024
+2024-07-08,2024.5192,Interview,2500,0.4112,0.0,donald-trump-interview-sean-hannity-fox-news-july-8-2024
+2024-08-07,2024.5998,Interview,2500,0.401,0.0,donald-trump-interview-fox-friends-august-7-2024
+2024-09-14,2024.7023,Interview,2228,0.4129,0.0,donald-trump-interview-wayne-allyn-root-real-americas-voice-september-14-2024
+2024-10-04,2024.7582,Interview,2090,0.389,0.0,donald-trump-interview-larry-kudlow-fox-business-october-4-2024
+2024-11-05,2024.8443,Interview,644,0.3876,0.0,donald-trump-interview-rich-zeoli-wpht-philadelphia-november-5-2024
+2024-11-05,2024.8443,Interview,1291,0.371,0.0,donald-trump-interview-decision-2024-wisn-milwaukee-november-5-2024
+2024-11-05,2024.8443,Press Gaggle,565,0.4105,0.0,donald-trump-press-gaggle-reporters-voting-palm-beach-florida-november-5-2024
+2024-12-31,2024.9989,Press Gaggle,756,0.382,0.0,donald-trump-press-gaggle-new-years-eve-mar-a-lago-december-31-2024
+2024-12-08,2024.9358,Interview,1744,0.3914,0.0,donald-trump-interview-kristen-welker-nbc-meet-the-press-december-8-2024
+2025-01-23,2025.0603,Q&A (from Remarks/Speech),1993,0.3906,0.0908,donald-trump-remarks-executive-orders-oval-office-january-23-2025
+2025-01-31,2025.0822,Q&A (from Remarks/Speech),507,0.4195,0.1341,donald-trump-remarks-executive-order-signing-washington-january-31-2025
+2025-02-13,2025.1162,Q&A (from Remarks/Speech),845,0.4272,0.0,donald-trump-remarks-bilat-narendra-modi-india-white-house-february-13-2025
+2025-02-13,2025.1162,Press Conference,1655,0.407,0.0,donald-trump-press-conference-joint-narendra-modi-india-february-13-2025
+2025-03-21,2025.2215,Q&A (from Remarks/Speech),2500,0.4207,0.044,donald-trump-remarks-defense-hegseth-oval-office-march-21-2025
+2025-04-18,2025.2966,Q&A (from Remarks/Speech),2266,0.436,0.0265,donald-trump-remarks-mehmet-oz-swearing-in-oval-office-april-18-2025
+2025-05-19,2025.3826,Q&A (from Remarks/Speech),2065,0.3889,0.0,donald-trump-remarks-medals-fallen-florida-police-officers-may-19-2025
+2025-06-16,2025.4578,Q&A (from Remarks/Speech),641,0.3944,0.0,donald-trump-remarks-bilat-canada-mark-carney-alberta-canada-june-16-2025
+2025-06-16,2025.4578,Q&A (from Remarks/Speech),588,0.4331,0.0,donald-trump-remarks-bilat-united-kingdom-keir-starmer-alberta-canada-june-16-2025
+2025-06-05,2025.4276,Q&A (from Remarks/Speech),1116,0.4118,0.0,donald-trump-remarks-bilat-friedrich-merz-germany-june-5-2025
+2025-07-25,2025.5658,Press Gaggle,1194,0.3969,0.0293,donald-trump-press-gaggle-after-air-force-one-arrival-july-25-2025
+2025-07-25,2025.5658,Press Gaggle,1306,0.3767,0.2841,donald-trump-press-gaggle-before-marine-one-departure-july-25-2025
+2025-08-19,2025.6326,Interview,2500,0.4051,0.0,donald-trump-interview-fox-and-friends-telephone-august-19-2025
+2025-09-09,2025.6886,Press Gaggle,581,0.3924,0.1721,donald-trump-press-gaggle-before-dinner-in-washington-september-9-2025
+2025-09-09,2025.6886,Interview,1919,0.3918,0.0,donald-trump-interview-sid-rosenberg-wabc-radio-september-9-2024
+2025-10-26,2025.8185,Q&A (from Remarks/Speech),1009,0.3549,0.0,donald-trump-remarks-bilat-lula-da-silva-brazil-kuala-lumpur-october-26-2025
+2025-10-16,2025.7911,Q&A (from Remarks/Speech),1491,0.4071,0.0,donald-trump-remarks-ivf-fertility-cost-reductions-october-16-2025
+2025-11-07,2025.8498,Q&A (from Remarks/Speech),2500,0.4008,0.0,donald-trump-remarks-bilat-viktor-orban-hungary-november-7-2025
+2025-12-28,2025.9906,Press Conference,2113,0.4011,0.0,donald-trump-press-conference-joint-volodymyr-zelenskyy-ukraine-december-28-2025
+2026-01-30,2026.0795,Q&A (from Remarks/Speech),2500,0.4214,0.0956,donald-trump-remarks-executive-orders-january-30-2026
+2026-02-12,2026.1135,Q&A (from Remarks/Speech),2234,0.4237,0.0528,donald-trump-remarks-repeal-climate-change-finding-epa-february-12-2026
+2026-03-23,2026.2269,Q&A (from Remarks/Speech),930,0.4076,0.0,donald-trump-remarks-graceland-tour-memphis-tennessee-march-23-2026
+2026-03-23,2026.2269,Press Gaggle,1570,0.419,0.0,donald-trump-press-gaggle-before-air-force-one-departure-march-23-2026
+2026-04-29,2026.3267,Q&A (from Remarks/Speech),2500,0.4136,0.0,donald-trump-remarks-artemis-ii-astronauts-white-house-april-29-2026
+2026-05-04,2026.3416,Interview,2500,0.4075,0.0,donald-trump-interview-hugh-hewitt-radio-may-4-2026
+2026-06-11,2026.4441,Q&A (from Remarks/Speech),2500,0.4148,0.0,donald-trump-remarks-proclamation-commercial-fishing-june-11-2026
+2026-07-01,2026.5,Press Gaggle,1416,0.4185,0.0904,donald-trump-press-gaggle-before-air-force-one-departure-july-1-2026
+2026-07-02,2026.5027,Interview,874,0.3886,0.0355,donald-trump-interview-joe-kernen-cnbc-july-2-2026
+2026-08-04,2026.5916,Interview,2500,0.4199,0.0,donald-trump-interview-trace-gallagher-fox-news-los-angeles-august-4-2026
+2026-09-26,2026.7352,Interview,2500,0.4214,0.0256,donald-trump-interview-eric-corellessa-sam-jacobs-time-magazine-september-26-2026
+2026-10-02,2026.7527,Press Gaggle,821,0.3796,0.0,donald-trump-press-gaggle-before-marine-one-departure-october-2-2026
+2026-10-24,2026.813,Press Gaggle,1679,0.4411,0.0113,donald-trump-press-gaggle-after-early-voting-palm-beach-florida-october-24-2026
+2026-11-01,2026.8333,Interview,1352,0.4313,0.0,donald-trump-interview-alec-lace-right-side-broadcasting-network-dubuque-iowa-november-1-2026
+2026-11-01,2026.8333,Press Gaggle,1148,0.412,0.0026,donald-trump-press-gaggle-after-air-force-one-arrival-november-1-2026
+2026-12-01,2026.9167,Q&A (from Remarks/Speech),1739,0.4652,0.0,donald-trump-remarks-bilateral-strategic-charter-azerbaijan-ilham-aliyev-december-1-2026
+2026-12-01,2026.9167,Q&A (from Remarks/Speech),761,0.4114,0.0,donald-trump-remarks-bilat-ilham-aliyev-azerbaijan-december-1-2026

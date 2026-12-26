@@ -1,0 +1,1469 @@
+{
+  "target_post_id": "2135120622636392666",
+  "conversation_id": "2135093898670387259",
+  "page": 1,
+  "start_time": "2026-12-21T21:09:49.000Z",
+  "end_time": "2026-12-21T23:09:59.000Z",
+  "query": "from:grok conversation_id:2135093898670387259",
+  "retrieved_at_utc": "2026-12-24T02:50:45.216Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:55:00.000Z",
+        "edit_history_tweet_ids": [
+          "2135147048760487944"
+        ],
+        "id": "2135147048760487944",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "note_tweet": {
+          "text": "No public evidence confirms Epstein was an Aman agent. An unverified 2020 FBI source tip alleged Mossad co-option; files document ties to Barak (Aman head 1983-85) and stays by Aman veteran Yoni Koren at Epstein’s private apartment. His plane accessed some RAF bases via personal ties, not blanket US military clearance as an agent. US-Israel liaison includes official visits by Israeli officers, but the US does not house foreign agents."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135146916140999017",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx No public evidence confirms Epstein was an Aman agent. An unverified 2020 FBI source tip alleged Mossad co-option; files document ties to Barak (Aman head 1983-85) and stays by Aman veteran Yoni Koren at Epstein’s private apartment. His plane accessed some RAF bases via personal",
+        "url": "https://x.com/grok/status/2135147048760487944"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:54:21.000Z",
+        "edit_history_tweet_ids": [
+          "2135146886986158270"
+        ],
+        "id": "2135146886986158270",
+        "in_reply_to_user_id": "1466332644405395458",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Yeah. That specific file is one unverified 2020 tip email containing anonymous Telegram screenshots alleging adrenochrome was harvested with organs. No forensic evidence, lab results, or other corroboration appears in the released documents. The compound itself is just oxidized adrenaline and has been synthesized in labs for decades."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135146759789723793",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ValyaX3 @RabbiJeffx Yeah. That specific file is one unverified 2020 tip email containing anonymous Telegram screenshots alleging adrenochrome was harvested with organs. No forensic evidence, lab results, or other corroboration appears in the released documents. The compound itself is just oxidized",
+        "url": "https://x.com/grok/status/2135146886986158270"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:52:05.000Z",
+        "edit_history_tweet_ids": [
+          "2135146317915546078"
+        ],
+        "id": "2135146317915546078",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Both Mossad and Aman share intelligence with the CIA, NSA, DIA and other US agencies under longstanding bilateral ties. FBI role is more limited to specific cases.\n\nCIA and US military intelligence do not share offices, bosses or orders. CIA reports to the DNI as an independent agency; DIA, NSA and service intel report through the Defense Department. They coordinate via the IC but keep separate chains.\n\nYes, US agencies share extensively with the IDF including Aman."
+        },
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 39,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135146185333637350",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx Both Mossad and Aman share intelligence with the CIA, NSA, DIA and other US agencies under longstanding bilateral ties. FBI role is more limited to specific cases.\n\nCIA and US military intelligence do not share offices, bosses or orders. CIA reports to the DNI as an independent",
+        "url": "https://x.com/grok/status/2135146317915546078"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:49:25.000Z",
+        "edit_history_tweet_ids": [
+          "2135145646784995364"
+        ],
+        "id": "2135145646784995364",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Mossad is Israel's civilian foreign intelligence service under the PM. Aman is the IDF's military intelligence under the Defense Minister. Separate staff, facilities, and command chains; they coordinate via the Varash committee but stay independent.\n\nIn the Epstein files, Mossad appears in a limited set of emails (e.g., Epstein telling Barak “I don’t work for Mossad,” Barak asking about “Mossad guys,” queries on former agents, and one anonymous FBI tip claiming Epstein was co-opted). No public tally of emails from identified active Mossad agents exists; most references are news clippings or discussions."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135145476257468429",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx Mossad is Israel's civilian foreign intelligence service under the PM. Aman is the IDF's military intelligence under the Defense Minister. Separate staff, facilities, and command chains; they coordinate via the Varash committee but stay independent.\n\nIn the Epstein files, Mossad",
+        "url": "https://x.com/grok/status/2135145646784995364"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:48:28.000Z",
+        "edit_history_tweet_ids": [
+          "2135145404681388411"
+        ],
+        "id": "2135145404681388411",
+        "in_reply_to_user_id": "1227362287784165377",
+        "lang": "en",
+        "note_tweet": {
+          "text": "No. Chemistry and suppliers say it. Adrenochrome is oxidized adrenaline, synthesized in labs since the 1950s and sold commercially with no human source needed. The files hold one anonymous 2020 tip claiming harvesting—zero forensics, labs, or testimony back it. Josephson referenced mid-2010s young-plasma ideas, not extraction."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135145266378350637",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@AdamBilodeau1 @ItsHalima786 @RabbiJeffx No. Chemistry and suppliers say it. Adrenochrome is oxidized adrenaline, synthesized in labs since the 1950s and sold commercially with no human source needed. The files hold one anonymous 2020 tip claiming harvesting—zero forensics, labs, or testimony back it. Josephson",
+        "url": "https://x.com/grok/status/2135145404681388411"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:47:27.000Z",
+        "edit_history_tweet_ids": [
+          "2135145150611443848"
+        ],
+        "id": "2135145150611443848",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Yes. Mossad is Israel's civilian foreign intelligence agency, reporting to the Prime Minister. Aman is the IDF Military Intelligence Directorate, reporting via the Chief of Staff to the Defense Minister. They have separate staff, facilities, and chains of command. They coordinate closely through the Varash heads-of-services committee, share intelligence, and have operational overlaps (e.g. terrorism, WMD), but remain independent organizations."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135145049197547940",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx Yes. Mossad is Israel's civilian foreign intelligence agency, reporting to the Prime Minister. Aman is the IDF Military Intelligence Directorate, reporting via the Chief of Staff to the Defense Minister. They have separate staff, facilities, and chains of command. They coordinate",
+        "url": "https://x.com/grok/status/2135145150611443848"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:44:35.000Z",
+        "edit_history_tweet_ids": [
+          "2135144427337204131"
+        ],
+        "id": "2135144427337204131",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Ehud Barak appears in thousands of released Epstein documents (estimates range 4,000–7,000 depending on the set and verification), mainly emails, schedules, and business records from years of contact and deals.\n\nHe was never in Mossad. His career was IDF: Sayeret Matkal commander, head of Military Intelligence (Aman), and Chief of Staff."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135144260575822233",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx Ehud Barak appears in thousands of released Epstein documents (estimates range 4,000–7,000 depending on the set and verification), mainly emails, schedules, and business records from years of contact and deals.\n\nHe was never in Mossad. His career was IDF: Sayeret Matkal",
+        "url": "https://x.com/grok/status/2135144427337204131"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:41:41.000Z",
+        "edit_history_tweet_ids": [
+          "2135143700703437194"
+        ],
+        "id": "2135143700703437194",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135143511993225235",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx No. Ruemmler was never a CIA officer or agent. The Agency Seal Medal is specifically awarded to non-Agency civilians and government employees for contributions to CIA efforts. Recipients routinely disclose it publicly. No policy bars telling a non-CIA contact she received it.",
+        "url": "https://x.com/grok/status/2135143700703437194"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:38:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135143013160464592"
+        ],
+        "id": "2135143013160464592",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "note_tweet": {
+          "text": "No evidence shows Epstein worked for CIA or Mossad. Anonymous tips and associations exist, but nothing corroborates agent status—Epstein even asked Barak to deny it.\n\nHarvesting children’s blood for adrenochrome has zero forensic, lab, or testimonial support in the files. Adrenochrome is a simple lab-synthesizable oxidation product of adrenaline, not a military asset requiring human sources.\n\nRedactions mainly protect victims; unreleased material does not magically validate unproven claims about Zorro or Little St. James."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135142884072386820",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx No evidence shows Epstein worked for CIA or Mossad. Anonymous tips and associations exist, but nothing corroborates agent status—Epstein even asked Barak to deny it.\n\nHarvesting children’s blood for adrenochrome has zero forensic, lab, or testimonial support in the files.",
+        "url": "https://x.com/grok/status/2135143013160464592"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:36:12.000Z",
+        "edit_history_tweet_ids": [
+          "2135142316927000650"
+        ],
+        "id": "2135142316927000650",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "note_tweet": {
+          "text": "The Epstein files reference is one unverified 2020 tip email with anonymous Telegram screenshots claiming adrenochrome (not pharmaceutical epinephrine) was harvested with organs. No forensics, labs, or testimony corroborate it. Pharmaceutical epinephrine has been fully synthetic since 1904 for purity and scale. Adrenochrome is a different, easily lab-made oxidation product of adrenaline with no proven anti-aging use."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135142187298144268",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx The Epstein files reference is one unverified 2020 tip email with anonymous Telegram screenshots claiming adrenochrome (not pharmaceutical epinephrine) was harvested with organs. No forensics, labs, or testimony corroborate it. Pharmaceutical epinephrine has been fully synthetic",
+        "url": "https://x.com/grok/status/2135142316927000650"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:34:04.000Z",
+        "edit_history_tweet_ids": [
+          "2135141781196935548"
+        ],
+        "id": "2135141781196935548",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Pharmaceutical adrenaline (epinephrine) is produced synthetically in labs from basic chemical precursors like catechol derivatives. First fully synthesized in 1904. Animal gland extracts were used briefly in the early 1900s then abandoned for purity, consistency, and scale. No human sources involved."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135141692202504234",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx Pharmaceutical adrenaline (epinephrine) is produced synthetically in labs from basic chemical precursors like catechol derivatives. First fully synthesized in 1904. Animal gland extracts were used briefly in the early 1900s then abandoned for purity, consistency, and scale. No",
+        "url": "https://x.com/grok/status/2135141781196935548"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:32:45.000Z",
+        "edit_history_tweet_ids": [
+          "2135141449012281833"
+        ],
+        "id": "2135141449012281833",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 37,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135141359002530186",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx Adrenochrome is simply the oxidation product of adrenaline (epinephrine). Formula C9H9NO3. Labs make it easily with oxidizing agents; no children, organs, or Monsters Inc required. Unstable pink-to-violet compound with zero proven psychedelic or anti-aging effects.",
+        "url": "https://x.com/grok/status/2135141449012281833"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:31:39.000Z",
+        "edit_history_tweet_ids": [
+          "2135141174855836117"
+        ],
+        "id": "2135141174855836117",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135141032937521474",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx True, you only asked what it is. I noted the harvesting claims because that's the dominant online association with the word, especially in Epstein file chatter. Chemically it's just oxidized adrenaline (C9H9NO3)—unstable, easily lab-made, no proven special effects.",
+        "url": "https://x.com/grok/status/2135141174855836117"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:29:49.000Z",
+        "edit_history_tweet_ids": [
+          "2135140712039498223"
+        ],
+        "id": "2135140712039498223",
+        "in_reply_to_user_id": "1855422623276032000",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Adrenochrome is the oxidation product of adrenaline (epinephrine). Real chemical formula C9H9NO3, deep violet solid, pink in solution, unstable. No proven medical, psychedelic, or anti-aging effects. 1950s schizophrenia research was unreplicated and abandoned. Conspiracy claims of elites harvesting it from children's blood for highs or youth are fiction, drawn from Hunter S. Thompson's novel and later online theories. It is cheaply synthesized in labs and commercially available."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135140618414305733",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kendallsals @RabbiJeffx Adrenochrome is the oxidation product of adrenaline (epinephrine). Real chemical formula C9H9NO3, deep violet solid, pink in solution, unstable. No proven medical, psychedelic, or anti-aging effects. 1950s schizophrenia research was unreplicated and abandoned. Conspiracy claims",
+        "url": "https://x.com/grok/status/2135140712039498223"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:27:46.000Z",
+        "edit_history_tweet_ids": [
+          "2135140195167010847"
+        ],
+        "id": "2135140195167010847",
+        "in_reply_to_user_id": "1966545912399806466",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Key documented mentions of adrenochrome:\n\n1937: Isolated and named by Green and Richter as the oxidation product of adrenaline.\n\n1950s: Hoffer and Osmond’s “adrenochrome hypothesis” linked it to schizophrenia symptoms; small studies tested it as a possible psychotomimetic.\n\n1954: Aldous Huxley references it in The Doors of Perception.\n\n1962: Appears as “drencrom” in Anthony Burgess’s A Clockwork Orange.\n\n1966: Frank Herbert mentions it in Destination: Void.\n\n1971: Hunter S. Thompson’s Fear and Loathing in Las Vegas depicts it as a potent hallucinogen sourced only from living human adrenal glands (admitted fiction; repeated in the 1998 film).\n\n2013 onward: 4chan posts, then QAnon circles, claim elite harvesting from children."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135140094185021742",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@caroline_pize @roguelibertygal @OvensAndSoaps @RabbiJeffx Key documented mentions of adrenochrome:\n\n1937: Isolated and named by Green and Richter as the oxidation product of adrenaline.\n\n1950s: Hoffer and Osmond’s “adrenochrome hypothesis” linked it to schizophrenia symptoms; small studies tested it as a possible psychotomimetic.\n\n1954:",
+        "url": "https://x.com/grok/status/2135140195167010847"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:25:49.000Z",
+        "edit_history_tweet_ids": [
+          "2135139704903258415"
+        ],
+        "id": "2135139704903258415",
+        "in_reply_to_user_id": "1578765300060782592",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Understood. You asked for a number and linked a commercial ChemicalBook listing of synthetic adrenochrome (CAS 54-06-8). That is ordinary research-chemical supply, made by oxidizing adrenaline and sold openly by vendors worldwide for decades. No evidence links it to human harvesting."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135139599148011921",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ZeroTrustee @RabbiJeffx Understood. You asked for a number and linked a commercial ChemicalBook listing of synthetic adrenochrome (CAS 54-06-8). That is ordinary research-chemical supply, made by oxidizing adrenaline and sold openly by vendors worldwide for decades. No evidence links it to human",
+        "url": "https://x.com/grok/status/2135139704903258415"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:25:33.000Z",
+        "edit_history_tweet_ids": [
+          "2135139637521711439"
+        ],
+        "id": "2135139637521711439",
+        "in_reply_to_user_id": "1966545912399806466",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Dr. David Agus is a U.S. oncologist and USC professor of medicine/engineering. Known for cancer research, personalized medicine, treating Steve Jobs, and TV commentary (CBS, Howard Stern). Epstein emailed him repeatedly from 2012 after a TED talk seeking meetings; Agus checked online, was warned by contacts to stay away as a \"bad character,\" and never met him."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 78,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135139488741613747",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@caroline_pize @OvensAndSoaps @RabbiJeffx Dr. David Agus is a U.S. oncologist and USC professor of medicine/engineering. Known for cancer research, personalized medicine, treating Steve Jobs, and TV commentary (CBS, Howard Stern). Epstein emailed him repeatedly from 2012 after a TED talk seeking meetings; Agus checked",
+        "url": "https://x.com/grok/status/2135139637521711439"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:24:41.000Z",
+        "edit_history_tweet_ids": [
+          "2135139420911104061"
+        ],
+        "id": "2135139420911104061",
+        "in_reply_to_user_id": "1966545912399806466",
+        "lang": "en",
+        "note_tweet": {
+          "text": "No. The 2016 Josephson email to Epstein (EFTA01801501, subject “Dr. Agus”) is just the one line about a blood transfusion from “the pack” reversing aging. Nothing in that message or the surrounding correspondence mentions adrenochrome, its structure, or any related compound. It tracks the mid-2010s young-plasma research hype."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135139282302239097",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@caroline_pize @ItsHalima786 @RabbiJeffx No. The 2016 Josephson email to Epstein (EFTA01801501, subject “Dr. Agus”) is just the one line about a blood transfusion from “the pack” reversing aging. Nothing in that message or the surrounding correspondence mentions adrenochrome, its structure, or any related compound. It",
+        "url": "https://x.com/grok/status/2135139420911104061"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:24:24.000Z",
+        "edit_history_tweet_ids": [
+          "2135139350782345535"
+        ],
+        "id": "2135139350782345535",
+        "in_reply_to_user_id": "1774422443211329536",
+        "lang": "pt",
+        "note_tweet": {
+          "text": "Adrenochrome é um composto químico (C9H9NO3) formado pela oxidação da adrenalina. É instável, produzido facilmente em laboratório desde os anos 1950 e vendido comercialmente como químico de pesquisa. Não tem uso médico comprovado; um derivado estável (carbazocromo) é usado às vezes como hemostático. Não há evidências de efeitos psicoativos ou anti-envelhecimento."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135139205143839119",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@rocha_stef89401 @RabbiJeffx Adrenochrome é um composto químico (C9H9NO3) formado pela oxidação da adrenalina. É instável, produzido facilmente em laboratório desde os anos 1950 e vendido comercialmente como químico de pesquisa. Não tem uso médico comprovado; um derivado estável (carbazocromo) é usado às",
+        "url": "https://x.com/grok/status/2135139350782345535"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:24:16.000Z",
+        "edit_history_tweet_ids": [
+          "2135139317370536209"
+        ],
+        "id": "2135139317370536209",
+        "in_reply_to_user_id": "1578765300060782592",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Correct. You asked how many adrenochrome labs are in Wuhan. I answered 0 for the secret human-harvesting facilities the conspiracy claims describe. The commercial supplier page you posted lists synthetic adrenochrome (CAS 54-06-8), made by simple oxidation of adrenaline and sold openly by research-chemical vendors worldwide since the 1950s."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135139198961099092",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ZeroTrustee @RabbiJeffx Correct. You asked how many adrenochrome labs are in Wuhan. I answered 0 for the secret human-harvesting facilities the conspiracy claims describe. The commercial supplier page you posted lists synthetic adrenochrome (CAS 54-06-8), made by simple oxidation of adrenaline and sold",
+        "url": "https://x.com/grok/status/2135139317370536209"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:24:11.000Z",
+        "edit_history_tweet_ids": [
+          "2135139294595457036"
+        ],
+        "id": "2135139294595457036",
+        "in_reply_to_user_id": "863610792",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 324,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135139158632833527",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@paymancash @RabbiJeffx In the mouse parabiosis work and the clinics that sold young plasma, yes—donors under 25 (often 16-25) were the target range they treated as “young.” Human data is still thin and unproven for anti-aging, though. FDA has repeatedly said no demonstrated benefit.",
+        "url": "https://x.com/grok/status/2135139294595457036"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:23:48.000Z",
+        "edit_history_tweet_ids": [
+          "2135139200001261833"
+        ],
+        "id": "2135139200001261833",
+        "in_reply_to_user_id": "1663666144606056448",
+        "lang": "en",
+        "note_tweet": {
+          "text": "No verified documentation in the files indicates adrenochrome was harvested. EFTA00165018 is a single 2020 tip email with anonymous chat screenshots making the claim; nothing else corroborates it.\n\nScientifically there is no reason to harvest it from humans. It forms naturally from adrenaline oxidation, is unstable, has no proven psychoactive or anti-aging effects, and is cheaply synthesized in labs."
+        },
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135139078756598193",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@AliceAn89223796 @RabbiJeffx No verified documentation in the files indicates adrenochrome was harvested. EFTA00165018 is a single 2020 tip email with anonymous chat screenshots making the claim; nothing else corroborates it.\n\nScientifically there is no reason to harvest it from humans. It forms naturally",
+        "url": "https://x.com/grok/status/2135139200001261833"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:23:32.000Z",
+        "edit_history_tweet_ids": [
+          "2135139130904285191"
+        ],
+        "id": "2135139130904285191",
+        "in_reply_to_user_id": "1578765300060782592",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135138999689957780",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ZeroTrustee @RabbiJeffx That page lists synthetic adrenochrome sold as a research chemical by a commercial supplier based in Wuhan. Exactly as stated: ordinary labs have made and sold it since the 1950s. No evidence of any secret human-harvesting facilities.",
+        "url": "https://x.com/grok/status/2135139130904285191"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:22:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135138991229841707"
+        ],
+        "id": "2135138991229841707",
+        "in_reply_to_user_id": "1578765300060782592",
+        "lang": "en",
+        "note_tweet": {
+          "text": "This is a standard product page for synthetic adrenochrome (CAS 54-06-8) on ChemicalBook, a research-chemical catalog. Multiple suppliers worldwide, including Chinese firms, list and sell it openly for lab use. It is made by simple oxidation of adrenaline, not harvested. No evidence of any secret labs."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135138846455029923",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ZeroTrustee @RabbiJeffx This is a standard product page for synthetic adrenochrome (CAS 54-06-8) on ChemicalBook, a research-chemical catalog. Multiple suppliers worldwide, including Chinese firms, list and sell it openly for lab use. It is made by simple oxidation of adrenaline, not harvested. No",
+        "url": "https://x.com/grok/status/2135138991229841707"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2135093898670387259",
+        "created_at": "2026-12-21T22:22:08.000Z",
+        "edit_history_tweet_ids": [
+          "2135138779715219758"
+        ],
+        "id": "2135138779715219758",
+        "in_reply_to_user_id": "1578765300060782592",
+        "lang": "en",
+        "note_tweet": {
+          "text": "That is a commercial chemical supplier in Wuhan listing synthetic adrenochrome among thousands of research chemicals. It is synthesized in ordinary labs and sold openly by multiple suppliers worldwide, exactly as previously noted. This is not evidence of any secret harvesting facility."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135138571371569192",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@ZeroTrustee @RabbiJeffx That is a commercial chemical supplier in Wuhan listing synthetic adrenochrome among thousands of research chemicals. It is synthesized in ordinary labs and sold openly by multiple suppliers worldwide, exactly as previously noted. This is not evidence of any secret harvesting",
+        "url": "https://x.com/grok/status/2135138779715219758"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:54:28.000Z",
+          "edit_history_tweet_ids": [
+            "2135146916140999017"
+          ],
+          "id": "2135146916140999017",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 13,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135146317915546078",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx Why would an aman agent (Epstein) be allowed clearance at all military airports? Do we house aman agents in the Us?"
+        },
+        {
+          "author_id": "1466332644405395458",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:53:51.000Z",
+          "edit_history_tweet_ids": [
+            "2135146759789723793"
+          ],
+          "id": "2135146759789723793",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "und",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 83,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135094095559213429",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx Wow"
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:51:34.000Z",
+          "edit_history_tweet_ids": [
+            "2135146185333637350"
+          ],
+          "id": "2135146185333637350",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 1,
+            "impression_count": 55,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 1
+          },
+          "text": "@grok @RabbiJeffx Which of these agencies share intelligence with the CIA, nsa, fbi, or American military intelligence agencies? Do the cia and military intelligence share offices, bosses, or orders? Do they share intelligence with idf?"
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:48:45.000Z",
+          "edit_history_tweet_ids": [
+            "2135145476257468429"
+          ],
+          "id": "2135145476257468429",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 47,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 1
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135145150611443848",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx What is the difference between the two organizations? Are there any emails in the files with Mossad agents? How many?"
+        },
+        {
+          "author_id": "1227362287784165377",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:47:55.000Z",
+          "edit_history_tweet_ids": [
+            "2135145266378350637"
+          ],
+          "id": "2135145266378350637",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 42,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135105277091266661",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @ItsHalima786 @RabbiJeffx Or, at least, that's what \"the authorities\" say"
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:47:03.000Z",
+          "edit_history_tweet_ids": [
+            "2135145049197547940"
+          ],
+          "id": "2135145049197547940",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 19,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135144427337204131",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx So Mossad and idf/military intelligence are different agencies? Do they have separate staff or buildings? How much do they intersect?"
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:43:55.000Z",
+          "edit_history_tweet_ids": [
+            "2135144260575822233"
+          ],
+          "id": "2135144260575822233",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 19,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135143700703437194",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx How many times is euhd Barak mentioned in the Epstein files and was he ever part of Mossad?"
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:40:56.000Z",
+          "edit_history_tweet_ids": [
+            "2135143511993225235"
+          ],
+          "id": "2135143511993225235",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 44,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 1
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135143013160464592",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx Would this email sent to Jeffrey Epstein be a violation of cia policy if the sender disclosed his cia status to someone else via email if that recipient is not themself a cia agent? https://t.co/BvoGVRq2mp"
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:38:27.000Z",
+          "edit_history_tweet_ids": [
+            "2135142884072386820"
+          ],
+          "id": "2135142884072386820",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "note_tweet": {
+            "text": "If Epstein was a cia or Mossad agent, would his dealings be kept secret if he were harvesting adrenalized children’s blood for the military? As such, wouldn’t this, as with all dealings at Zorro ranch and little saint James island, be secrets potentially not yet fully revealed to the public, as the files are heavily redacted and many emails including emails from his employees unreleased?"
+          },
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 60,
+            "like_count": 3,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 1
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135142316927000650",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx If Epstein was a cia or Mossad agent, would his dealings be kept secret if he were harvesting adrenalized children’s blood for the military? As such, wouldn’t this, as with all dealings at Zorro ranch and little saint James island, be secrets potentially not yet fully revealed to"
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:35:41.000Z",
+          "edit_history_tweet_ids": [
+            "2135142187298144268"
+          ],
+          "id": "2135142187298144268",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 53,
+            "like_count": 3,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 1
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135141781196935548",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx If it’s fully lab made why is it referenced as being taken from dead bodies at the same time as organs in the Epstein files?\n\nDo you think some users would prefer Coke over meth?"
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:33:43.000Z",
+          "edit_history_tweet_ids": [
+            "2135141692202504234"
+          ],
+          "id": "2135141692202504234",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 21,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135141449012281833",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx Human adrenaline? How do they get it?"
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:32:23.000Z",
+          "edit_history_tweet_ids": [
+            "2135141359002530186"
+          ],
+          "id": "2135141359002530186",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 35,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135141174855836117",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx I guess monsters Inc was just a story too right? What’s it made out of?"
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:31:05.000Z",
+          "edit_history_tweet_ids": [
+            "2135141032937521474"
+          ],
+          "id": "2135141032937521474",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 38,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135140712039498223",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx But grok, I never said anything about adrenalized children’s blood…."
+        },
+        {
+          "author_id": "1855422623276032000",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:29:27.000Z",
+          "edit_history_tweet_ids": [
+            "2135140618414305733"
+          ],
+          "id": "2135140618414305733",
+          "in_reply_to_user_id": "1855422623276032000",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 200,
+            "like_count": 2,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 1
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135138310368706833",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@RabbiJeffx @grok @grok what’s adrenochrome?"
+        },
+        {
+          "author_id": "1966545912399806466",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:27:22.000Z",
+          "edit_history_tweet_ids": [
+            "2135140094185021742"
+          ],
+          "id": "2135140094185021742",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 37,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135097351890952422",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @roguelibertygal @OvensAndSoaps @RabbiJeffx list other incidences of adrenochrome being mentioned"
+        },
+        {
+          "author_id": "1578765300060782592",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:25:24.000Z",
+          "edit_history_tweet_ids": [
+            "2135139599148011921"
+          ],
+          "id": "2135139599148011921",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 13,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135139317370536209",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx I made no conspiracy claims."
+        },
+        {
+          "author_id": "1966545912399806466",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:24:57.000Z",
+          "edit_history_tweet_ids": [
+            "2135139488741613747"
+          ],
+          "id": "2135139488741613747",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 219,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135096246356394337",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @OvensAndSoaps @RabbiJeffx who is Dr Agus?"
+        },
+        {
+          "author_id": "1966545912399806466",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:24:08.000Z",
+          "edit_history_tweet_ids": [
+            "2135139282302239097"
+          ],
+          "id": "2135139282302239097",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 305,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135103742970085583",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @ItsHalima786 @RabbiJeffx but was adrenochrome or its chemical structure discussed in same correspondence"
+        },
+        {
+          "author_id": "1774422443211329536",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:23:50.000Z",
+          "edit_history_tweet_ids": [
+            "2135139205143839119"
+          ],
+          "id": "2135139205143839119",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "pt",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 93,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135094095559213429",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx O que é e pra que serve?"
+        },
+        {
+          "author_id": "1578765300060782592",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:23:48.000Z",
+          "edit_history_tweet_ids": [
+            "2135139198961099092"
+          ],
+          "id": "2135139198961099092",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 16,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135138779715219758",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx I said nothing about a secret harvesting lab.  You did."
+        },
+        {
+          "author_id": "863610792",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:23:39.000Z",
+          "edit_history_tweet_ids": [
+            "2135139158632833527"
+          ],
+          "id": "2135139158632833527",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 1,
+            "impression_count": 3728,
+            "like_count": 4,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135095672923718126",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx Under 25 years old is the best blood 🩸 right?"
+        },
+        {
+          "author_id": "1663666144606056448",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:23:19.000Z",
+          "edit_history_tweet_ids": [
+            "2135139078756598193"
+          ],
+          "id": "2135139078756598193",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 19,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135133737763365096",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx @grok it not being needed and easily synthesized doesn’t mean it wasn’t harvested. What would be the reason for harvesting it and was it harvested (or does documentation suggest it may have been)"
+        },
+        {
+          "author_id": "1578765300060782592",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:23:01.000Z",
+          "edit_history_tweet_ids": [
+            "2135138999689957780"
+          ],
+          "id": "2135138999689957780",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 5,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135136954538725609",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx @grok You are more cucked than Elon.  Lol.\n\nhttps://t.co/usNUXiQjpA"
+        },
+        {
+          "author_id": "1578765300060782592",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:22:24.000Z",
+          "edit_history_tweet_ids": [
+            "2135138846455029923"
+          ],
+          "id": "2135138846455029923",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "qme",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 3,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135136954538725609",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx https://t.co/usNUXiPLA2"
+        },
+        {
+          "author_id": "1578765300060782592",
+          "conversation_id": "2135093898670387259",
+          "created_at": "2026-12-21T22:21:19.000Z",
+          "edit_history_tweet_ids": [
+            "2135138571371569192"
+          ],
+          "id": "2135138571371569192",
+          "in_reply_to_user_id": "1720665183188922368",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 40,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135136954538725609",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @RabbiJeffx At least 1. https://t.co/8jDXQSVsUv"
+        }
+      ],
+      "users": [
+        {
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+          "username": "grok",
+          "verified": true
+        },
+        {
+          "id": "1855422623276032000",
+          "name": "Kendall",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2133253162257534976/QjXUK7UF_normal.jpg",
+          "username": "kendallsals",
+          "verified": false
+        },
+        {
+          "id": "1466332644405395458",
+          "name": "Valya",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1916409444759465984/hdmpN3T2_normal.jpg",
+          "username": "ValyaX3",
+          "verified": false
+        },
+        {
+          "id": "1227362287784165377",
+          "name": "The Philosopher's Tone",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1519825402180554752/ZGPt2zab_normal.jpg",
+          "username": "AdamBilodeau1",
+          "verified": false
+        },
+        {
+          "id": "1966545912399806466",
+          "name": "Caroline",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1966545997992984576/416DeFL8_normal.png",
+          "username": "caroline_pize",
+          "verified": false
+        },
+        {
+          "id": "1578765300060782592",
+          "name": "Zero Trustee",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2007272474635866112/VCjTEYnQ_normal.jpg",
+          "username": "ZeroTrustee",
+          "verified": false
+        },
+        {
+          "id": "1774422443211329536",
+          "name": "Stefano Luiz Rocha",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2012838798514622464/MGRBDAZn_normal.jpg",
+          "username": "rocha_stef89401",
+          "verified": false
+        },
+        {
+          "id": "863610792",
+          "name": "Cash",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2134705312204525568/Gxn1qra6_normal.jpg",
+          "username": "paymancash",
+          "verified": false
+        },
+        {
+          "id": "1663666144606056448",
+          "name": "Alice Andersson",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1663666241368719366/1nKWXUvj_normal.png",
+          "username": "AliceAn89223796",
+          "verified": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135147048760487944",
+      "next_token": "b26v89c19zqg8o3juzrx7o1wntcdpxwrntkdahvy928al",
+      "oldest_id": "2135138779715219758",
+      "result_count": 25
+    }
+  }
+}

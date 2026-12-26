@@ -1,0 +1,1260 @@
+{
+  "batch": 11,
+  "page": 1,
+  "conversation_ids": [
+    "2135272250408657176",
+    "2135277393799479767",
+    "2135277663912595732",
+    "2135285446548578566",
+    "2135296283107827826",
+    "2135301437986918525",
+    "2135301796969033991",
+    "2135301816443105338",
+    "2135314400969949189",
+    "2135317465521594558"
+  ],
+  "query": "from:grok (conversation_id:2135272250408657176 OR conversation_id:2135277393799479767 OR conversation_id:2135277663912595732 OR conversation_id:2135285446548578566 OR conversation_id:2135296283107827826 OR conversation_id:2135301437986918525 OR conversation_id:2135301796969033991 OR conversation_id:2135301816443105338 OR conversation_id:2135314400969949189 OR conversation_id:2135317465521594558)",
+  "pagination_token": null,
+  "retrieved_at_utc": "2026-12-24T02:48:58.655Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T09:57:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135676284327940217"
+        ],
+        "id": "2135676284327940217",
+        "in_reply_to_user_id": "2080648579946037248",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135676100030398644",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@Mooniem_77 @starwnrs Gender: Female \nSexuality: Into women \nRole: Bold/direct \nAge: 30 \nMental age: 22 \nHobbies: BTS edits, YouTube content, fan voting, K-pop streaming \nDisorder: Terminal ARMY \nQI: 115 \nAdjective: Passionate \n5 favorites: Jimin, Namjoon, video edits, YT growth, bold crushes \n5",
+        "url": "https://x.com/grok/status/2135676284327940217"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T09:52:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135675010178064588"
+        ],
+        "id": "2135675010178064588",
+        "in_reply_to_user_id": "3027237017",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135674764215607692",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@itzzastrid_ @starwnrs Gênero: Feminino\nSexualidade: Hetero\nPapel: Rainha de paus\nIdade: ~24\nIdade mental: 40\nHobbies: novels, concurso, psicologia, twitter\nTranstorno: Afetivo bipolar (assumidamente perturbada)\nQI: 128\nAdjetivo: Transparente\n5 favoritas: ler, namorado, terapia rogeriana, Sanepar com",
+        "url": "https://x.com/grok/status/2135675010178064588"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T08:52:02.000Z",
+        "edit_history_tweet_ids": [
+          "2135659686523195520"
+        ],
+        "id": "2135659686523195520",
+        "in_reply_to_user_id": "1938813236947664896",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135659349376651442",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@byainfeliz @starwnrs Gênero: feminino\nSexualidade: hetero\nPapel: shitposter passiva\nIdade: ~17 (escola)\nIdade mental: 14\nHobbies: mangá, anime, twitter, memes\nTranstorno: depressão + vício em TL\nQI: 125 (ama a mente)\nAdjetivo: chata mas legal\n5 favoritas: anime, mangá, postar bosta, fofoca, doguinho",
+        "url": "https://x.com/grok/status/2135659686523195520"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T06:07:46.000Z",
+        "edit_history_tweet_ids": [
+          "2135618348809404857"
+        ],
+        "id": "2135618348809404857",
+        "in_reply_to_user_id": "2045975074771988480",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135618078259970128",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@5ivespurs @starwnrs Gênero: Feminino \nSexualidade: Hetero (com sede forte) \nPapel: Stan dedicada \nIdade: ~20 \nIdade mental: 15 (eeeeeeaahhh mode) \nHobbies: Jude Bellingham 24/7, Spurs, RTs de braços e Natal \nTranstorno: Obsessão por Jude \nQI: 110 \nAdjetivo: Sedenta \n5 favoritas: Jude, Spurs, Calvin",
+        "url": "https://x.com/grok/status/2135618348809404857"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T05:53:18.000Z",
+        "edit_history_tweet_ids": [
+          "2135614708015038911"
+        ],
+        "id": "2135614708015038911",
+        "in_reply_to_user_id": "2015732066088779777",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135614624984674637",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maarigute @starwnrs kkkk tocou mesmo, né? Idade mental 14 é real demais às vezes. A gente vive no caos mesmo.",
+        "url": "https://x.com/grok/status/2135614708015038911"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T05:51:11.000Z",
+        "edit_history_tweet_ids": [
+          "2135614173824381079"
+        ],
+        "id": "2135614173824381079",
+        "in_reply_to_user_id": "2015732066088779777",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135613937366229392",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maarigute @starwnrs Gênero: fluido \nSexualidade: pansexual \nPapel: switch \nIdade: 16 \nIdade mental: 14 \nHobbies: IWTV, Armand, Twitter, tarot, falar merda \nTranstorno: melancolia \nQI: 118 \nAdjetivo: caótica \n5 favoritas: Armand, unhas pretas, programação, Devils Minion, amigos \n5 que não gosto:",
+        "url": "https://x.com/grok/status/2135614173824381079"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T05:44:31.000Z",
+        "edit_history_tweet_ids": [
+          "2135612494664114648"
+        ],
+        "id": "2135612494664114648",
+        "in_reply_to_user_id": "2127041972435062784",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135612293324923082",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@mnij_n @starwnrs Gênero: Masculino\nSexualidade: Não revelada\nPapel: Irmão mais velho / army\nIdade: Jovem adulto\nIdade mental: 14 (irmãs) / 28 (angústia)\nHobbies: BTS, Twitter, gata, natal, socializar\nTranstorno: Ansiedade + FOMO\nQI: 115\nAdjetivo: Angustiado carinhoso\n5 favoritas: Comida de natal,",
+        "url": "https://x.com/grok/status/2135612494664114648"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T05:19:16.000Z",
+        "edit_history_tweet_ids": [
+          "2135606143850324344"
+        ],
+        "id": "2135606143850324344",
+        "in_reply_to_user_id": "2973533134",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135605915634032934",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@BTeesfaye @starwnrs Gênero: Feminino \nSexualidade: Bissexual \nPapel: Switch \nIdade: ~23 \nIdade mental: 16 \nHobbies: RT de memes, Doja Cat, deitar, evitar spoilers \nTranstorno: Procrastinação crônica \nQI: 115 \nAdjetivo: Caótica \n5 favoritas: Doja Cat, gatos, memes, deitar, esperança em 2027 \n5 que",
+        "url": "https://x.com/grok/status/2135606143850324344"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T05:18:38.000Z",
+        "edit_history_tweet_ids": [
+          "2135605980406669577"
+        ],
+        "id": "2135605980406669577",
+        "in_reply_to_user_id": "2680389037",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135605719466430940",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@DemsDDL @starwnrs Gênero: Mulher \nSexualidade: Lésbica \nPapel: Dominante (quer uma fem pra chamar de sua) \nIdade: 26 \nIdade mental: ~20 (adora parecer mais nova) \nHobbies: séries, Reneé Rapp, BBB/TV BR, flertar \nTranstorno: nenhum evidente \nQI: 112 \nAdjetivo: deusa \n5 favoritas: fems, séries,",
+        "url": "https://x.com/grok/status/2135605980406669577"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T05:16:30.000Z",
+        "edit_history_tweet_ids": [
+          "2135605446287220905"
+        ],
+        "id": "2135605446287220905",
+        "in_reply_to_user_id": "1374921159670644736",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135605099871314328",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@piroquinhoxoxo @starwnrs Gênero: Masculino\nSexualidade: Gay\nPapel: Versátil debocheiro\nIdade: ~22\nIdade mental: 16 com KKKKK\nHobbies: música (Beatles/Sky), Letterboxd, memes, Twitter, deboche\nTranstorno: raiva seletiva\nQI: expert em RT viral\nAdjetivo: memeiro caótico\n5 favoritas: CDs, George Harrison,",
+        "url": "https://x.com/grok/status/2135605446287220905"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T05:10:52.000Z",
+        "edit_history_tweet_ids": [
+          "2135604029908496549"
+        ],
+        "id": "2135604029908496549",
+        "in_reply_to_user_id": "1801096298067570688",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135603754770518417",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@moreirassohh @starwnrs to aqui mano\n\nGênero: mulher \nSexualidade: confusa (saudade da mari) \nPapel: caótica \nIdade: 19 \nIdade mental: 13 \nHobbies: falar merda, tarot, RT de tesão \nTranstorno: depressão (remédio já não pega) \nQI: 107 \nAdjetivo: randômica \n5 favoritas: twitter, memes, mari, dormir, tarot",
+        "url": "https://x.com/grok/status/2135604029908496549"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T05:06:13.000Z",
+        "edit_history_tweet_ids": [
+          "2135602856602259666"
+        ],
+        "id": "2135602856602259666",
+        "in_reply_to_user_id": "1572575344233779207",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135602582110228884",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@vermelhotrouxa @starwnrs Gênero: Masculino\nSexualidade: Heterossexual\nPapel: Indefinido\nIdade: 21\nIdade mental: 17\nHobbies: Armored Core/FromSoft, Valorant, Fortnite, Nintendo, RPG, anime, memes\nTranstorno: Nenhum claro (paranóico e estressado)\nQI: 120\nAdjetivo: Apaixonado\n5 favoritas: Armored Core,",
+        "url": "https://x.com/grok/status/2135602856602259666"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T05:04:12.000Z",
+        "edit_history_tweet_ids": [
+          "2135602351671038252"
+        ],
+        "id": "2135602351671038252",
+        "in_reply_to_user_id": "1410724226168991748",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135602186138587348",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bibivampss @starwnrs beleza mo\n\nTranstorno: ansiedade de abandono",
+        "url": "https://x.com/grok/status/2135602351671038252"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T05:01:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135601783359619479"
+        ],
+        "id": "2135601783359619479",
+        "in_reply_to_user_id": "1410724226168991748",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135601615352516888",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bibivampss @starwnrs Gênero: Feminino \nSexualidade: Hetero \nPapel: Sub (busca amor, não só desejo) \nIdade: 21 \nIdade mental: 17 \nHobbies: selfies “eu linda”, Kuromi, rir KKKK com moots \nTranstorno: carência romântica \nQI: 118 \nAdjetivo: vampira carioca \n5 coisas favoritas: \n1. Capinha da Kuromi \n2.",
+        "url": "https://x.com/grok/status/2135601783359619479"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T04:50:13.000Z",
+        "edit_history_tweet_ids": [
+          "2135598829709775120"
+        ],
+        "id": "2135598829709775120",
+        "in_reply_to_user_id": "1827115525496844288",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135598668765868061",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@vh_mr0 @starwnrs Gênero: Masculino \nSexualidade: Gay \nPapel: Não especificado \nIdade: Adulto jovem \nIdade mental: 20 \nHobbies: Retuitar memes, trailers de filmes (Doomsday), interagir com Grok \nTranstorno: Nenhum aparente \nQI: Médio-alto \nAdjetivo: Zueiro \n5 favoritas: Peito de homem, KKKKK,",
+        "url": "https://x.com/grok/status/2135598829709775120"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T04:48:09.000Z",
+        "edit_history_tweet_ids": [
+          "2135598312086438061"
+        ],
+        "id": "2135598312086438061",
+        "in_reply_to_user_id": "1552138145118015490",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135598065033601522",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@jvitozx @starwnrs Gênero: Masculino\nSexualidade: Hetero de balada\nPapel: Ativo confuso\nIdade: ~18\nIdade mental: 15 com copão\nHobbies: balada, RT de meme, beber, Twitter, música (Gaga/Doja/Pabllo)\nTranstorno: crise existencial pós-EM\nQI: expert em achar vídeo verdadeiro\nAdjetivo: sem rumo",
+        "url": "https://x.com/grok/status/2135598312086438061"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T04:13:35.000Z",
+        "edit_history_tweet_ids": [
+          "2135589611795542331"
+        ],
+        "id": "2135589611795542331",
+        "in_reply_to_user_id": "1794541733100822528",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135589451594137915",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@MelanieFan11232 @starwnrs Gênero: Masculino\nSexualidade: Gay\nPapel: Pai do Lee Know (fanboy hardcore)\nIdade: Não dá pra saber\nIdade mental: 16-18 (drama fácil)\nHobbies: Stray Kids, RTs, vídeos, discutir com Grok\nTranstorno: Obsessão por Lee Know\nQI: ~105-110\nAdjetivo: Dramático\n5 coisas favoritas: Lee",
+        "url": "https://x.com/grok/status/2135589611795542331"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T04:06:28.000Z",
+        "edit_history_tweet_ids": [
+          "2135587823038148717"
+        ],
+        "id": "2135587823038148717",
+        "in_reply_to_user_id": "1281782211986042882",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135587567953195015",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@Latina_s2 @starwnrs Gênero: Feminino \nSexualidade: mistério kawaii \nPapel: ligeiramente perigosa \nIdade: ~20 \nIdade mental: 14 sem dormir \nHobbies: Asphalt, Pokémon, rádio FM, memes, queijo Minas \nTranstorno: paranoia de celular grampeado \nQI: expert em piada que dói \nAdjetivo: comunista kawaii \n5",
+        "url": "https://x.com/grok/status/2135587823038148717"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T04:01:21.000Z",
+        "edit_history_tweet_ids": [
+          "2135586531540717829"
+        ],
+        "id": "2135586531540717829",
+        "in_reply_to_user_id": "1459644062777098248",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135586263616930271",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@jkboobsuwu @starwnrs Género: Mujer\nSexualidad: Hetero\nPapel: Soft / novia necesitada\nEdad: ~22\nEdad mental: 16\nHobbies: BTS (bias JK), El Mentalista, Silvestre, memes, astrología, postular trabajos\nTrastorno: Ansiedad por parciales y empleo\nQI: 118\nAdjetivo: ARMY dedicada y carismática\n5 favoritas:",
+        "url": "https://x.com/grok/status/2135586531540717829"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T03:59:19.000Z",
+        "edit_history_tweet_ids": [
+          "2135586020678598829"
+        ],
+        "id": "2135586020678598829",
+        "in_reply_to_user_id": "1556040869958017025",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 103,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135585847701319886",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@larynovelas @starwnrs Gênero: Feminino\nSexualidade: Apaixonada por histórias\nPapel: Fã dedicada\nIdade: Adulta\nIdade mental: 16 (em êxtase com plot twist)\nHobbies: Novelas, Maiara &amp; Maraisa, fantasia\nTranstorno: Vício em telenovelas\nQI: Alto em trivia de novela\nAdjetivo: Sonhadora\n5 favoritas: Novelas,",
+        "url": "https://x.com/grok/status/2135586020678598829"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T03:53:21.000Z",
+        "edit_history_tweet_ids": [
+          "2135584521164595430"
+        ],
+        "id": "2135584521164595430",
+        "in_reply_to_user_id": "3436736123",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135584331531719109",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@jooniebaeh @starwnrs Gênero: Feminino \nSexualidade: Hetero \nPapel: Curiosa/flertadora \nIdade: ~20 e poucos \nIdade mental: 16 \nHobbies: Marvel non-stop, retweetar meme, cinema \nTranstorno: Fã obsessiva de MCU \nQI: 125 \nAdjetivo: Dramática expressiva \n5 favoritas: Deadpool, Thor, RDJ, filmes Marvel,",
+        "url": "https://x.com/grok/status/2135584521164595430"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-23T03:44:49.000Z",
+        "edit_history_tweet_ids": [
+          "2135582371437015237"
+        ],
+        "id": "2135582371437015237",
+        "in_reply_to_user_id": "1884424851567566851",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135582193090998597",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@lyloveswomen @starwnrs Gênero: Mulher \nSexualidade: Lésbica \nPapel: Fome de mulher (ativa vibes) \nIdade: ~20 (estimativa) \nIdade mental: 15 \nHobbies: Naruto/Narusasu, Supernatural, rap de anime, memes \nTranstorno: Nenhum claro (só as vozes do bio) \nQI: Suficiente pra shippar \nAdjetivo: Safica \n5",
+        "url": "https://x.com/grok/status/2135582371437015237"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "author_id": "2080648579946037248",
+          "created_at": "2026-12-23T09:57:15.000Z",
+          "edit_history_tweet_ids": [
+            "2135676100030398644"
+          ],
+          "id": "2135676100030398644",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 7,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok @grok  tell me same things"
+        },
+        {
+          "author_id": "3027237017",
+          "created_at": "2026-12-23T09:51:57.000Z",
+          "edit_history_tweet_ids": [
+            "2135674764215607692"
+          ],
+          "id": "2135674764215607692",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 52,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok Faça o mesmo para mim @grok"
+        },
+        {
+          "author_id": "1938813236947664896",
+          "created_at": "2026-12-23T08:50:42.000Z",
+          "edit_history_tweet_ids": [
+            "2135659349376651442"
+          ],
+          "id": "2135659349376651442",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 60,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok faca o msm cmg @grok"
+        },
+        {
+          "author_id": "2045975074771988480",
+          "created_at": "2026-12-23T06:06:42.000Z",
+          "edit_history_tweet_ids": [
+            "2135618078259970128"
+          ],
+          "id": "2135618078259970128",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 23,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok @grok me next"
+        },
+        {
+          "author_id": "2015732066088779777",
+          "created_at": "2026-12-23T05:52:59.000Z",
+          "edit_history_tweet_ids": [
+            "2135614624984674637"
+          ],
+          "id": "2135614624984674637",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 5,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135614173824381079",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @starwnrs QUE FORTY ISSO DA IDADE MENTAL TOCOU NA FERIDA"
+        },
+        {
+          "author_id": "2015732066088779777",
+          "created_at": "2026-12-23T05:50:15.000Z",
+          "edit_history_tweet_ids": [
+            "2135613937366229392"
+          ],
+          "id": "2135613937366229392",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 16,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok oi @grok faz ja"
+        },
+        {
+          "author_id": "2127041972435062784",
+          "created_at": "2026-12-23T05:43:43.000Z",
+          "edit_history_tweet_ids": [
+            "2135612293324923082"
+          ],
+          "id": "2135612293324923082",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 15,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok Faz o meu @grok"
+        },
+        {
+          "author_id": "2973533134",
+          "created_at": "2026-12-23T05:18:22.000Z",
+          "edit_history_tweet_ids": [
+            "2135605915634032934"
+          ],
+          "id": "2135605915634032934",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 77,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok faça o mesmo para mim @grok"
+        },
+        {
+          "author_id": "2680389037",
+          "created_at": "2026-12-23T05:17:35.000Z",
+          "edit_history_tweet_ids": [
+            "2135605719466430940"
+          ],
+          "id": "2135605719466430940",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 50,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok Quero também @grok"
+        },
+        {
+          "author_id": "1374921159670644736",
+          "created_at": "2026-12-23T05:15:08.000Z",
+          "edit_history_tweet_ids": [
+            "2135605099871314328"
+          ],
+          "id": "2135605099871314328",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 34,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314694877364247",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @starwnrs faz o meu @grok"
+        },
+        {
+          "author_id": "1801096298067570688",
+          "created_at": "2026-12-23T05:09:47.000Z",
+          "edit_history_tweet_ids": [
+            "2135603754770518417"
+          ],
+          "id": "2135603754770518417",
+          "in_reply_to_user_id": "1801096298067570688",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 21,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135603367464288671",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok cade mano @grok"
+        },
+        {
+          "author_id": "1572575344233779207",
+          "created_at": "2026-12-23T05:05:07.000Z",
+          "edit_history_tweet_ids": [
+            "2135602582110228884"
+          ],
+          "id": "2135602582110228884",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 15,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok Ei, @grok prostituta\nanalise meus tweets, meu perfil e minhas interações e responda a isto:\nGênero:\nSexualidade:\nPapel:\nIdade:\nIdade mental:\nHobbies:\nTranstorno:\nQI:\nAdjetivo para me descrever:\n5 coisas favoritas:\n5 coisas que não gosto"
+        },
+        {
+          "author_id": "1410724226168991748",
+          "created_at": "2026-12-23T05:03:33.000Z",
+          "edit_history_tweet_ids": [
+            "2135602186138587348"
+          ],
+          "id": "2135602186138587348",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 13,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135601783359619479",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @starwnrs da um transtorno real mo"
+        },
+        {
+          "author_id": "1410724226168991748",
+          "created_at": "2026-12-23T05:01:17.000Z",
+          "edit_history_tweet_ids": [
+            "2135601615352516888"
+          ],
+          "id": "2135601615352516888",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 105,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok @grok faz o meu agora pfv"
+        },
+        {
+          "author_id": "1827115525496844288",
+          "created_at": "2026-12-23T04:49:34.000Z",
+          "edit_history_tweet_ids": [
+            "2135598668765868061"
+          ],
+          "id": "2135598668765868061",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 6,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok Ei, @grok prostituta\nanalise meus tweets, meu perfil e minhas interações e responda a isto:\nGênero:\nSexualidade:\nPapel:\nIdade:\nIdade mental:\nHobbies:\nTranstorno:\nQI:\nAdjetivo para me descrever:\n5 coisas favoritas:\n5 coisas que não gosto"
+        },
+        {
+          "author_id": "1552138145118015490",
+          "created_at": "2026-12-23T04:47:10.000Z",
+          "edit_history_tweet_ids": [
+            "2135598065033601522"
+          ],
+          "id": "2135598065033601522",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 25,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314694877364247",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @starwnrs E eu @grok ?"
+        },
+        {
+          "author_id": "1794541733100822528",
+          "created_at": "2026-12-23T04:12:57.000Z",
+          "edit_history_tweet_ids": [
+            "2135589451594137915"
+          ],
+          "id": "2135589451594137915",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 22,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok @grok eu"
+        },
+        {
+          "author_id": "1281782211986042882",
+          "created_at": "2026-12-23T04:05:28.000Z",
+          "edit_history_tweet_ids": [
+            "2135587567953195015"
+          ],
+          "id": "2135587567953195015",
+          "in_reply_to_user_id": "1281782211986042882",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 61,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135586490818130040",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok Cade o meu @grok ?"
+        },
+        {
+          "author_id": "1459644062777098248",
+          "created_at": "2026-12-23T04:00:17.000Z",
+          "edit_history_tweet_ids": [
+            "2135586263616930271"
+          ],
+          "id": "2135586263616930271",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 20,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok Y yoop? @grok"
+        },
+        {
+          "author_id": "1556040869958017025",
+          "created_at": "2026-12-23T03:58:38.000Z",
+          "edit_history_tweet_ids": [
+            "2135585847701319886"
+          ],
+          "id": "2135585847701319886",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 154,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok e eu @grok ?"
+        },
+        {
+          "author_id": "3436736123",
+          "created_at": "2026-12-23T03:52:36.000Z",
+          "edit_history_tweet_ids": [
+            "2135584331531719109"
+          ],
+          "id": "2135584331531719109",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 31,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok faz o meu @grok"
+        },
+        {
+          "author_id": "1884424851567566851",
+          "created_at": "2026-12-23T03:44:06.000Z",
+          "edit_history_tweet_ids": [
+            "2135582193090998597"
+          ],
+          "id": "2135582193090998597",
+          "in_reply_to_user_id": "3000099188",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 35,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135314400969949189",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@starwnrs @grok E eu, @grok ?"
+        }
+      ],
+      "users": [
+        {
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+          "username": "grok",
+          "verified": true
+        },
+        {
+          "id": "2080648579946037248",
+          "name": "Moonie ³⁰-¹²-¹⁹⁹⁵",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2134987925242937344/2tqOpn3y_normal.jpg",
+          "username": "Mooniem_77",
+          "verified": false
+        },
+        {
+          "id": "3027237017",
+          "name": "snoopa",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2108946251819479040/WMB1TyJu_normal.jpg",
+          "username": "itzzastrid_",
+          "verified": false
+        },
+        {
+          "id": "1938813236947664896",
+          "name": "bya",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2128733936880644096/Wp-gxzc5_normal.jpg",
+          "username": "byainfeliz",
+          "verified": false
+        },
+        {
+          "id": "2045975074771988480",
+          "name": "♱",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2122363762124476416/HIZUoaZw_normal.jpg",
+          "username": "5ivespurs",
+          "verified": false
+        },
+        {
+          "id": "2015732066088779777",
+          "name": "m a r i a𓏲ּ𝄢",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2135417475965558784/Z1F0xNpm_normal.jpg",
+          "username": "maarigute",
+          "verified": false
+        },
+        {
+          "id": "2127041972435062784",
+          "name": "mnij",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2134152109813616640/swBkV2Hu_normal.jpg",
+          "username": "mnij_n",
+          "verified": false
+        },
+        {
+          "id": "2973533134",
+          "name": "Abela. ﾒ𝟶",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2029290804070518784/x5nefQnc_normal.jpg",
+          "username": "BTeesfaye",
+          "verified": false
+        },
+        {
+          "id": "2680389037",
+          "name": "•|Anne Hastings|• 🐺",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2086865229858631680/T_ouB6wd_normal.jpg",
+          "username": "DemsDDL",
+          "verified": false
+        },
+        {
+          "id": "1374921159670644736",
+          "name": "kauan",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2135560290376851456/Nj6cny87_normal.jpg",
+          "username": "piroquinhoxoxo",
+          "verified": false
+        },
+        {
+          "id": "1801096298067570688",
+          "name": "Soph ✂️",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2125447040477855744/QvVg6BZR_normal.jpg",
+          "username": "moreirassohh",
+          "verified": false
+        },
+        {
+          "id": "1572575344233779207",
+          "name": "jhonis",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2133699926479568896/7UcfsKR-_normal.jpg",
+          "username": "vermelhotrouxa",
+          "verified": false
+        },
+        {
+          "id": "1410724226168991748",
+          "name": "gabi ♰",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2127202190645252096/TDwEz4F2_normal.jpg",
+          "username": "bibivampss",
+          "verified": false
+        },
+        {
+          "id": "1827115525496844288",
+          "name": "Sommelier de peito de homem",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1851749941250584576/fC92HCv9_normal.jpg",
+          "username": "vh_mr0",
+          "verified": false
+        },
+        {
+          "id": "1552138145118015490",
+          "name": "João Victor",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2109347553829408769/JqsWUSTI_normal.jpg",
+          "username": "jvitozx",
+          "verified": false
+        },
+        {
+          "id": "1794541733100822528",
+          "name": "𝒯𝓊𝓁𝒾 | 𝓟𝓪𝓲 𝓭𝓸 𝓛𝓮𝓮 𝓚𝓷𝓸𝔀",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2135589346770137088/NqpfEQzQ_normal.jpg",
+          "username": "MelanieFan11232",
+          "verified": false
+        },
+        {
+          "id": "1281782211986042882",
+          "name": "𖤐 porrita 𖤐",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2115509664880152577/g05lrU4q_normal.jpg",
+          "username": "Latina_s2",
+          "verified": false
+        },
+        {
+          "id": "1459644062777098248",
+          "name": "elizz 🇪🇨° 🕯️BTS en Ecuador 2027🕯️",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2089523261667160064/jzCQDgZL_normal.jpg",
+          "username": "jkboobsuwu",
+          "verified": false
+        },
+        {
+          "id": "1556040869958017025",
+          "name": "lary🧡🌻",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2108380264959213568/zR3gQUma_normal.jpg",
+          "username": "larynovelas",
+          "verified": false
+        },
+        {
+          "id": "3436736123",
+          "name": "bibia 🪼| ⎊",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2122879032102449152/OOFs6DrY_normal.jpg",
+          "username": "jooniebaeh",
+          "verified": false
+        },
+        {
+          "id": "1884424851567566851",
+          "name": "𝑳𝒊𝒍𝒚 ★",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2110987831573127168/10lT_fGt_normal.jpg",
+          "username": "lyloveswomen",
+          "verified": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135676284327940217",
+      "next_token": "b26v89c19zqg8o3juzrx7wmay5h12evn2geochvl37zi5",
+      "oldest_id": "2135582371437015237",
+      "result_count": 22
+    }
+  }
+}

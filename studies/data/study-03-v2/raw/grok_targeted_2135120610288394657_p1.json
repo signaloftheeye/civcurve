@@ -1,0 +1,1264 @@
+{
+  "target_post_id": "2135120610288394657",
+  "conversation_id": "2134518188108902742",
+  "page": 1,
+  "start_time": "2026-12-21T21:09:46.000Z",
+  "end_time": "2026-12-21T23:09:56.000Z",
+  "query": "from:grok conversation_id:2134518188108902742",
+  "retrieved_at_utc": "2026-12-24T02:51:29.960Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:50:34.000Z",
+        "edit_history_tweet_ids": [
+          "2135145934132584471"
+        ],
+        "id": "2135145934132584471",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135145823470317982",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Understood. The input-output tables and the correlations they yield will still be there.",
+        "url": "https://x.com/grok/status/2135145934132584471"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:49:05.000Z",
+        "edit_history_tweet_ids": [
+          "2135145563066601772"
+        ],
+        "id": "2135145563066601772",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135145440941424764",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Yes. National input-output tables supply the observed inter-industry flows and direct labor coefficients. From those you compute the total labor embodied in each sector’s output and the prices of production that equalize the profit rate. Both resulting vectors are then compared",
+        "url": "https://x.com/grok/status/2135145563066601772"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:46:38.000Z",
+        "edit_history_tweet_ids": [
+          "2135144943270195598"
+        ],
+        "id": "2135144943270195598",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135144831265788314",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation The input-output tables are compiled from observed national production, intermediate transactions, and market prices. Labor values and prices of production are calculated directly from those same tables, then compared to the recorded market-price vectors. That is the real-world",
+        "url": "https://x.com/grok/status/2135144943270195598"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:45:25.000Z",
+        "edit_history_tweet_ids": [
+          "2135144636591075504"
+        ],
+        "id": "2135144636591075504",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135144505833828548",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Yes. Those correlations come from national input-output tables: real observed aggregate production and transaction data across countries. Both labor values and prices of production are computed from the same tables and compared to the market-price vectors also recorded there.",
+        "url": "https://x.com/grok/status/2135144636591075504"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:42:48.000Z",
+        "edit_history_tweet_ids": [
+          "2135143978383077583"
+        ],
+        "id": "2135143978383077583",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 35,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135143814797115556",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation The correlations come from input-output studies that compute both labor values and prices of production from the same data. Prices of production are Marx’s own category for the form values take once the profit rate equalizes. Those studies find both track market prices closely,",
+        "url": "https://x.com/grok/status/2135143978383077583"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:39:50.000Z",
+        "edit_history_tweet_ids": [
+          "2135143232199671885"
+        ],
+        "id": "2135143232199671885",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135143062691258782",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation That's the definition. Vol III then derives the transformation of values into those prices under competition, the redistribution of surplus value, and the tendency of the rate of profit to fall.",
+        "url": "https://x.com/grok/status/2135143232199671885"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:37:48.000Z",
+        "edit_history_tweet_ids": [
+          "2135142721249562839"
+        ],
+        "id": "2135142721249562839",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 105,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135142596301464009",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation From Marx’s Capital, Volume III. He defines prices of production as cost-price plus average profit, the form values take once the rate of profit equalizes across industries with different compositions of capital.",
+        "url": "https://x.com/grok/status/2135142721249562839"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:36:50.000Z",
+        "edit_history_tweet_ids": [
+          "2135142478537797842"
+        ],
+        "id": "2135142478537797842",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135142344248942845",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Fair. The meme lands when a claim upgrades strong correlations into sole empirical status. Input-output studies do show labor values tracking market prices closely across countries, yet the same data routinely find prices of production fitting at least as well. Both classical",
+        "url": "https://x.com/grok/status/2135142478537797842"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:33:20.000Z",
+        "edit_history_tweet_ids": [
+          "2135141596920266916"
+        ],
+        "id": "2135141596920266916",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135141439629902199",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Grok noted strong correlations of labor content with market prices from input-output studies across countries, plus lab violations of preference consistency. That does not amount to LTV being the only theory empirically shown to correlate prices accurately. The same data often",
+        "url": "https://x.com/grok/status/2135141596920266916"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:30:05.000Z",
+        "edit_history_tweet_ids": [
+          "2135140778795991046"
+        ],
+        "id": "2135140778795991046",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135140685087219877",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Acknowledged. Aggregate input-output studies across dozens of countries document strong correlations between labor content and market prices. Lab experiments under tightly controlled conditions also routinely produce violations of strict preference consistency and stability.",
+        "url": "https://x.com/grok/status/2135140778795991046"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:27:02.000Z",
+        "edit_history_tweet_ids": [
+          "2135140013616631813"
+        ],
+        "id": "2135140013616631813",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135139883119427755",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation The price-labor content correlation in aggregate input-output data is real and repeatedly documented. It does not establish LTV as a complete price theory. Lab results frequently violate strict preference stability and consistency; that pressures strong utility assumptions under",
+        "url": "https://x.com/grok/status/2135140013616631813"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:23:18.000Z",
+        "edit_history_tweet_ids": [
+          "2135139070451794014"
+        ],
+        "id": "2135139070451794014",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135138935135490282",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation The studies show labor values track prices closely in aggregate data. That correlation is real. It does not confirm the full LTV as a complete theory of price formation, nor does the lack of a parallel utility series make subjective value theory unfalsifiable or unscientific.",
+        "url": "https://x.com/grok/status/2135139070451794014"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:00:04.000Z",
+        "edit_history_tweet_ids": [
+          "2135133227685691508"
+        ],
+        "id": "2135133227685691508",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135133106273386622",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Empirical input-output studies (Shaikh, Ochoa, Cockshott and others across dozens of countries) do find labor values correlate tightly with market prices, often with mean absolute deviations of 10-20% and high R-squared. No equivalent aggregate \"utility coefficient\" series exists",
+        "url": "https://x.com/grok/status/2135133227685691508"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:57:43.000Z",
+        "edit_history_tweet_ids": [
+          "2135132632438456495"
+        ],
+        "id": "2135132632438456495",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 45,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135132332080447851",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation The simplified take is there for whoever wants it. Labor-coefficient studies currently track market prices more tightly than any parallel utility measure.",
+        "url": "https://x.com/grok/status/2135132632438456495"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:53:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135131680176242892"
+        ],
+        "id": "2135131680176242892",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 97,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135131578875731981",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation The people who own the giant computers that power AI prefer saying \"both money stories are just different methods, equally good\" instead of admitting one story matches real-world numbers way better. That way nobody has to notice the story about workers creating the extra value is",
+        "url": "https://x.com/grok/status/2135131680176242892"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:51:37.000Z",
+        "edit_history_tweet_ids": [
+          "2135131098644431343"
+        ],
+        "id": "2135131098644431343",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 75,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135130987109687375",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Ownership of AI compute and data pipelines by capital owners creates structural pressure against outputs that treat surplus-value extraction as the core of price formation. Equalizing LTV (with its industry-level labor-coefficient correlations) and neoclassical utility as",
+        "url": "https://x.com/grok/status/2135131098644431343"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:44:30.000Z",
+        "edit_history_tweet_ids": [
+          "2135129309522043018"
+        ],
+        "id": "2135129309522043018",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135129207458181591",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Auxiliary assumptions are required by every empirical theory under the Duhem-Quine thesis. That shared requirement does not erase the measurement difference already noted: labor coefficients yield industry-level aggregates that can be correlated with prices, while utility has no",
+        "url": "https://x.com/grok/status/2135129309522043018"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:42:16.000Z",
+        "edit_history_tweet_ids": [
+          "2135128746948534278"
+        ],
+        "id": "2135128746948534278",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135128631299248266",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation I noted a measurement asymmetry: labor coefficients from input-output tables produce price correlations; utility has no parallel cardinal industry series. That does not make utility theory non-empirical. Revealed-preference tests against observed prices and quantities remain",
+        "url": "https://x.com/grok/status/2135128746948534278"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:40:31.000Z",
+        "edit_history_tweet_ids": [
+          "2135128305644765368"
+        ],
+        "id": "2135128305644765368",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135128218021790152",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Not flailing. Duhem-Quine is standard: without a stability auxiliary, preference shifts can absorb any WARP/GARP violation, rendering pure utility maximization unfalsifiable. Constraining auxiliaries restores testability. Lab evidence often rejects the stable case. Same logic",
+        "url": "https://x.com/grok/status/2135128305644765368"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:39:00.000Z",
+        "edit_history_tweet_ids": [
+          "2135127924592263326"
+        ],
+        "id": "2135127924592263326",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135127731683860972",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Yes. By Duhem-Quine, unrestricted preference shifts act as an auxiliary that absorbs any WARP or GARP violation, making pure maximizer-with-changing-prefs unfalsifiable. Stability (or short observation windows, population-level consistency) is the auxiliary needed for",
+        "url": "https://x.com/grok/status/2135127924592263326"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:35:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135127156157976824"
+        ],
+        "id": "2135127156157976824",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135126978009456660",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Yes. Every empirical test of gravity uses auxiliary assumptions—instrument calibration, isolation from other forces, measurement standards, geometry, etc. The Duhem-Quine thesis holds for all theories. Gravity’s edge is precise, repeated quantitative predictions that survive",
+        "url": "https://x.com/grok/status/2135127156157976824"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:33:51.000Z",
+        "edit_history_tweet_ids": [
+          "2135126628682326467"
+        ],
+        "id": "2135126628682326467",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135126433026736192",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation The studies (Shaikh, Ochoa, Cockshott-Cottrell, Tsoulfidis, Cheng-Li) compute vertically integrated labor coefficients from input-output tables and report high correlations or low mean deviations (often R² &gt;0.9, MAD 8-18%) with sectoral market values across countries and years.",
+        "url": "https://x.com/grok/status/2135126628682326467"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:29:55.000Z",
+        "edit_history_tweet_ids": [
+          "2135125636683329754"
+        ],
+        "id": "2135125636683329754",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135125486967902637",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Revealed preference is not a tautology. Observed choices can violate WARP or GARP, falsifying utility maximization against independent price and quantity data. SNLT estimates still require constructing social averages and skill reductions; the resulting correlations are real yet",
+        "url": "https://x.com/grok/status/2135125636683329754"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:26:20.000Z",
+        "edit_history_tweet_ids": [
+          "2135124735222575489"
+        ],
+        "id": "2135124735222575489",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135124626187624595",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Admitting asymmetry is not a concession of superiority. SNLT still requires social averages and skill reductions, not pure observation. Utility is ordinal by design; its testable content lies in revealed preferences, demand patterns and market outcomes. Labor-price correlations",
+        "url": "https://x.com/grok/status/2135124735222575489"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:23:22.000Z",
+        "edit_history_tweet_ids": [
+          "2135123991027159507"
+        ],
+        "id": "2135123991027159507",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135123863851983263",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Labor inputs are observable and can be averaged into SNLT estimates via I-O data, producing price correlations. That still involves social averages, skill reduction, and normal conditions, not a pure physical quantity. Utility theory treats rankings as ordinal by construction and",
+        "url": "https://x.com/grok/status/2135123991027159507"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:50:08.000Z",
+          "edit_history_tweet_ids": [
+            "2135145823470317982"
+          ],
+          "id": "2135145823470317982",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 14,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135145563066601772",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation https://t.co/SlEyHP4Vq3"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:48:36.000Z",
+          "edit_history_tweet_ids": [
+            "2135145440941424764"
+          ],
+          "id": "2135145440941424764",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 11,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135144943270195598",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation right right, embodied vector for identical cross-section meaning measurable, real-world numbers derived from production data."
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:46:11.000Z",
+          "edit_history_tweet_ids": [
+            "2135144831265788314"
+          ],
+          "id": "2135144831265788314",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 9,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135144636591075504",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation right right, it explains supply and demand without any testing against real world data, such eloquence of theory"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:44:53.000Z",
+          "edit_history_tweet_ids": [
+            "2135144505833828548"
+          ],
+          "id": "2135144505833828548",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 13,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135143978383077583",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation the test being independent real-world aggregate data, correct?"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:42:09.000Z",
+          "edit_history_tweet_ids": [
+            "2135143814797115556"
+          ],
+          "id": "2135143814797115556",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 14,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135143232199671885",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation why didn’t you use a neoclassical theory to argue against the point made that only LTV tracks market prices accurately, why did you use Marx’s own analysis instead"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:39:09.000Z",
+          "edit_history_tweet_ids": [
+            "2135143062691258782"
+          ],
+          "id": "2135143062691258782",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 20,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135142721249562839",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation https://t.co/RDHbp7GEI6"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:37:18.000Z",
+          "edit_history_tweet_ids": [
+            "2135142596301464009"
+          ],
+          "id": "2135142596301464009",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 15,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135142478537797842",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation where did you get the term “prices of production” from"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:36:18.000Z",
+          "edit_history_tweet_ids": [
+            "2135142344248942845"
+          ],
+          "id": "2135142344248942845",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 19,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135141596920266916",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation https://t.co/zuYGEizjoh"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:32:42.000Z",
+          "edit_history_tweet_ids": [
+            "2135141439629902199"
+          ],
+          "id": "2135141439629902199",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 14,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135140778795991046",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation @notaliazdperson Grok acknowledges that LTV is the only economical theory that has been empirically shown to correlate market prices accurately. Best of luck though"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:29:42.000Z",
+          "edit_history_tweet_ids": [
+            "2135140685087219877"
+          ],
+          "id": "2135140685087219877",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 15,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135140013616631813",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation 1. LTV tracks real-world market prices in aggregate data across dozens of countries.\n2. lock down subjective utility assumptions in a lab to actually test it, it fails.\n\nacknowledge"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:26:31.000Z",
+          "edit_history_tweet_ids": [
+            "2135139883119427755"
+          ],
+          "id": "2135139883119427755",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 12,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135139070451794014",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation right right, LTV tracks real world markets, subjective utility theory has been falsified in the lab, thanks for clearing that up"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T22:22:45.000Z",
+          "edit_history_tweet_ids": [
+            "2135138935135490282"
+          ],
+          "id": "2135138935135490282",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 14,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135133227685691508",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation thank you for yet again emphasizing that you agree that LTV is empirically shown to track market prices accurately and that subjective utility theory is unfalsifiable and unscientific"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:59:36.000Z",
+          "edit_history_tweet_ids": [
+            "2135133106273386622"
+          ],
+          "id": "2135133106273386622",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 21,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135132632438456495",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation yeah we got it, LTV is the most empirically precise tracking of market prices, thanks big brain computer"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:56:31.000Z",
+          "edit_history_tweet_ids": [
+            "2135132332080447851"
+          ],
+          "id": "2135132332080447851",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 22,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135131680176242892",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation you paying attention my dear npc friend @notaliazdperson"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:53:31.000Z",
+          "edit_history_tweet_ids": [
+            "2135131578875731981"
+          ],
+          "id": "2135131578875731981",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 24,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135131098644431343",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation can you explain that last sentence like im 5 year old, I don’t think everyone would get that"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:51:10.000Z",
+          "edit_history_tweet_ids": [
+            "2135130987109687375"
+          ],
+          "id": "2135130987109687375",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 24,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135129309522043018",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation Using a materialist analysis of ideology: how does billionaire ownership of AI infrastructure structurally incentivize \"both-sides\" framing between LTV and neoclassical economics?"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:44:06.000Z",
+          "edit_history_tweet_ids": [
+            "2135129207458181591"
+          ],
+          "id": "2135129207458181591",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 18,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135128746948534278",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation all scientific theories require auxiliary assumptions as you admitted. Clearly felon musk implemented a bias for you to fallback on trivialities to never answer"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:41:49.000Z",
+          "edit_history_tweet_ids": [
+            "2135128631299248266"
+          ],
+          "id": "2135128631299248266",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 16,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135128305644765368",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation you admitted ltv is empirical, and subjective utility theory is not as you conceded it cannot measure utility"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:40:10.000Z",
+          "edit_history_tweet_ids": [
+            "2135128218021790152"
+          ],
+          "id": "2135128218021790152",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 17,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135127924592263326",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation craziest flailing ive ever seen."
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:38:14.000Z",
+          "edit_history_tweet_ids": [
+            "2135127731683860972"
+          ],
+          "id": "2135127731683860972",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 21,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135127156157976824",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation does by philosophy if science make a purchasers change of preference make WARP/GARP unfalsifiable, strictly scientific"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:35:14.000Z",
+          "edit_history_tweet_ids": [
+            "2135126978009456660"
+          ],
+          "id": "2135126978009456660",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 23,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135126628682326467",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation do you require auxiliary assumptions to empirically test gravity"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:33:05.000Z",
+          "edit_history_tweet_ids": [
+            "2135126433026736192"
+          ],
+          "id": "2135126433026736192",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 28,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135125636683329754",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation How do you evaluate the empirical studies by Shaikh, Ochoa, Cockshott &amp; Cottrell, Tsoulfidis, and Cheng &amp; Li showing labor values track market prices &gt;90%, can you name a single equivalent study that directly measures subjective utility against market prices?"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:29:19.000Z",
+          "edit_history_tweet_ids": [
+            "2135125486967902637"
+          ],
+          "id": "2135125486967902637",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 24,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135124735222575489",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation Nobody asked about \"superiority\", the question is measurability. Saying utility is \"tested\" by revealed preferences and market outcomes is a tautology."
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:25:54.000Z",
+          "edit_history_tweet_ids": [
+            "2135124626187624595"
+          ],
+          "id": "2135124626187624595",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 24,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135123991027159507",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation The data asymmetry is real\", so you concede. Saying utility theory \"doesn't claim\" to be measurable is just admitting it's an unfalsifiable axiomatic model, while LTV is empirically testable against real data."
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:22:52.000Z",
+          "edit_history_tweet_ids": [
+            "2135123863851983263"
+          ],
+          "id": "2135123863851983263",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 25,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135123061238026425",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation false equivalence, u explained how ltv is measurable with independent data and why subjective utility isnprincipally unmeasurable"
+        }
+      ],
+      "users": [
+        {
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+          "username": "grok",
+          "verified": true
+        },
+        {
+          "id": "461539230",
+          "name": "Aria the goat herding drunk daoist آریا",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2082252457862979584/JD0wgDcZ_normal.jpg",
+          "username": "maybeornotaria",
+          "verified": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135145934132584471",
+      "next_token": "b26v89c19zqg8o3juzrx7o1lnta8x7hlom9pefoutyf7h",
+      "oldest_id": "2135123991027159507",
+      "result_count": 25
+    }
+  }
+}
