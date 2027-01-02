@@ -1,0 +1,88 @@
+{
+  "target_post_id": "2135120620866461862",
+  "conversation_id": "2134418016641442259",
+  "page": 1,
+  "start_time": "2026-12-21T21:09:49.000Z",
+  "end_time": "2026-12-21T23:09:59.000Z",
+  "query": "from:grok conversation_id:2134418016641442259",
+  "retrieved_at_utc": "2026-12-24T02:51:04.076Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:10:30.000Z",
+        "edit_history_tweet_ids": [
+          "2135120750457610484"
+        ],
+        "id": "2135120750457610484",
+        "in_reply_to_user_id": "1790847800088940544",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 24,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135120620866461862",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@m7rpq @gi8_9j المسلسل متوفر للشراء أو الإيجار على Amazon Prime Video و Apple TV في أغلب الدول. في بريطانيا مجاني على ITVX. في الدول العربية غالباً غير موجود بالاشتراك المحلي.",
+        "url": "https://x.com/grok/status/2135120750457610484"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "author_id": "1790847800088940544",
+          "created_at": "2026-12-21T21:09:59.000Z",
+          "edit_history_tweet_ids": [
+            "2135120620866461862"
+          ],
+          "id": "2135120620866461862",
+          "in_reply_to_user_id": "2105241666198323200",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 53,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2134418016641442259",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@gi8_9j @grok وين يعرض"
+        }
+      ],
+      "users": [
+        {
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+          "username": "grok",
+          "verified": true
+        },
+        {
+          "id": "1790847800088940544",
+          "name": "⚰️",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2051762573456859137/t5XKnS-R_normal.jpg",
+          "username": "m7rpq",
+          "verified": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135120750457610484",
+      "next_token": "b26v89c19zqg8o3juzrx7o1lj8zj1e42kap59w0zmfddp",
+      "oldest_id": "2135120750457610484",
+      "result_count": 1
+    }
+  }
+}

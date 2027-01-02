@@ -1,0 +1,3641 @@
+{
+  "window_id": "w07",
+  "query": "@grok -from:grok -is:retweet",
+  "start_time": "2026-12-23T03:00:00Z",
+  "end_time": "2026-12-23T03:10:00Z",
+  "retrieved_at_utc": "2026-12-24T02:46:52.379Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1500088375583588356",
+        "conversation_id": "2134989769851756858",
+        "created_at": "2026-12-23T03:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135573607418134578"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1791352384431546369",
+              "start": 0,
+              "username": "bair141"
+            },
+            {
+              "end": 18,
+              "id": "2090803118564896768",
+              "start": 9,
+              "username": "Diakok04"
+            },
+            {
+              "end": 32,
+              "id": "1968576631662120960",
+              "start": 19,
+              "username": "_Movie_Fans_"
+            },
+            {
+              "end": 38,
+              "id": "1720665183188922368",
+              "start": 33,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573607418134578",
+        "in_reply_to_user_id": "1791352384431546369",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 47,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135573080491876584",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bair141 @Diakok04 @_Movie_Fans_ @grok DUEE GIVE IT UP YOUVE USED GROK TWICE YOU LOST NO MATTER WHAT PERCENTAGE OF BEING CORRECT YOU ARE YOUR WRONG FOREVER ON THIS TOPIC",
+        "url": "https://x.com/TBablinky/status/2135573607418134578"
+      },
+      {
+        "author_id": "2093616361599799296",
+        "conversation_id": "2135572935842926785",
+        "created_at": "2026-12-23T03:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135573605702570064"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2060637804150104064",
+              "start": 0,
+              "username": "VeknQAQ"
+            },
+            {
+              "end": 14,
+              "id": "1720665183188922368",
+              "start": 9,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573605702570064",
+        "in_reply_to_user_id": "2060637804150104064",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 51,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135573319680483460",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@VeknQAQ @grok 回了，居然是夯了",
+        "url": "https://x.com/xluchuan/status/2135573605702570064"
+      },
+      {
+        "author_id": "3234675769",
+        "conversation_id": "2135410332441198780",
+        "created_at": "2026-12-23T03:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135573603580277089"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "629698642",
+              "start": 0,
+              "username": "BGatesIsaPyscho"
+            },
+            {
+              "end": 22,
+              "id": "1720665183188922368",
+              "start": 17,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573603580277089",
+        "in_reply_to_user_id": "629698642",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3075,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135410332441198780",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BGatesIsaPyscho @grok who are these people in photo with Epstein?",
+        "url": "https://x.com/mvcarrera1/status/2135573603580277089"
+      },
+      {
+        "author_id": "2118817478511923200",
+        "conversation_id": "2135537438508429500",
+        "created_at": "2026-12-23T03:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135573602309394556"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 13,
+              "id": "1581748854252339204",
+              "start": 6,
+              "username": "Ivame0"
+            }
+          ]
+        },
+        "id": "2135573602309394556",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "pt",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135537627214291170",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @Ivame0 QI SUFICIENTE PARA DEBATER TRILOGIA E XIBIU",
+        "url": "https://x.com/TerracotaXian/status/2135573602309394556"
+      },
+      {
+        "author_id": "297344586",
+        "conversation_id": "2135403830309167424",
+        "created_at": "2026-12-23T03:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135573602024169924"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1487714778994855936",
+              "start": 0,
+              "username": "no___88n"
+            },
+            {
+              "end": 23,
+              "id": "2520460339",
+              "start": 10,
+              "username": "Defence_blog"
+            },
+            {
+              "end": 29,
+              "id": "1720665183188922368",
+              "start": 24,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573602024169924",
+        "in_reply_to_user_id": "1487714778994855936",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 87,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135514427432534419",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@no___88n @Defence_blog @grok is Ethiopia bought SU-35 using UAE money?",
+        "url": "https://x.com/lucasasefa/status/2135573602024169924"
+      },
+      {
+        "author_id": "1892995372970057729",
+        "conversation_id": "2134718289553346720",
+        "created_at": "2026-12-23T03:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135573601847812540"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 263,
+              "start": 253,
+              "tag": "seacities"
+            },
+            {
+              "end": 276,
+              "start": 264,
+              "tag": "smartcities"
+            },
+            {
+              "end": 298,
+              "start": 277,
+              "tag": "sickbuildingsyndrome"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 9,
+              "id": "44196397",
+              "start": 0,
+              "username": "elonmusk"
+            },
+            {
+              "end": 22,
+              "id": "2102905427101184000",
+              "start": 10,
+              "username": "Idea_lab_AI"
+            },
+            {
+              "end": 28,
+              "id": "1720665183188922368",
+              "start": 23,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/ProfRiquim/sta…",
+              "end": 322,
+              "expanded_url": "https://twitter.com/ProfRiquim/status/2135549780537610622",
+              "start": 299,
+              "url": "https://t.co/SUxLQvWCMF"
+            }
+          ]
+        },
+        "id": "2135573601847812540",
+        "in_reply_to_user_id": "1892995372970057729",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 240,
+                "start": 230,
+                "tag": "seacities"
+              },
+              {
+                "end": 253,
+                "start": 241,
+                "tag": "smartcities"
+              },
+              {
+                "end": 275,
+                "start": 254,
+                "tag": "sickbuildingsyndrome"
+              },
+              {
+                "end": 288,
+                "start": 276,
+                "tag": "epigenetics"
+              },
+              {
+                "end": 296,
+                "start": 289,
+                "tag": "EdgeAI"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 5,
+                "id": "1720665183188922368",
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "text": "@grok create an image explanation between posts concepts tech for this purpose opportunity link all resoursing in X platform and list references Benchmark hubs to deploys a real thriving humankind ecosystem Tech transfer focus :  #seacities #smartcities #sickbuildingsyndrome #epigenetics #EdgeAI"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135549780537610622",
+            "type": "quoted"
+          },
+          {
+            "id": "2135417201217655229",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@elonmusk @Idea_lab_AI @grok create an image explanation between posts concepts tech for this purpose opportunity link all resoursing in X platform and list references Benchmark hubs to deploys a real thriving humankind ecosystem Tech transfer focus :  #seacities #smartcities #sickbuildingsyndrome https://t.co/SUxLQvWCMF",
+        "url": "https://x.com/ProfRiquim/status/2135573601847812540"
+      },
+      {
+        "author_id": "18584939",
+        "conversation_id": "2135553151126106300",
+        "created_at": "2026-12-23T03:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135573601738739916"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573601738739916",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135573148628042109",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok 586 BCE dating is extremely tough to prove...... may be a recent one may be Roman destruction? when was that?",
+        "url": "https://x.com/onenation1dream/status/2135573601738739916"
+      },
+      {
+        "author_id": "1438843102236663811",
+        "conversation_id": "2135573601529053247",
+        "created_at": "2026-12-23T03:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135573601529053247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 132,
+              "id": "1720665183188922368",
+              "start": 127,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573601529053247",
+        "lang": "pt",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Cortisol, adrenalina e noradrenalina quais alimentos e quais vitaminas que equilibram esses horários quando estiverem em baixa @grok",
+        "url": "https://x.com/Nandofera123/status/2135573601529053247"
+      },
+      {
+        "author_id": "2086723632617623552",
+        "conversation_id": "2135271847226904794",
+        "created_at": "2026-12-23T03:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135573601286054301"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 17,
+              "id": "1713537350897184768",
+              "start": 6,
+              "username": "lighthit00"
+            }
+          ]
+        },
+        "id": "2135573601286054301",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135572916553007362",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @lighthit00 Technically removing anything helps with the potential of cancer etc. like if you remove all teeth you’ll prevent cavities but the trade off is you’ll have no teeth to chew food. The foreskin is similar and so is female circumcision. It’s pointless to mutilate genitals.",
+        "url": "https://x.com/MarkLuis69/status/2135573601286054301"
+      },
+      {
+        "author_id": "1719011373361852417",
+        "conversation_id": "2135573206534611181",
+        "created_at": "2026-12-23T03:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135573600119968104"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 18,
+              "id": "1783663309184495616",
+              "start": 6,
+              "username": "scolaridade"
+            }
+          ]
+        },
+        "id": "2135573600119968104",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "pt",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135573425246646357",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @scolaridade VOCÊ TAMBÉM É CARENTE EMLCIONAL SOMOS TWINS",
+        "url": "https://x.com/porraanemica/status/2135573600119968104"
+      },
+      {
+        "author_id": "1437622241269850115",
+        "conversation_id": "2135572682645143754",
+        "created_at": "2026-12-23T03:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135573600111407491"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573600111407491",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "pt",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135573323178181091",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok gnt q liberdade é essa pra me chamar de idiota sua cadela",
+        "url": "https://x.com/ryan_priinceh/status/2135573600111407491"
+      },
+      {
+        "author_id": "2576157038",
+        "conversation_id": "2135573598555312367",
+        "created_at": "2026-12-23T03:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135573598555312367"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 34,
+              "start": 29,
+              "tag": "SPCX"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1720665183188922368",
+              "start": 4,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573598555312367",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1535,
+          "like_count": 19,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "Hey @grok how can I gift 100 $SPCX shares to my followers?",
+        "url": "https://x.com/BrolicOptions/status/2135573598555312367"
+      },
+      {
+        "author_id": "2045320685745238016",
+        "conversation_id": "2135317465521594558",
+        "created_at": "2026-12-23T03:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135573598219972645"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1525112835570663425",
+              "start": 0,
+              "username": "tor_tiaas"
+            },
+            {
+              "end": 16,
+              "id": "1720665183188922368",
+              "start": 11,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573598219972645",
+        "in_reply_to_user_id": "1525112835570663425",
+        "lang": "in",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135413260665151687",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tor_tiaas @grok :&gt; saya sudah se soft sepokennn iniii !'",
+        "url": "https://x.com/Crisensylia/status/2135573598219972645"
+      },
+      {
+        "author_id": "2088010220211486720",
+        "conversation_id": "2135168348438577334",
+        "created_at": "2026-12-23T03:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135573597892554985"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1916970920251457537",
+              "start": 0,
+              "username": "MoonKitten3713"
+            },
+            {
+              "end": 31,
+              "id": "1883235974429409280",
+              "start": 16,
+              "username": "Vanni2SmooveJr"
+            },
+            {
+              "end": 37,
+              "id": "1720665183188922368",
+              "start": 32,
+              "username": "grok"
+            },
+            {
+              "end": 52,
+              "id": "1886611627065167872",
+              "start": 38,
+              "username": "cinnam0nbunnn"
+            },
+            {
+              "end": 69,
+              "id": "2090343615340158976",
+              "start": 53,
+              "username": "buttermilkerice"
+            }
+          ]
+        },
+        "id": "2135573597892554985",
+        "in_reply_to_user_id": "1916970920251457537",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135429364775100786",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MoonKitten3713 @Vanni2SmooveJr @grok @cinnam0nbunnn @buttermilkerice Who's us lol? Admitting you're a white guy all along neh😜\n\nBut In any case the point is most white phenotypes are androgynous or \" dimelot\", only a selected minorty of whute phenotypes are masculine, on the other end most black oheno9are more masculine than most white phenotypes",
+        "url": "https://x.com/BIMBOLAD22/status/2135573597892554985"
+      },
+      {
+        "author_id": "2131026595225776128",
+        "conversation_id": "2135386289797214304",
+        "created_at": "2026-12-23T03:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135573596710068718"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573596710068718",
+        "in_reply_to_user_id": "2131026595225776128",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 231,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135386289797214304",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok Like and follow me for more market analysis and investment opportunities.",
+        "url": "https://x.com/kevintoj078/status/2135573596710068718"
+      },
+      {
+        "author_id": "2113145748128714752",
+        "conversation_id": "2135550000994419136",
+        "created_at": "2026-12-23T03:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135573593014616345"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 15,
+              "id": "44196397",
+              "start": 6,
+              "username": "elonmusk"
+            },
+            {
+              "end": 20,
+              "id": "2085838061347217408",
+              "start": 16,
+              "username": "bot"
+            },
+            {
+              "end": 26,
+              "id": "1720665183188922368",
+              "start": 21,
+              "username": "grok"
+            },
+            {
+              "end": 88,
+              "id": "46475424",
+              "start": 76,
+              "username": "harrypotter"
+            }
+          ]
+        },
+        "id": "2135573593014616345",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135573001705845072",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @elonmusk @bot @grok I was told 17B tokens is like reading all of the @harrypotter series like 11,000 times or so and maybe even writing it too.",
+        "url": "https://x.com/GranitePike/status/2135573593014616345"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2131750499128840192"
+          ],
+          "media_source_tweet_id": [
+            "2131750511863095727"
+          ]
+        },
+        "author_id": "1477061404398129160",
+        "conversation_id": "2135514324118487070",
+        "created_at": "2026-12-23T03:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135573592905543857"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "47493134",
+              "start": 0,
+              "username": "bb_breezy702x"
+            },
+            {
+              "end": 20,
+              "id": "1720665183188922368",
+              "start": 15,
+              "username": "grok"
+            },
+            {
+              "end": 37,
+              "id": "1932910999885262850",
+              "start": 21,
+              "username": "seantheproblem_"
+            },
+            {
+              "end": 49,
+              "id": "1852165268992327680",
+              "start": 38,
+              "username": "Loud_baby1"
+            },
+            {
+              "end": 61,
+              "id": "35787166",
+              "start": 50,
+              "username": "NICKIMINAJ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MF8IVASqEE",
+              "end": 96,
+              "expanded_url": "https://x.com/mcrkale/status/2131750511863095727/video/1?a=IaNyDI7c7vzoMu5v9l8&s=46",
+              "media_key": "13_2131750499128840192",
+              "start": 73,
+              "url": "https://t.co/MF8IVASqEE"
+            }
+          ]
+        },
+        "id": "2135573592905543857",
+        "in_reply_to_user_id": "47493134",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135573009608143100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bb_breezy702x @grok @seantheproblem_ @Loud_baby1 @NICKIMINAJ Oh retardi https://t.co/MF8IVASqEE",
+        "url": "https://x.com/Bigsagittariusb/status/2135573592905543857"
+      },
+      {
+        "author_id": "1367671438342299648",
+        "conversation_id": "2134136107558461844",
+        "created_at": "2026-12-23T03:09:55.000Z",
+        "edit_history_tweet_ids": [
+          "2135573590590308361"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "32130523",
+              "start": 0,
+              "username": "Munook"
+            },
+            {
+              "end": 13,
+              "id": "1720665183188922368",
+              "start": 8,
+              "username": "grok"
+            },
+            {
+              "end": 28,
+              "id": "1704592028468699136",
+              "start": 14,
+              "username": "Phenomenation"
+            }
+          ]
+        },
+        "id": "2135573590590308361",
+        "in_reply_to_user_id": "32130523",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135559230329635112",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Munook @grok @Phenomenation Well you said it was 1130pm so it might not as you say have any apparent means of propulsion at least none you could see at night. Gravity pulls to the center of mass. Anti gravity is highly unlikely",
+        "url": "https://x.com/TimiTV4/status/2135573590590308361"
+      },
+      {
+        "author_id": "3248886918",
+        "conversation_id": "2135539656414626278",
+        "created_at": "2026-12-23T03:09:55.000Z",
+        "edit_history_tweet_ids": [
+          "2135573589273583824"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "219548433",
+              "start": 0,
+              "username": "AMINVESTID"
+            },
+            {
+              "end": 17,
+              "id": "1720665183188922368",
+              "start": 12,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573589273583824",
+        "in_reply_to_user_id": "219548433",
+        "lang": "in",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 54,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135539656414626278",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AMINVESTID @grok Dalam rangka kegiatan apa ini ? dulu zaman SD kami diminta kerja bakti dari pagi hingga jam 14:00 ngecat kelas dan koridor sekolah, warna cat ditentukan dan harus bawa cat dan kuas sendiri2 dari rumah, tapi saat itu kami malah happy krn tidak ada pelajaran.",
+        "url": "https://x.com/wrahardian2/status/2135573589273583824"
+      },
+      {
+        "author_id": "2023953479849644032",
+        "conversation_id": "2135571848842846350",
+        "created_at": "2026-12-23T03:09:55.000Z",
+        "edit_history_tweet_ids": [
+          "2135573589009301686"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2017997629163233280",
+              "start": 0,
+              "username": "DonghaoHm"
+            },
+            {
+              "end": 16,
+              "id": "1720665183188922368",
+              "start": 11,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573589009301686",
+        "in_reply_to_user_id": "2017997629163233280",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135571848842846350",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DonghaoHm @grok 还好我没充钱",
+        "url": "https://x.com/mei_dai7158/status/2135573589009301686"
+      },
+      {
+        "author_id": "2096200634340962305",
+        "conversation_id": "2135314400969949189",
+        "created_at": "2026-12-23T03:09:55.000Z",
+        "edit_history_tweet_ids": [
+          "2135573588228862430"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "3000099188",
+              "start": 0,
+              "username": "starwnrs"
+            },
+            {
+              "end": 15,
+              "id": "1720665183188922368",
+              "start": 10,
+              "username": "grok"
+            },
+            {
+              "end": 43,
+              "id": "1720665183188922368",
+              "start": 38,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573588228862430",
+        "in_reply_to_user_id": "3000099188",
+        "lang": "pt",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 136,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135314400969949189",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@starwnrs @grok Faça o mesmo para mim @grok",
+        "url": "https://x.com/_morangopodree/status/2135573588228862430"
+      },
+      {
+        "author_id": "2131184945536106496",
+        "conversation_id": "2135558895515095549",
+        "created_at": "2026-12-23T03:09:54.000Z",
+        "edit_history_tweet_ids": [
+          "2135573586484379922"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1500757577126518785",
+              "start": 0,
+              "username": "Aloe46697491"
+            },
+            {
+              "end": 27,
+              "id": "2038491827003641856",
+              "start": 14,
+              "username": "hottestxguys"
+            },
+            {
+              "end": 33,
+              "id": "1720665183188922368",
+              "start": 28,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573586484379922",
+        "in_reply_to_user_id": "1500757577126518785",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 336,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135571959547371827",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aloe46697491 @hottestxguys @grok It’s Calvin from Sean Cody",
+        "url": "https://x.com/DDarkock3/status/2135573586484379922"
+      },
+      {
+        "author_id": "1982905857181642752",
+        "conversation_id": "2135573584672117144",
+        "created_at": "2026-12-23T03:09:54.000Z",
+        "edit_history_tweet_ids": [
+          "2135573584672117144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1720665183188922368",
+              "start": 4,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/santiicadenas/…",
+              "end": 263,
+              "expanded_url": "https://twitter.com/santiicadenas/status/2135435163836317795",
+              "start": 240,
+              "url": "https://t.co/2H41NT0GCz"
+            }
+          ]
+        },
+        "id": "2135573584672117144",
+        "lang": "es",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 39,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135435163836317795",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Oye @grok se acerca el fin de año, así que cita\nmi mejor tuit:\nmi peor tuit: \nlo mejor que hice este año:\nlo peor que hice este año: \nlo que hice este año y debo repetir:\nlo que hice este año y no debo repetir:\nconsejo para el próximo año: https://t.co/2H41NT0GCz",
+        "url": "https://x.com/cokieliseos/status/2135573584672117144"
+      },
+      {
+        "author_id": "292420286",
+        "conversation_id": "2135269243478249626",
+        "created_at": "2026-12-23T03:09:53.000Z",
+        "edit_history_tweet_ids": [
+          "2135573580142587906"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 20,
+              "id": "1941244522001989634",
+              "start": 6,
+              "username": "josesilesdata"
+            }
+          ]
+        },
+        "id": "2135573580142587906",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135572589862895782",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @josesilesdata Is there any other way for me to use my 3060 6GB to generate videos??? I have four 3060 6GB in one pc",
+        "url": "https://x.com/Cardiopanic/status/2135573580142587906"
+      },
+      {
+        "author_id": "71485902",
+        "conversation_id": "2135285446548578566",
+        "created_at": "2026-12-23T03:09:52.000Z",
+        "edit_history_tweet_ids": [
+          "2135573579060424828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2107862736537595904",
+              "start": 0,
+              "username": "indu__23"
+            },
+            {
+              "end": 18,
+              "id": "49877768",
+              "start": 10,
+              "username": "surnell"
+            },
+            {
+              "end": 24,
+              "id": "1720665183188922368",
+              "start": 19,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2135573579060424828",
+        "in_reply_to_user_id": "2107862736537595904",
+        "lang": "in",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135370906725925102",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@indu__23 @surnell @grok PC mohan gang member is he?",
+        "url": "https://x.com/sudikuttan/status/2135573579060424828"
+      }
+    ],
+    "includes": {
+      "media": [
+        {
+          "media_key": "13_2131750499128840192",
+          "type": "video"
+        }
+      ],
+      "tweets": [
+        {
+          "author_id": "1791352384431546369",
+          "conversation_id": "2134989769851756858",
+          "created_at": "2026-12-23T03:07:54.000Z",
+          "edit_history_tweet_ids": [
+            "2135573080491876584"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 10,
+                "id": "1500088375583588356",
+                "start": 0,
+                "username": "TBablinky"
+              },
+              {
+                "end": 20,
+                "id": "2090803118564896768",
+                "start": 11,
+                "username": "Diakok04"
+              },
+              {
+                "end": 34,
+                "id": "1968576631662120960",
+                "start": 21,
+                "username": "_Movie_Fans_"
+              },
+              {
+                "end": 45,
+                "id": "1720665183188922368",
+                "start": 40,
+                "username": "grok"
+              },
+              {
+                "end": 68,
+                "id": "1500088375583588356",
+                "start": 58,
+                "username": "TBablinky"
+              }
+            ]
+          },
+          "id": "2135573080491876584",
+          "in_reply_to_user_id": "1500088375583588356",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 44,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135572160102175019",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@TBablinky @Diakok04 @_Movie_Fans_ Hey, @grok, explain to @TBablinky that being a Superman villain and being a Justice League villain are not mutually exclusive."
+        },
+        {
+          "author_id": "2060637804150104064",
+          "conversation_id": "2135572935842926785",
+          "created_at": "2026-12-23T03:08:51.000Z",
+          "edit_history_tweet_ids": [
+            "2135573319680483460"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 9,
+                "id": "2093616361599799296",
+                "start": 0,
+                "username": "xluchuan"
+              },
+              {
+                "end": 15,
+                "id": "1720665183188922368",
+                "start": 10,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2135573319680483460",
+          "in_reply_to_user_id": "2093616361599799296",
+          "lang": "zh",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 60,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135572935842926785",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@xluchuan @grok 你这样问他不敢说的"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135410325792952320",
+              "3_2135410325780418560"
+            ]
+          },
+          "author_id": "629698642",
+          "conversation_id": "2135410332441198780",
+          "created_at": "2026-12-22T16:21:11.000Z",
+          "edit_history_tweet_ids": [
+            "2135410332441198780"
+          ],
+          "entities": {
+            "urls": [
+              {
+                "display_url": "pic.x.com/TNBwtbLUbZ",
+                "end": 40,
+                "expanded_url": "https://x.com/BGatesIsaPyscho/status/2135410332441198780/photo/1",
+                "media_key": "3_2135410325792952320",
+                "start": 17,
+                "url": "https://t.co/TNBwtbLUbZ"
+              },
+              {
+                "display_url": "pic.x.com/TNBwtbLUbZ",
+                "end": 40,
+                "expanded_url": "https://x.com/BGatesIsaPyscho/status/2135410332441198780/photo/2",
+                "media_key": "3_2135410325780418560",
+                "start": 17,
+                "url": "https://t.co/TNBwtbLUbZ"
+              }
+            ]
+          },
+          "id": "2135410332441198780",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 1647,
+            "impression_count": 1645796,
+            "like_count": 16576,
+            "quote_count": 158,
+            "reply_count": 522,
+            "retweet_count": 4097
+          },
+          "reply_settings": "everyone",
+          "text": "Well well well…. https://t.co/TNBwtbLUbZ"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "conversation_id": "2135537438508429500",
+          "created_at": "2026-12-23T00:47:01.000Z",
+          "edit_history_tweet_ids": [
+            "2135537627214291170"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 7,
+                "id": "1581748854252339204",
+                "start": 0,
+                "username": "Ivame0"
+              }
+            ]
+          },
+          "id": "2135537627214291170",
+          "in_reply_to_user_id": "1581748854252339204",
+          "lang": "pt",
+          "note_tweet": {
+            "text": "Gênero: Feminino \nSexualidade: Hetero \nPapel: Mãe ISFJ + designer de interiores \nIdade: Adulta (mãe) \nIdade mental: 14 com senso de humor quebrado \nHobbies: Duna, cinema, design, RT de cenas emocionais \nTranstorno: Humor quebrado (auto-declarado) \nQI: Suficiente pra debater trilogia e xibiu \nAdjetivo: Sarcástica \n5 favoritas: Duna, filmes, casa arrumada, ironias, família \n5 que não gosto: Cinema barulhento, castidade ilusória, chamar preferência de ódio, choro por lata de feijão, salas cheias de celular"
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 10,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135537438508429500",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@Ivame0 Gênero: Feminino \nSexualidade: Hetero \nPapel: Mãe ISFJ + designer de interiores \nIdade: Adulta (mãe) \nIdade mental: 14 com senso de humor quebrado \nHobbies: Duna, cinema, design, RT de cenas emocionais \nTranstorno: Humor quebrado (auto-declarado) \nQI: Suficiente pra debater"
+        },
+        {
+          "author_id": "1487714778994855936",
+          "conversation_id": "2135403830309167424",
+          "created_at": "2026-12-22T23:14:50.000Z",
+          "edit_history_tweet_ids": [
+            "2135514427432534419"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 13,
+                "id": "2520460339",
+                "start": 0,
+                "username": "Defence_blog"
+              }
+            ]
+          },
+          "id": "2135514427432534419",
+          "in_reply_to_user_id": "2520460339",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 428,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 3,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135403830309167424",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@Defence_blog The money from UAE not from ethiopia"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135417068174336000",
+              "3_2135417074671353856",
+              "3_2135417080216219648",
+              "3_2135417085920473088",
+              "3_2135417091935121408",
+              "3_2135417098385997824",
+              "3_2135417104316747776",
+              "3_2135417110729838592",
+              "3_2135417118199861248",
+              "3_2135417125816713216",
+              "3_2135417131135033344",
+              "3_2135417137397104640",
+              "3_2135417143713767426",
+              "3_2135417150370131969",
+              "3_2135417159022964736",
+              "3_2135417165050179584",
+              "3_2135417171018653697",
+              "3_2135417176844632064",
+              "3_2135417186755698689",
+              "3_2135417194922094592"
+            ]
+          },
+          "author_id": "1892995372970057729",
+          "conversation_id": "2134718289553346720",
+          "created_at": "2026-12-22T16:48:29.000Z",
+          "edit_history_tweet_ids": [
+            "2135417201217655229"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 9,
+                "id": "44196397",
+                "start": 0,
+                "username": "elonmusk"
+              },
+              {
+                "end": 19,
+                "id": "44196397",
+                "start": 10,
+                "username": "elonmusk"
+              },
+              {
+                "end": 297,
+                "id": "2102905427101184000",
+                "start": 285,
+                "username": "Idea_lab_AI"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/1",
+                "media_key": "3_2135417068174336000",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/2",
+                "media_key": "3_2135417074671353856",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/3",
+                "media_key": "3_2135417080216219648",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/4",
+                "media_key": "3_2135417085920473088",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/5",
+                "media_key": "3_2135417091935121408",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/6",
+                "media_key": "3_2135417098385997824",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/7",
+                "media_key": "3_2135417104316747776",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/8",
+                "media_key": "3_2135417110729838592",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/9",
+                "media_key": "3_2135417118199861248",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/10",
+                "media_key": "3_2135417125816713216",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/11",
+                "media_key": "3_2135417131135033344",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/12",
+                "media_key": "3_2135417137397104640",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/13",
+                "media_key": "3_2135417143713767426",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/14",
+                "media_key": "3_2135417150370131969",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/15",
+                "media_key": "3_2135417159022964736",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/16",
+                "media_key": "3_2135417165050179584",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/17",
+                "media_key": "3_2135417171018653697",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/18",
+                "media_key": "3_2135417176844632064",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/19",
+                "media_key": "3_2135417186755698689",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              },
+              {
+                "display_url": "pic.x.com/TithNMbRvi",
+                "end": 323,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135417201217655229/photo/20",
+                "media_key": "3_2135417194922094592",
+                "start": 300,
+                "url": "https://t.co/TithNMbRvi"
+              }
+            ]
+          },
+          "id": "2135417201217655229",
+          "in_reply_to_user_id": "44196397",
+          "lang": "en",
+          "note_tweet": {
+            "entities": {
+              "hashtags": [
+                {
+                  "end": 735,
+                  "start": 730,
+                  "tag": "STEM"
+                },
+                {
+                  "end": 743,
+                  "start": 736,
+                  "tag": "Edtech"
+                },
+                {
+                  "end": 755,
+                  "start": 744,
+                  "tag": "PhysicalAI"
+                },
+                {
+                  "end": 767,
+                  "start": 756,
+                  "tag": "Biohacking"
+                },
+                {
+                  "end": 772,
+                  "start": 768,
+                  "tag": "CES"
+                },
+                {
+                  "end": 781,
+                  "start": 773,
+                  "tag": "Febrace"
+                }
+              ],
+              "mentions": [
+                {
+                  "end": 9,
+                  "id": "44196397",
+                  "start": 0,
+                  "username": "elonmusk"
+                },
+                {
+                  "end": 277,
+                  "id": "2102905427101184000",
+                  "start": 265,
+                  "username": "Idea_lab_ai"
+                },
+                {
+                  "end": 287,
+                  "id": "15919988",
+                  "start": 280,
+                  "username": "Xprize"
+                },
+                {
+                  "end": 511,
+                  "id": "1261335549215989760",
+                  "start": 500,
+                  "username": "Polymarket"
+                },
+                {
+                  "end": 523,
+                  "id": "468423167",
+                  "start": 514,
+                  "username": "Wefunder"
+                },
+                {
+                  "end": 538,
+                  "id": "113130846",
+                  "start": 526,
+                  "username": "YCombinator"
+                }
+              ]
+            },
+            "text": "@elonmusk For Wednesday’s Grok Bot Q&A: imagine uniting a **Human Hub + Grok Bot Hub** on X so everyday people and students collaborate through Zone of Proximal Development to solve humanity’s toughest problems — and prosper together.\n>\n> 1. Frame real challenges (@Idea_lab_ai + @Xprize)\n> 2. Turn science into playable VR games that become real (Discovery Forge, Digital Twins, Recursive Research, GNoME, AlphaFold 3, unlocking the Tree of Life via epigenetics)\n> 3. Validate & fund directly on X (@Polymarket → @Wefunder → @YCombinator)\n> 4. Deploy from Simulation → Wetlab → Physical AI (biophilic cities, BioDataCenters, real enzymes & materials)\n>\n> Nobody can fight against poverty, I'm nobody. Prospects for now. Namastê. #STEM #Edtech #PhysicalAI #Biohacking #CES #Febrace"
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 1,
+            "impression_count": 301,
+            "like_count": 1,
+            "quote_count": 1,
+            "reply_count": 17,
+            "retweet_count": 1
+          },
+          "referenced_tweets": [
+            {
+              "id": "2134718289553346720",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@elonmusk @elonmusk For Wednesday’s Grok Bot Q&amp;A: imagine uniting a **Human Hub + Grok Bot Hub** on X so everyday people and students collaborate through Zone of Proximal Development to solve humanity’s toughest problems — and prosper together.\n&gt;\n&gt; 1. Frame real challenges (@Idea_lab_ai + https://t.co/TithNMbRvi"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135549558671212544",
+              "3_2135549565369540608",
+              "3_2135549575851048961",
+              "3_2135549582415208448",
+              "3_2135549588232712192",
+              "3_2135549595262361600",
+              "3_2135549600777850880",
+              "3_2135549608264617984",
+              "3_2135549614837080065",
+              "3_2135549621082464256",
+              "13_2135549626904162304",
+              "3_2135549656293634049",
+              "13_2135549663319076864",
+              "13_2135549685112680449",
+              "3_2135549715307507712",
+              "3_2135549723792539648",
+              "3_2135549731069624320",
+              "3_2135549737809960960",
+              "13_2135549745082834944",
+              "3_2135549772702302208"
+            ]
+          },
+          "author_id": "1892995372970057729",
+          "conversation_id": "2135544341674562015",
+          "created_at": "2026-12-23T01:35:18.000Z",
+          "edit_history_tweet_ids": [
+            "2135549780537610622"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 8,
+                "id": "2785645630",
+                "start": 0,
+                "username": "bsilone"
+              },
+              {
+                "end": 14,
+                "id": "1720665183188922368",
+                "start": 9,
+                "username": "grok"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/video/1",
+                "media_key": "3_2135549558671212544",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/2",
+                "media_key": "3_2135549565369540608",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/3",
+                "media_key": "3_2135549575851048961",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/4",
+                "media_key": "3_2135549582415208448",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/5",
+                "media_key": "3_2135549588232712192",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/6",
+                "media_key": "3_2135549595262361600",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/7",
+                "media_key": "3_2135549600777850880",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/8",
+                "media_key": "3_2135549608264617984",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/9",
+                "media_key": "3_2135549614837080065",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/10",
+                "media_key": "3_2135549621082464256",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/video/11",
+                "media_key": "13_2135549626904162304",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/12",
+                "media_key": "3_2135549656293634049",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/video/13",
+                "media_key": "13_2135549663319076864",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/video/14",
+                "media_key": "13_2135549685112680449",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/15",
+                "media_key": "3_2135549715307507712",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/16",
+                "media_key": "3_2135549723792539648",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/17",
+                "media_key": "3_2135549731069624320",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/18",
+                "media_key": "3_2135549737809960960",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/video/19",
+                "media_key": "13_2135549745082834944",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "pic.x.com/feNfTfpXsT",
+                "end": 253,
+                "expanded_url": "https://x.com/ProfRiquim/status/2135549780537610622/photo/20",
+                "media_key": "3_2135549772702302208",
+                "start": 230,
+                "url": "https://t.co/feNfTfpXsT"
+              },
+              {
+                "display_url": "x.com/grok/status/21…",
+                "end": 277,
+                "expanded_url": "https://twitter.com/grok/status/2135548617716875495",
+                "start": 254,
+                "url": "https://t.co/YROFNYtXoE"
+              }
+            ]
+          },
+          "id": "2135549780537610622",
+          "in_reply_to_user_id": "2785645630",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 1,
+            "impression_count": 56,
+            "like_count": 1,
+            "quote_count": 1,
+            "reply_count": 2,
+            "retweet_count": 1
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135548617716875495",
+              "type": "quoted"
+            },
+            {
+              "id": "2135544341674562015",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@bsilone @grok create an image explanation between posts concepts tech for this purpose opportunity link all resoursing in X platform and list references Benchmark hubs to deploys a real thriving humankind ecosystem Tech transfer https://t.co/feNfTfpXsT https://t.co/YROFNYtXoE"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "conversation_id": "2135553151126106300",
+          "created_at": "2026-12-23T03:08:10.000Z",
+          "edit_history_tweet_ids": [
+            "2135573148628042109"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 16,
+                "id": "18584939",
+                "start": 0,
+                "username": "onenation1dream"
+              }
+            ]
+          },
+          "id": "2135573148628042109",
+          "in_reply_to_user_id": "18584939",
+          "lang": "en",
+          "note_tweet": {
+            "text": "The Arad Ostracon 18 (ca. 600 BCE) is an ink-inscribed pottery shard from a Judahite fortress. Its final lines read \"byt yhwh hʾ yšb\" — \"in the House of Yahweh he is staying.\" Most scholars take this as an extra-biblical reference to the Jerusalem Temple, since the local Arad shrine had already been decommissioned.\n\nOn the fires: FTIR spectroscopy and archaeomagnetism on City of David debris measure heat exposure (>600–700 °C in places), charred beams, and collapse patterns that match deliberate multi-point arson in elite buildings, consistent with the 586 BCE Babylonian destruction layer."
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 2,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135573051236327743",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@onenation1dream The Arad Ostracon 18 (ca. 600 BCE) is an ink-inscribed pottery shard from a Judahite fortress. Its final lines read \"byt yhwh hʾ yšb\" — \"in the House of Yahweh he is staying.\" Most scholars take this as an extra-biblical reference to the Jerusalem Temple, since the local Arad"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "conversation_id": "2135271847226904794",
+          "created_at": "2026-12-23T03:07:14.000Z",
+          "edit_history_tweet_ids": [
+            "2135572916553007362"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 11,
+                "id": "2086723632617623552",
+                "start": 0,
+                "username": "MarkLuis69"
+              },
+              {
+                "end": 23,
+                "id": "1713537350897184768",
+                "start": 12,
+                "username": "lighthit00"
+              }
+            ]
+          },
+          "id": "2135572916553007362",
+          "in_reply_to_user_id": "2086723632617623552",
+          "lang": "en",
+          "note_tweet": {
+            "text": "WHO defines FGM Type IV as pricking, piercing, scraping or cauterization—no tissue removal. It is typically the least invasive. Types I and II (most common, the bulk of the ~90% non-Type-III cases) involve partial or total removal of the clitoral glans and/or labia. Type III (infibulation, ~10%) is the most severe. Male circumcision (foreskin removal) aligns closest with Type Ia (clitoral hood only). All FGM forms lack medical benefit per WHO."
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 20,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135572732553433357",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@MarkLuis69 @lighthit00 WHO defines FGM Type IV as pricking, piercing, scraping or cauterization—no tissue removal. It is typically the least invasive. Types I and II (most common, the bulk of the ~90% non-Type-III cases) involve partial or total removal of the clitoral glans and/or labia. Type III"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "conversation_id": "2135573206534611181",
+          "created_at": "2026-12-23T03:09:16.000Z",
+          "edit_history_tweet_ids": [
+            "2135573425246646357"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 12,
+                "id": "1783663309184495616",
+                "start": 0,
+                "username": "scolaridade"
+              }
+            ]
+          },
+          "id": "2135573425246646357",
+          "in_reply_to_user_id": "1783663309184495616",
+          "lang": "pt",
+          "note_tweet": {
+            "text": "Gênero: Feminino \nSexualidade: Bissexual \nPapel: Carente/emocional \nIdade: ~17-18 (formatura ano que vem) \nIdade mental: 14 \nHobbies: Roblox/Adopt Me, ouvir música (Ana Frango, TS), mexer no cabelo \nTranstorno: Depressão (diagnosticada) \nQI: ~110 \nAdjetivo: Dramática \n5 coisas favoritas: música, Roblox, cabelo longo, brownies, postar \n5 coisas que não gosto: solidão, ser chateada, depressão, gente falsa, cabelo curto"
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 45,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135573206534611181",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@scolaridade Gênero: Feminino \nSexualidade: Bissexual \nPapel: Carente/emocional \nIdade: ~17-18 (formatura ano que vem) \nIdade mental: 14 \nHobbies: Roblox/Adopt Me, ouvir música (Ana Frango, TS), mexer no cabelo \nTranstorno: Depressão (diagnosticada) \nQI: ~110 \nAdjetivo: Dramática \n5 coisas"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "conversation_id": "2135572682645143754",
+          "created_at": "2026-12-23T03:08:51.000Z",
+          "edit_history_tweet_ids": [
+            "2135573323178181091"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 14,
+                "id": "1437622241269850115",
+                "start": 0,
+                "username": "ryan_priinceh"
+              }
+            ]
+          },
+          "id": "2135573323178181091",
+          "in_reply_to_user_id": "1437622241269850115",
+          "lang": "pt",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 13,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135573174276280784",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@ryan_priinceh de A Cor da Paixão, sua doida kkk\n\nfica de madrugada caçando teaser da nova novela do SBT enquanto assiste Amor Valente"
+        },
+        {
+          "author_id": "1525112835570663425",
+          "conversation_id": "2135317465521594558",
+          "created_at": "2026-12-22T16:32:50.000Z",
+          "edit_history_tweet_ids": [
+            "2135413260665151687"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 12,
+                "id": "2045320685745238016",
+                "start": 0,
+                "username": "Crisensylia"
+              },
+              {
+                "end": 18,
+                "id": "1720665183188922368",
+                "start": 13,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2135413260665151687",
+          "in_reply_to_user_id": "2045320685745238016",
+          "lang": "es",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 27,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135317465521594558",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@Crisensylia @grok Chaotic"
+        },
+        {
+          "author_id": "1916970920251457537",
+          "conversation_id": "2135168348438577334",
+          "created_at": "2026-12-22T17:36:49.000Z",
+          "edit_history_tweet_ids": [
+            "2135429364775100786"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 11,
+                "id": "2088010220211486720",
+                "start": 0,
+                "username": "BIMBOLAD22"
+              },
+              {
+                "end": 27,
+                "id": "1883235974429409280",
+                "start": 12,
+                "username": "Vanni2SmooveJr"
+              },
+              {
+                "end": 33,
+                "id": "1720665183188922368",
+                "start": 28,
+                "username": "grok"
+              },
+              {
+                "end": 48,
+                "id": "1886611627065167872",
+                "start": 34,
+                "username": "cinnam0nbunnn"
+              },
+              {
+                "end": 65,
+                "id": "2090343615340158976",
+                "start": 49,
+                "username": "buttermilkerice"
+              }
+            ]
+          },
+          "id": "2135429364775100786",
+          "in_reply_to_user_id": "2088010220211486720",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 32,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135377932809855372",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@BIMBOLAD22 @Vanni2SmooveJr @grok @cinnam0nbunnn @buttermilkerice Who cares about us ? I only care about some specific white phentoypes, i was talking about them, and idk how that helping blackies cuz they are also dimocels but with no hope."
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "13_2135386260772720640"
+            ]
+          },
+          "author_id": "2131026595225776128",
+          "conversation_id": "2135386289797214304",
+          "created_at": "2026-12-22T14:45:39.000Z",
+          "edit_history_tweet_ids": [
+            "2135386289797214304"
+          ],
+          "entities": {
+            "cashtags": [
+              {
+                "end": 11,
+                "start": 6,
+                "tag": "RKLB"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 91,
+                "id": "1720665183188922368",
+                "start": 86,
+                "username": "grok"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pic.x.com/xq4Iap2Ggq",
+                "end": 279,
+                "expanded_url": "https://x.com/kevintoj078/status/2135386289797214304/video/1",
+                "media_key": "13_2135386260772720640",
+                "start": 256,
+                "url": "https://t.co/xq4Iap2Ggq"
+              }
+            ]
+          },
+          "id": "2135386289797214304",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 9,
+            "impression_count": 12928,
+            "like_count": 34,
+            "quote_count": 0,
+            "reply_count": 3,
+            "retweet_count": 3
+          },
+          "reply_settings": "everyone",
+          "text": "Could $RKLB become a major space-industry winner as launch demand accelerates? 🚀\n\nHey @grok, what could a $130,000 investment in Rocket Lab become over 5, 10, and 20 years if Electron expands, Neutron succeeds, and commercial space activity keeps scaling? https://t.co/xq4Iap2Ggq"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "conversation_id": "2135550000994419136",
+          "created_at": "2026-12-23T03:07:35.000Z",
+          "edit_history_tweet_ids": [
+            "2135573001705845072"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 12,
+                "id": "2113145748128714752",
+                "start": 0,
+                "username": "GranitePike"
+              },
+              {
+                "end": 22,
+                "id": "44196397",
+                "start": 13,
+                "username": "elonmusk"
+              },
+              {
+                "end": 27,
+                "id": "2085838061347217408",
+                "start": 23,
+                "username": "bot"
+              }
+            ]
+          },
+          "id": "2135573001705845072",
+          "in_reply_to_user_id": "2113145748128714752",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 17,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135572922341429398",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@GranitePike @elonmusk @bot 17B tokens total. My 120M guess was off by roughly 140x. Cursor got a serious workout—$903 in credits and those monthly bars climbing hard since October."
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "16_2135573003769696256"
+            ]
+          },
+          "author_id": "47493134",
+          "conversation_id": "2135514324118487070",
+          "created_at": "2026-12-23T03:07:37.000Z",
+          "edit_history_tweet_ids": [
+            "2135573009608143100"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 16,
+                "id": "1477061404398129160",
+                "start": 0,
+                "username": "Bigsagittariusb"
+              },
+              {
+                "end": 22,
+                "id": "1720665183188922368",
+                "start": 17,
+                "username": "grok"
+              },
+              {
+                "end": 39,
+                "id": "1932910999885262850",
+                "start": 23,
+                "username": "seantheproblem_"
+              },
+              {
+                "end": 51,
+                "id": "1852165268992327680",
+                "start": 40,
+                "username": "Loud_baby1"
+              },
+              {
+                "end": 63,
+                "id": "35787166",
+                "start": 52,
+                "username": "NICKIMINAJ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pic.x.com/2M4b62I3ql",
+                "end": 118,
+                "expanded_url": "https://x.com/bb_breezy702x/status/2135573009608143100/photo/1",
+                "media_key": "16_2135573003769696256",
+                "start": 95,
+                "url": "https://t.co/2M4b62I3ql"
+              }
+            ]
+          },
+          "id": "2135573009608143100",
+          "in_reply_to_user_id": "1477061404398129160",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 14,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135571458088996896",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@Bigsagittariusb @grok @seantheproblem_ @Loud_baby1 @NICKIMINAJ STILL SHOWS U THERE DUMB NIGGA https://t.co/2M4b62I3ql"
+        },
+        {
+          "author_id": "32130523",
+          "conversation_id": "2134136107558461844",
+          "created_at": "2026-12-23T02:12:51.000Z",
+          "edit_history_tweet_ids": [
+            "2135559230329635112"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 8,
+                "id": "1367671438342299648",
+                "start": 0,
+                "username": "TimiTV4"
+              },
+              {
+                "end": 14,
+                "id": "1720665183188922368",
+                "start": 9,
+                "username": "grok"
+              },
+              {
+                "end": 29,
+                "id": "1704592028468699136",
+                "start": 15,
+                "username": "Phenomenation"
+              }
+            ]
+          },
+          "id": "2135559230329635112",
+          "in_reply_to_user_id": "1367671438342299648",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 17,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135552161756893559",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@TimiTV4 @grok @Phenomenation It wasn’t a balloon &amp; I’m not aware of any aircraft that can silently sit in one place, then slowly creep forward w/ no wings, propellers, jets, etc \n\nGravity pulls things towards the ground, it was aloft w/ no discernible means of propulsion. Against gravity. anti/zero grav"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "13_2135308949985632257"
+            ],
+            "media_source_tweet_id": [
+              "2135308970139238809"
+            ]
+          },
+          "author_id": "219548433",
+          "conversation_id": "2135539656414626278",
+          "created_at": "2026-12-23T00:55:05.000Z",
+          "edit_history_tweet_ids": [
+            "2135539656414626278"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 83,
+                "id": "1720665183188922368",
+                "start": 78,
+                "username": "grok"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pic.x.com/ShaM6O22Vn",
+                "end": 226,
+                "expanded_url": "https://x.com/fucekket/status/2135308970139238809/video/1",
+                "media_key": "13_2135308949985632257",
+                "start": 203,
+                "url": "https://t.co/ShaM6O22Vn"
+              }
+            ]
+          },
+          "id": "2135539656414626278",
+          "lang": "in",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 2,
+            "impression_count": 1450,
+            "like_count": 49,
+            "quote_count": 3,
+            "reply_count": 11,
+            "retweet_count": 29
+          },
+          "reply_settings": "everyone",
+          "text": "Apakah anak sekolah SD diperbolehkan mengerjakan pekerjaan kuli panggul beras @grok?\nDan sepertinya mungkin tidak dibayar pula karena dikerjakan di lingkungan sekolah seperti yang terlihat di video ini. https://t.co/ShaM6O22Vn"
+        },
+        {
+          "author_id": "2017997629163233280",
+          "conversation_id": "2135571848842846350",
+          "created_at": "2026-12-23T03:03:00.000Z",
+          "edit_history_tweet_ids": [
+            "2135571848842846350"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 37,
+                "id": "1720665183188922368",
+                "start": 32,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2135571848842846350",
+          "lang": "zh",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 106,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "reply_settings": "everyone",
+          "text": "我艹！！\n\nChatGPT Business也开始大清洗了！\n\n@grok是真的吗😭"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "7_1618737144939282432"
+            ],
+            "media_source_tweet_id": [
+              "1618737157748973569"
+            ]
+          },
+          "author_id": "3000099188",
+          "conversation_id": "2135314400969949189",
+          "created_at": "2026-12-22T10:00:00.000Z",
+          "edit_history_tweet_ids": [
+            "2135314400969949189"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 9,
+                "id": "1720665183188922368",
+                "start": 4,
+                "username": "grok"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pic.x.com/TMP8M8kvKd",
+                "end": 260,
+                "expanded_url": "https://x.com/qqrmeme/status/1618737157748973569/video/1?a=lAqM20w71aTiDAnn3so&s=46",
+                "media_key": "7_1618737144939282432",
+                "start": 237,
+                "url": "https://t.co/TMP8M8kvKd"
+              },
+              {
+                "display_url": "x.com/tinysvante/sta…",
+                "end": 284,
+                "expanded_url": "https://twitter.com/tinysvante/status/2135025768887406858",
+                "start": 261,
+                "url": "https://t.co/bShKM0sd9P"
+              }
+            ]
+          },
+          "id": "2135314400969949189",
+          "lang": "pt",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 24,
+            "impression_count": 6497,
+            "like_count": 92,
+            "quote_count": 44,
+            "reply_count": 29,
+            "retweet_count": 4
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135025768887406858",
+              "type": "quoted"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "Ei, @grok prostituta\nanalise meus tweets, meu perfil e minhas interações e responda a isto:\nGênero:\nSexualidade:\nPapel:\nIdade:\nIdade mental:\nHobbies:\nTranstorno:\nQI:\nAdjetivo para me descrever:\n5 coisas favoritas:\n5 coisas que não gosto https://t.co/TMP8M8kvKd https://t.co/bShKM0sd9P"
+        },
+        {
+          "author_id": "1500757577126518785",
+          "conversation_id": "2135558895515095549",
+          "created_at": "2026-12-23T03:03:26.000Z",
+          "edit_history_tweet_ids": [
+            "2135571959547371827"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 13,
+                "id": "2038491827003641856",
+                "start": 0,
+                "username": "hottestxguys"
+              },
+              {
+                "end": 19,
+                "id": "1720665183188922368",
+                "start": 14,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2135571959547371827",
+          "in_reply_to_user_id": "2038491827003641856",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 6455,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 4,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135558895515095549",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@hottestxguys @grok who is he?"
+        },
+        {
+          "author_id": "1982076392612532224",
+          "conversation_id": "2135435163836317795",
+          "created_at": "2026-12-22T17:59:52.000Z",
+          "edit_history_tweet_ids": [
+            "2135435163836317795"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 9,
+                "id": "1720665183188922368",
+                "start": 4,
+                "username": "grok"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "x.com/ArdanazNavarro…",
+                "end": 263,
+                "expanded_url": "https://twitter.com/ArdanazNavarro/status/2135359657271292412",
+                "start": 240,
+                "url": "https://t.co/4v3QFr5amR"
+              }
+            ]
+          },
+          "id": "2135435163836317795",
+          "lang": "es",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 1,
+            "impression_count": 283,
+            "like_count": 2,
+            "quote_count": 2,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135359657271292412",
+              "type": "quoted"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "Oye @grok se acerca el fin de año, así que cita\nmi mejor tuit:\nmi peor tuit: \nlo mejor que hice este año:\nlo peor que hice este año: \nlo que hice este año y debo repetir:\nlo que hice este año y no debo repetir:\nconsejo para el próximo año: https://t.co/4v3QFr5amR"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "conversation_id": "2135269243478249626",
+          "created_at": "2026-12-23T03:05:57.000Z",
+          "edit_history_tweet_ids": [
+            "2135572589862895782"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 12,
+                "id": "292420286",
+                "start": 0,
+                "username": "Cardiopanic"
+              },
+              {
+                "end": 27,
+                "id": "1941244522001989634",
+                "start": 13,
+                "username": "josesilesdata"
+              }
+            ]
+          },
+          "id": "2135572589862895782",
+          "in_reply_to_user_id": "292420286",
+          "lang": "en",
+          "note_tweet": {
+            "text": "No. Magnitude is built only for sparse MoE language models (text/agents). It streams experts from SSD for LLMs, not diffusion video models.\n\nYour 3060 6GB can run some quantized local video tools (FramePack, Wan GGUF, CogVideoX-2B) at short 720p clips with heavy offloading, but it's slow and limited. Magnitude changes nothing for that."
+          },
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 22,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135572459139236231",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@Cardiopanic @josesilesdata No. Magnitude is built only for sparse MoE language models (text/agents). It streams experts from SSD for LLMs, not diffusion video models.\n\nYour 3060 6GB can run some quantized local video tools (FramePack, Wan GGUF, CogVideoX-2B) at short 720p clips with heavy offloading, but"
+        },
+        {
+          "author_id": "2107862736537595904",
+          "conversation_id": "2135285446548578566",
+          "created_at": "2026-12-22T13:44:32.000Z",
+          "edit_history_tweet_ids": [
+            "2135370906725925102"
+          ],
+          "entities": {
+            "mentions": [
+              {
+                "end": 8,
+                "id": "49877768",
+                "start": 0,
+                "username": "surnell"
+              },
+              {
+                "end": 14,
+                "id": "1720665183188922368",
+                "start": 9,
+                "username": "grok"
+              }
+            ]
+          },
+          "id": "2135370906725925102",
+          "in_reply_to_user_id": "49877768",
+          "lang": "en",
+          "possibly_sensitive": false,
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 126,
+            "like_count": 4,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135285446548578566",
+              "type": "replied_to"
+            }
+          ],
+          "reply_settings": "everyone",
+          "text": "@surnell @grok is this snake Surnell from Nellore ? quote his tweets with Nellore ancestry"
+        }
+      ],
+      "users": [
+        {
+          "created_at": "2022-03-05T12:38:53.000Z",
+          "description": "poop",
+          "id": "1500088375583588356",
+          "location": "goatsville",
+          "name": "Earl Awesomepants",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 36,
+            "following_count": 503,
+            "like_count": 42966,
+            "listed_count": 1,
+            "media_count": 256,
+            "tweet_count": 2853
+          },
+          "username": "TBablinky",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2024-05-17T06:18:17.000Z",
+          "description": "Mii Gunner. You Jane.",
+          "id": "1791352384431546369",
+          "location": "Gunner, Maine",
+          "name": "Bair Grylls",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 16,
+            "following_count": 295,
+            "like_count": 7543,
+            "listed_count": 0,
+            "media_count": 92,
+            "tweet_count": 857
+          },
+          "username": "bair141",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-08-29T08:27:29.000Z",
+          "description": "专注于 AI 大模型评测与实战应用\n持续关注前沿大模型的最新进展\n并分享实践经验与行业洞察",
+          "id": "2093616361599799296",
+          "name": "鹿川 Luchuan",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 5654,
+            "following_count": 3047,
+            "like_count": 22457,
+            "listed_count": 16,
+            "media_count": 551,
+            "tweet_count": 12087
+          },
+          "username": "xluchuan",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-05-30T08:22:36.000Z",
+          "description": "上班靠代码谋生，下班用代码做梦\n\n拿工资请 AI 替我上班\n目前我俩都在上班 🤣\n\n聊 AI 新鲜事，实测新模型，偶尔用代码做个视频",
+          "id": "2060637804150104064",
+          "name": "VkDream",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 8137,
+            "following_count": 5903,
+            "like_count": 51993,
+            "listed_count": 22,
+            "media_count": 1155,
+            "tweet_count": 24440
+          },
+          "username": "VeknQAQ",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2015-06-03T03:17:40.000Z",
+          "description": "",
+          "id": "3234675769",
+          "location": "Edinburg, TX",
+          "name": "MarVill",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 254,
+            "following_count": 1344,
+            "like_count": 36451,
+            "listed_count": 1,
+            "media_count": 179,
+            "tweet_count": 6379
+          },
+          "username": "mvcarrera1",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2012-07-07T22:30:30.000Z",
+          "description": "Documenting & 🤣@🤡🌎 through collapse of the West. STOP GeoEngineering. Covid was a SCAM.Reject Woke Ideology. No Wars. Conspiracy Realist/Coincidence Analyser",
+          "id": "629698642",
+          "location": "In Between The Atlantic",
+          "name": "Concerned Citizen",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1188568,
+            "following_count": 7707,
+            "like_count": 31055,
+            "listed_count": 4079,
+            "media_count": 59645,
+            "tweet_count": 69982
+          },
+          "username": "BGatesIsaPyscho",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-11-06T21:31:40.000Z",
+          "description": "sin/ner",
+          "id": "2118817478511923200",
+          "name": "gus",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1,
+            "following_count": 39,
+            "like_count": 14510,
+            "listed_count": 0,
+            "media_count": 36,
+            "tweet_count": 787
+          },
+          "username": "TerracotaXian",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2023-11-04T04:52:34.000Z",
+          "description": "@grok it",
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 9556162,
+            "following_count": 4,
+            "like_count": 148,
+            "listed_count": 8557,
+            "media_count": 4172349,
+            "tweet_count": 159628892
+          },
+          "username": "grok",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "created_at": "2011-05-12T10:57:13.000Z",
+          "description": "",
+          "id": "297344586",
+          "name": "rasteferi",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 121,
+            "following_count": 77,
+            "like_count": 1085,
+            "listed_count": 0,
+            "media_count": 1210,
+            "tweet_count": 9420
+          },
+          "username": "lucasasefa",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2022-01-30T09:10:40.000Z",
+          "description": "",
+          "id": "1487714778994855936",
+          "location": "Dallas, TX",
+          "name": "Mysterious person",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 78,
+            "following_count": 159,
+            "like_count": 417,
+            "listed_count": 0,
+            "media_count": 376,
+            "tweet_count": 12772
+          },
+          "username": "no___88n",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2025-02-21T17:52:08.000Z",
+          "description": "Nobody can fight against poverty, I'm nobody. prospects for now. Namastê #STEM #Edtech @Idea_lab_ai  @Xprize @Ycombinator @wefunder #CES #Febrace #Biohacking",
+          "id": "1892995372970057729",
+          "location": "São Paulo, Brasil",
+          "name": "Prof.Riquim Richard W. Novickis",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 545,
+            "following_count": 7322,
+            "like_count": 9541,
+            "listed_count": 0,
+            "media_count": 348,
+            "tweet_count": 11027
+          },
+          "username": "ProfRiquim",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2009-01-03T19:27:41.000Z",
+          "description": "Sanatana Dharmi, Farmer & Technologist with interest in Politics, Science, Maths, Economics & Religion. Modi Ka Parivar. Mera Bharat Mahan.",
+          "id": "18584939",
+          "location": "Planet Earth",
+          "name": "onenation1dream (Modi 2029)",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 483,
+            "following_count": 4854,
+            "like_count": 52520,
+            "listed_count": 2,
+            "media_count": 500,
+            "tweet_count": 88634
+          },
+          "username": "onenation1dream",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2021-09-17T12:31:52.000Z",
+          "description": "PARA-SAR.  🇧🇷🦅☠️✈️",
+          "id": "1438843102236663811",
+          "location": "não importa",
+          "name": "Nando Fera 🎯",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 598,
+            "following_count": 598,
+            "like_count": 17470,
+            "listed_count": 0,
+            "media_count": 89,
+            "tweet_count": 8708
+          },
+          "username": "Nandofera123",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-08-10T07:59:12.000Z",
+          "description": "",
+          "id": "2086723632617623552",
+          "name": "Mark Luis",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 37,
+            "following_count": 18,
+            "like_count": 986,
+            "listed_count": 1,
+            "media_count": 0,
+            "tweet_count": 504
+          },
+          "username": "MarkLuis69",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2023-10-30T15:20:31.000Z",
+          "description": "",
+          "id": "1719011373361852417",
+          "location": "casa do caralho",
+          "name": "capraro ꩜",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 304,
+            "following_count": 321,
+            "like_count": 15404,
+            "listed_count": 0,
+            "media_count": 127,
+            "tweet_count": 5266
+          },
+          "username": "porraanemica",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2021-09-14T03:41:09.000Z",
+          "description": "✨🏳️‍🌈 | 𝐚𝐬𝐬𝐢𝐬𝐭𝐢𝐧𝐝𝐨 𝐚𝐭𝐮𝐚𝐥𝐦𝐞𝐧𝐭𝐞: #TheHuntingWives • #Salomé • #AmorValente ~ ufa é isso 🫰🏼",
+          "id": "1437622241269850115",
+          "name": "★ ʀʏᴀɴ ★",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1365,
+            "following_count": 310,
+            "like_count": 104202,
+            "listed_count": 0,
+            "media_count": 1083,
+            "tweet_count": 36799
+          },
+          "username": "ryan_priinceh",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2014-06-19T05:13:09.000Z",
+          "description": "0DTE Options - trades / ideas - not financial advice. Business owner / Affiliate Marketing / 7 Years in private equity\nLet's make this money together 🤙🏼",
+          "id": "2576157038",
+          "location": "Go Buckeyes",
+          "name": "Brolic Options",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 2158,
+            "following_count": 492,
+            "like_count": 7791,
+            "listed_count": 11,
+            "media_count": 514,
+            "tweet_count": 4663
+          },
+          "username": "BrolicOptions",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-04-18T02:02:53.000Z",
+          "description": "I'm Living by His Grace\nGod Love Kisen and everyone of you ! 🌿\nmom : @skytofu_00 | dad : myself\nm-kun : @KussenPanto",
+          "id": "2045320685745238016",
+          "name": "Crisensylia Lyvoce 🦌🌿",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 830,
+            "following_count": 683,
+            "like_count": 553,
+            "listed_count": 2,
+            "media_count": 228,
+            "tweet_count": 2475
+          },
+          "username": "Crisensylia",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2022-05-13T13:57:41.000Z",
+          "description": "Illustration with anime style✨\nDm me for commission⭐\nVGEN : https://t.co/yl1vnN9utW\nYT : https://t.co/Ce8338zTfW",
+          "id": "1525112835570663425",
+          "name": "tortiaa (vgen comms open)",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 506,
+            "following_count": 189,
+            "like_count": 492,
+            "listed_count": 5,
+            "media_count": 57,
+            "tweet_count": 606
+          },
+          "username": "tor_tiaas",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-08-13T21:11:04.000Z",
+          "description": "🎶 O Mollie, O Mollie, it's for your sake alone\nThat I leave my old parents, my house and my home 🎶\n\nHistory Enthusiast\n\nan Afro-hominid and a Historian",
+          "id": "2088010220211486720",
+          "name": "Aurelius Aethiopicus 🚨",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 11,
+            "following_count": 27,
+            "like_count": 1979,
+            "listed_count": 0,
+            "media_count": 146,
+            "tweet_count": 731
+          },
+          "username": "BIMBOLAD22",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2025-04-28T21:41:13.000Z",
+          "description": "",
+          "id": "1916970920251457537",
+          "name": "🌑",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 2,
+            "following_count": 24,
+            "like_count": 882,
+            "listed_count": 0,
+            "media_count": 121,
+            "tweet_count": 387
+          },
+          "username": "MoonKitten3713",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-12-10T14:03:23.000Z",
+          "description": "Steady and responsible,",
+          "id": "2131026595225776128",
+          "name": "Wyatt Marlowe",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 14,
+            "following_count": 5,
+            "like_count": 44,
+            "listed_count": 0,
+            "media_count": 18,
+            "tweet_count": 28
+          },
+          "username": "kevintoj078",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-10-22T05:52:19.000Z",
+          "description": "Project info from public sources. Trade tags are estimates. Not affiliated with project owners.",
+          "id": "2113145748128714752",
+          "name": "Granite Pike",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 2,
+            "following_count": 21,
+            "like_count": 9,
+            "listed_count": 0,
+            "media_count": 8,
+            "tweet_count": 74
+          },
+          "username": "GranitePike",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2021-12-31T23:38:36.000Z",
+          "description": "Just here for nicki🦄🎀💗\nOnly my opinion matters over here, THANKYA🦄🎀",
+          "id": "1477061404398129160",
+          "location": "Island Barb 🌴",
+          "name": "BARBBB 🦄🦄🦄🦄",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 141,
+            "following_count": 64,
+            "like_count": 158633,
+            "listed_count": 0,
+            "media_count": 422,
+            "tweet_count": 1974
+          },
+          "username": "Bigsagittariusb",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2009-06-16T00:37:26.000Z",
+          "description": "•7̶0̶2̶ 🎰📍 •B̶r̶e̶e̶z̶y̶ 👽👾",
+          "id": "47493134",
+          "location": "Las Vegas, NV",
+          "name": "♛ ││ ♛",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 4355,
+            "following_count": 651,
+            "like_count": 158097,
+            "listed_count": 8,
+            "media_count": 8835,
+            "tweet_count": 31058
+          },
+          "username": "bb_breezy702x",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2021-03-05T03:01:06.000Z",
+          "description": "AI enthusiast | Not your average pretty face (ugly AF, but smart AF!) | Rants on games & world views. Follow for unfiltered takes!",
+          "id": "1367671438342299648",
+          "location": "👽",
+          "name": "Timi TV 🜃",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 301,
+            "following_count": 191,
+            "like_count": 12297,
+            "listed_count": 3,
+            "media_count": 3054,
+            "tweet_count": 18130
+          },
+          "username": "TimiTV4",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2009-04-16T19:56:59.000Z",
+          "description": "“I don’t know half of you half as well as I should like & I like less than half of you half as well as you deserve.” 🏴🥷🏻",
+          "id": "32130523",
+          "location": "Huntsville, Alabama",
+          "name": "David John Lanier",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 5404,
+            "following_count": 210,
+            "like_count": 34604,
+            "listed_count": 57,
+            "media_count": 12223,
+            "tweet_count": 48772
+          },
+          "username": "Munook",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2015-06-18T17:19:52.000Z",
+          "description": ".",
+          "id": "3248886918",
+          "name": "wrahardian",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 764,
+            "following_count": 854,
+            "like_count": 15452,
+            "listed_count": 3,
+            "media_count": 10531,
+            "tweet_count": 111361
+          },
+          "username": "wrahardian2",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2010-11-25T04:50:25.000Z",
+          "description": "Your Partner in Project Development and Investment Readiness",
+          "id": "219548433",
+          "location": "Indonesia",
+          "name": "Aminvest",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 25185,
+            "following_count": 7830,
+            "like_count": 271147,
+            "listed_count": 5,
+            "media_count": 11523,
+            "tweet_count": 179178
+          },
+          "username": "AMINVESTID",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-02-18T02:51:44.000Z",
+          "description": "💳 云居民跨境 · AI  · 网络段子 · 科技热点",
+          "id": "2023953479849644032",
+          "name": "ikun",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 10989,
+            "following_count": 9123,
+            "like_count": 6064,
+            "listed_count": 5,
+            "media_count": 278,
+            "tweet_count": 21778
+          },
+          "username": "mei_dai7158",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-02-01T16:25:42.000Z",
+          "description": "💻 科技数码｜🤖 AI探索｜💰 搞钱研究｜🌍 海外资讯｜😂 日常吐槽｜🤝 欢迎交流",
+          "id": "2017997629163233280",
+          "name": "DONG",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 7648,
+            "following_count": 5182,
+            "like_count": 16475,
+            "listed_count": 9,
+            "media_count": 1772,
+            "tweet_count": 64162
+          },
+          "username": "DonghaoHm",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-09-05T11:37:52.000Z",
+          "description": "𝖒𝖆𝖞 𝖞𝖔𝖚 𝖓𝖊𝖛𝖊𝖗 𝖋𝖔𝖗𝖌𝖊𝖙 𝖒𝖊 ˖ ݁𖥔 ݁˖ 🦇 ˖ ݁𖥔 ݁˖",
+          "id": "2096200634340962305",
+          "name": "mélancolie. 𖤐",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 33,
+            "following_count": 35,
+            "like_count": 831,
+            "listed_count": 0,
+            "media_count": 70,
+            "tweet_count": 3312
+          },
+          "username": "_morangopodree",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2015-01-28T23:59:05.000Z",
+          "description": "neil josten loverbot.",
+          "id": "3000099188",
+          "location": "lewis hamilton ⁴⁴",
+          "name": "triz",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 64123,
+            "following_count": 50960,
+            "like_count": 75098,
+            "listed_count": 77,
+            "media_count": 42517,
+            "tweet_count": 221016
+          },
+          "username": "starwnrs",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-12-11T00:31:43.000Z",
+          "description": "",
+          "id": "2131184945536106496",
+          "name": "D Darko",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 2,
+            "following_count": 8,
+            "like_count": 28,
+            "listed_count": 0,
+            "media_count": 0,
+            "tweet_count": 4
+          },
+          "username": "DDarkock3",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2022-03-07T08:57:55.000Z",
+          "description": "",
+          "id": "1500757577126518785",
+          "name": "Aloe",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1,
+            "following_count": 19,
+            "like_count": 3,
+            "listed_count": 0,
+            "media_count": 0,
+            "tweet_count": 15
+          },
+          "username": "Aloe46697491",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2025-10-27T20:23:21.000Z",
+          "description": "𝑦 𝑞𝑢𝑒 𝑒𝑙 𝑐𝑎𝑛𝑡𝑜 𝑔𝑎𝑛𝑒 𝑎𝑙 𝑙𝑙𝑎𝑛𝑡𝑜 𝑦 𝑎𝑙 𝑑𝑜𝑙𝑜𝑟\nᯓ★\nguidolover(? civilizada\n13/07 • 29/11 • 15/02 • 25/04 • 31/05 • 10/10",
+          "id": "1982905857181642752",
+          "location": "cordoba     14!",
+          "name": "isa ☢︎",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 267,
+            "following_count": 127,
+            "like_count": 11007,
+            "listed_count": 3,
+            "media_count": 1508,
+            "tweet_count": 9711
+          },
+          "username": "cokieliseos",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2011-05-03T16:32:05.000Z",
+          "description": "Global observer 🌎 \n\nhttps://t.co/vJcynoiRHv",
+          "id": "292420286",
+          "location": "Ottawa",
+          "name": "Cardiopanic",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 346,
+            "following_count": 285,
+            "like_count": 100076,
+            "listed_count": 3,
+            "media_count": 3691,
+            "tweet_count": 24604
+          },
+          "username": "Cardiopanic",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2009-09-04T08:08:57.000Z",
+          "description": "",
+          "id": "71485902",
+          "location": "nedunganad/bhattarahalli ",
+          "name": "sathish nair",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 2,
+            "following_count": 46,
+            "like_count": 256,
+            "listed_count": 0,
+            "media_count": 5,
+            "tweet_count": 251
+          },
+          "username": "sudikuttan",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-10-07T15:58:07.000Z",
+          "description": "",
+          "id": "2107862736537595904",
+          "location": "Bangalore",
+          "name": "Indu",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 19,
+            "following_count": 135,
+            "like_count": 10642,
+            "listed_count": 0,
+            "media_count": 8,
+            "tweet_count": 229
+          },
+          "username": "indu__23",
+          "verified": false,
+          "verified_type": "none"
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135573607418134578",
+      "next_token": "b26v89c19zqg8o3juzrx7wm0795b6qfcxyc1g83qshxfh",
+      "oldest_id": "2135573579060424828",
+      "result_count": 25
+    }
+  }
+}

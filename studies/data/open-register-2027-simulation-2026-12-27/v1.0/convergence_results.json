@@ -1,0 +1,170 @@
+{
+  "M0_baseline": {
+    "n_paths": 100000,
+    "attractor_3_share": 0.5263,
+    "attractor_4_share": 0.415,
+    "attractor_5_share": 0.3264,
+    "attractor_6_share": 0.2263,
+    "soft_hold_le2_breaks_share": 0.0061,
+    "kinetic_plus_credit_overlap": 0.5103,
+    "signature_entropy_bits": 6.185,
+    "top10_paths_share": 0.41,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.462
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.2789
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.1587
+      ],
+      [
+        "N20_DEBT_LIMIT_XDATE_CRISIS",
+        0.0592
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.0374
+      ]
+    ],
+    "onset_3rd_break_median": "2027-04-20",
+    "onset_3rd_break_p10": "2027-03-20",
+    "onset_3rd_break_p90": "2027-07-31",
+    "onset_5th_break_median": "2027-08-31",
+    "onset_5th_break_p10": "2027-05-31",
+    "onset_5th_break_p90": "2027-11-16",
+    "cascade_days_1st_to_3rd_median": 61,
+    "cascade_days_1st_to_3rd_p10": 41,
+    "cascade_days_1st_to_3rd_p90": 133
+  },
+  "M1_low": {
+    "n_paths": 50000,
+    "attractor_3_share": 0.5685,
+    "attractor_4_share": 0.4642,
+    "attractor_5_share": 0.3722,
+    "attractor_6_share": 0.2593,
+    "soft_hold_le2_breaks_share": 0.0038,
+    "kinetic_plus_credit_overlap": 0.5393,
+    "signature_entropy_bits": 6.151,
+    "top10_paths_share": 0.4183,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.4705
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.2756
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.1554
+      ],
+      [
+        "N20_DEBT_LIMIT_XDATE_CRISIS",
+        0.0574
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.0374
+      ]
+    ],
+    "onset_3rd_break_median": "2027-04-20",
+    "onset_3rd_break_p10": "2027-03-20",
+    "onset_3rd_break_p90": "2027-07-31",
+    "onset_5th_break_median": "2027-07-31",
+    "onset_5th_break_p10": "2027-05-31",
+    "onset_5th_break_p90": "2027-11-16",
+    "cascade_days_1st_to_3rd_median": 61,
+    "cascade_days_1st_to_3rd_p10": 41,
+    "cascade_days_1st_to_3rd_p90": 133
+  },
+  "M1_current": {
+    "n_paths": 100000,
+    "attractor_3_share": 0.6021,
+    "attractor_4_share": 0.5022,
+    "attractor_5_share": 0.4078,
+    "attractor_6_share": 0.2863,
+    "soft_hold_le2_breaks_share": 0.0025,
+    "kinetic_plus_credit_overlap": 0.5753,
+    "signature_entropy_bits": 6.06,
+    "top10_paths_share": 0.439,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.4618
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.2931
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.1552
+      ],
+      [
+        "N20_DEBT_LIMIT_XDATE_CRISIS",
+        0.051
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.036
+      ]
+    ],
+    "onset_3rd_break_median": "2027-04-20",
+    "onset_3rd_break_p10": "2027-03-20",
+    "onset_3rd_break_p90": "2027-07-31",
+    "onset_5th_break_median": "2027-07-31",
+    "onset_5th_break_p10": "2027-05-31",
+    "onset_5th_break_p90": "2027-11-16",
+    "cascade_days_1st_to_3rd_median": 61,
+    "cascade_days_1st_to_3rd_p10": 41,
+    "cascade_days_1st_to_3rd_p90": 122
+  },
+  "M1_high": {
+    "n_paths": 50000,
+    "attractor_3_share": 0.6451,
+    "attractor_4_share": 0.5557,
+    "attractor_5_share": 0.4618,
+    "attractor_6_share": 0.3283,
+    "soft_hold_le2_breaks_share": 0.0014,
+    "kinetic_plus_credit_overlap": 0.6256,
+    "signature_entropy_bits": 5.93,
+    "top10_paths_share": 0.469,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.4481
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.3207
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.1491
+      ],
+      [
+        "N20_DEBT_LIMIT_XDATE_CRISIS",
+        0.0429
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.0369
+      ]
+    ],
+    "onset_3rd_break_median": "2027-04-20",
+    "onset_3rd_break_p10": "2027-03-20",
+    "onset_3rd_break_p90": "2027-07-31",
+    "onset_5th_break_median": "2027-07-31",
+    "onset_5th_break_p10": "2027-05-31",
+    "onset_5th_break_p90": "2027-11-16",
+    "cascade_days_1st_to_3rd_median": 61,
+    "cascade_days_1st_to_3rd_p10": 41,
+    "cascade_days_1st_to_3rd_p90": 102
+  }
+}

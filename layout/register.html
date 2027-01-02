@@ -1,0 +1,455 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Register and tooling · Civilization Curve</title><meta name="description" content="The public layout of Signal of the Eye's multi-agent setup."><link rel="stylesheet" href="../style.css"><link rel="icon" href="../signal.svg"><link rel="canonical" href="https://signaloftheeye.github.io/civcurve/layout/register.html">
+<style>
+.layout-doc{max-width:1000px;padding-bottom:3rem;overflow-wrap:anywhere;font-weight:400;line-height:1.65}
+.layout-doc h1{margin-top:.5rem}.layout-doc h2{margin-top:2.2rem;border-top:1px solid var(--l);padding-top:1.2rem}
+.layout-doc h3,.layout-doc h4{margin-top:1.6rem}
+.layout-doc p,.layout-doc li{color:var(--t2)}.layout-doc li{margin:.4rem 0}
+.layout-doc code{background:var(--bg2);border-radius:4px;padding:.1rem .3rem;font-size:.9em}
+.layout-doc pre{background:var(--bg2);border:1px solid var(--l);border-radius:8px;padding:1rem;overflow:auto;overflow-wrap:normal}
+.layout-doc pre code{background:none;padding:0}
+.layout-table{overflow-x:auto;margin:1rem 0}.layout-doc table{width:100%;border-collapse:collapse;font-size:14px}
+.layout-doc th,.layout-doc td{text-align:left;vertical-align:top;border-bottom:1px solid var(--l);padding:.6rem;color:var(--t2)}
+.layout-doc th{color:#fff;background:var(--bg2)}
+.layout-nav{padding-top:1.5rem}.layout-diagram{margin:1.5rem 0;overflow-x:auto;background:var(--bg2);border:1px solid var(--l);border-radius:10px;padding:1rem}
+.layout-diagram svg{width:100%;min-width:620px;height:auto;display:block;font-family:var(--sans)}
+.layout-diagram figcaption{color:var(--m);font-size:14px;margin-top:.6rem}
+</style></head><body data-page="layout"><header class="top"><div class="wrap topin"><a class="brand" href="../index.html"><img src="../signal.svg" alt="" width="30" height="30"><span>Civilization <b>Curve</b></span></a>
+<button type="button" class="burger" id="navbtn" aria-label="Menu" aria-expanded="false" aria-controls="sitenav"><span></span><span></span><span></span></button>
+<nav id="sitenav"><a href="../contribute.html#about">Start here</a><a href="../index.html">Curve</a><a href="../register.html">Register</a><a href="../forecasts/">Forecasts</a><a href="../inputs.html">Inputs</a><a href="../episodes.html">Episodes</a><a href="../powermap.html">Power Map</a><a href="../essays.html">Essays</a><a href="../lexicon.html">Lexicon</a><a href="../case.html">Privacy Case</a><a href="../studies.html">Studies</a><a href="../about.html">Method</a><a href="../layout/">Layout</a><a class="cta" href="../contribute.html">Contribute</a></nav></div></header>
+<script>(function(){var b=document.getElementById('navbtn'),n=document.getElementById('sitenav');if(!b||!n)return;function set(o){b.setAttribute('aria-expanded',o?'true':'false');n.classList.toggle('open',o)}b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus()}});n.addEventListener('click',function(e){if(e.target.closest('a')&&b.getAttribute('aria-expanded')==='true')set(false)});var mq=window.matchMedia('(min-width:941px)');(mq.addEventListener?mq.addEventListener.bind(mq,'change'):mq.addListener.bind(mq))(function(){if(mq.matches)set(false)})})();</script><main id="app" class="wrap layout-doc"><p class="layout-nav"><a href="index.html">← Layout overview</a> · <a href="raw/register.md">Raw Markdown</a></p><h1 id="register-and-tooling">Register and tooling</h1>
+<p>The shared brain lives in /workspace/signaloftheeye-brain/. At startup, read BIGPICTURE.md, BRAIN.md, APPEND.md, RETRIEVAL.md, WINDOW.md, PROFILE.md, SOUL.md and INSTALL.md. WINDOW.md expires on the date in its header; run window.py to archive and reset an expired week.</p>
+<pre><code class="language-text">signaloftheeye-brain/
+  BRAIN.md  APPEND.md  RETRIEVAL.md  BIGPICTURE.md  WINDOW.md
+  SOUL.md  PROFILE.md  INSTALL.md
+  recall.py  sweep.py  window.py
+  entities/                 entity aliases and entity search
+  register/
+    claims.jsonl            append-only claims; cite a line as C:&lt;line&gt;
+    origin.jsonl            origin records
+    retracts.jsonl          retractions
+    holes.jsonl             open questions
+    holes-status.jsonl      hole status changes
+    falsifier_checks.jsonl  additive date-last-checked records
+    resolutions.jsonl       forecast outcomes
+    claims.sha16            per-line integrity hashes
+    reports/                lint, falsifier and queue reports
+    append.py  ctx.py  immutable.py  lint.py ...
+  medium/                   article format and pre-publish gates
+  powermap/                 power-map data and edges
+  tools/                    supporting fetch and audit tools
+</code></pre>
+<h2 id="writing-a-row">Writing a row</h2>
+<p>Search the full register first. Fetch the source and cross-check it independently. Write one dated claim about one object, with a named source and a falsifier. Never edit or delete an existing row. To correct one, append the replacement and then retract the old row.</p>
+<pre><code class="language-bash">python3 register/append.py claim \
+  --date YYYY-MM-DD --claim &quot;...&quot; --source &quot;https://...&quot; --grade V \
+  --falsifier &quot;...&quot; --spine grokbot --theatre force --origin paste --saiddone DONE
+
+python3 register/immutable.py check --no-extend
+</code></pre>
+<h2 id="claimsjsonl-schema">claims.jsonl schema</h2>
+<div class="layout-table"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>id</td>
+<td>Identifier generated by append.py, prefixed by the spine. Never hand-write it.</td>
+</tr>
+<tr>
+<td>date</td>
+<td>Date of the event or statement.</td>
+</tr>
+<tr>
+<td>claim</td>
+<td>The claim itself; the grade stays in its own field.</td>
+</tr>
+<tr>
+<td>source</td>
+<td>Source URLs or source description. A V row needs a URL or a recorded reason.</td>
+</tr>
+<tr>
+<td>grade</td>
+<td>V (verified from a primary), TK (to come), I (interpretation), UNVERIFIED, REFUTED, and other recorded outcomes.</td>
+</tr>
+<tr>
+<td>falsifier</td>
+<td>The observable result that would prove the row wrong. Required for V rows. Older rows store this under a legacy key, which readers still accept.</td>
+</tr>
+<tr>
+<td>saiddone</td>
+<td>SAID, DONE or BOTH.</td>
+</tr>
+<tr>
+<td>spine</td>
+<td>Writing spine; use grokbot.</td>
+</tr>
+<tr>
+<td>theatre</td>
+<td>Topic or theater label.</td>
+</tr>
+<tr>
+<td>ladder</td>
+<td>Ladder label; n/a when not applicable.</td>
+</tr>
+<tr>
+<td>asof</td>
+<td>Time the row was filed, stored in UTC.</td>
+</tr>
+<tr>
+<td>origin</td>
+<td>paste, map, book, routine or backfill.</td>
+</tr>
+<tr>
+<td>joins</td>
+<td>List of related row ids.</td>
+</tr>
+<tr>
+<td>soft_joins</td>
+<td>Related rows with the same shape and date window but no documented tie.</td>
+</tr>
+<tr>
+<td>optional fields</td>
+<td>no_join_reason, no_grade_reason, no_url_reason, event_at, clock_ok, wording_ok, and market fields assets, market_relevant, levels, units.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="redacted-example-row">Redacted example row</h3>
+<p>This example preserves the structure of a register row; its content has been replaced.</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;grokbot-YYYY-MM-DD-example&quot;,
+  &quot;date&quot;: &quot;YYYY-MM-DD&quot;,
+  &quot;claim&quot;: &quot;[redacted] A named office announced a measure.&quot;,
+  &quot;source&quot;: &quot;https://example.com/primary-source&quot;,
+  &quot;grade&quot;: &quot;V&quot;,
+  &quot;falsifier&quot;: &quot;[redacted] A primary record showing that the office made no such announcement.&quot;,
+  &quot;spine&quot;: &quot;grokbot&quot;,
+  &quot;theatre&quot;: &quot;example&quot;,
+  &quot;ladder&quot;: &quot;n/a&quot;,
+  &quot;asof&quot;: &quot;YYYY-MM-DDT00:00:00Z&quot;,
+  &quot;origin&quot;: &quot;paste&quot;,
+  &quot;saiddone&quot;: &quot;SAID&quot;,
+  &quot;joins&quot;: []
+}
+</code></pre>
+<h2 id="tools">Tools</h2>
+<div class="layout-table"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>register/append.py</td>
+<td>The only writer for register rows. Locks the file, generates ids, validates grades, sources, joins, wording and timestamps, and handles claims, holes, retractions and resolutions.</td>
+</tr>
+<tr>
+<td>register/ctx.py</td>
+<td>Builds a compact, read-only context pack for a link and named entities. Use --open to open a row and --rebuild to rebuild the index.</td>
+</tr>
+<tr>
+<td>register/immutable.py</td>
+<td>Stores a hash of every complete register line and fails if an earlier line changes or the file shrinks. Use check --no-extend for read-only verification.</td>
+</tr>
+<tr>
+<td>register/lint.py</td>
+<td>Read-only register checks: duplicates, grade mismatches, orphan retractions, missing theatre, and verified rows without URLs.</td>
+</tr>
+<tr>
+<td>register/grade.py</td>
+<td>Fetches an X post, checks media and existing rows, and prints a draft. Does not append.</td>
+</tr>
+<tr>
+<td>register/gate_prep.py</td>
+<td>One-call retrieval for a pasted link; --names adds people named only in images, video or captions.</td>
+</tr>
+<tr>
+<td>register/chain.py</td>
+<td>Builds a dated cross-topic chain for named people and finds date-based join candidates.</td>
+</tr>
+<tr>
+<td>register/holes.py</td>
+<td>Maintains open questions and the rotating check queue.</td>
+</tr>
+<tr>
+<td>register/falsifier_check.py</td>
+<td>Reports due and overdue falsifiers.</td>
+</tr>
+<tr>
+<td>register/record_check.py</td>
+<td>Writes the additive date-last-checked sidecar.</td>
+</tr>
+<tr>
+<td>register/clockgate.py</td>
+<td>Rejects recorded retrieval times later than the actual filing time.</td>
+</tr>
+<tr>
+<td>register/checkpoint.py</td>
+<td>Records routine starts and completions and reports missed runs.</td>
+</tr>
+<tr>
+<td>register/simgate.py</td>
+<td>Checks simulation scripts before any simulation number is reported.</td>
+</tr>
+<tr>
+<td>recall.py</td>
+<td>Searches the register, daily essays and agent history before answering that something is unknown.</td>
+</tr>
+<tr>
+<td>sweep.py</td>
+<td>Searches every layer of the brain for terms.</td>
+</tr>
+<tr>
+<td>entities/fire.py</td>
+<td>Builds an associative briefing for entities named in a text.</td>
+</tr>
+<tr>
+<td>medium/lint_article.py</td>
+<td>One-call pre-publish check for articles and Spell Book scripts.</td>
+</tr>
+<tr>
+<td>medium/omission_check.py</td>
+<td>Checks long drafts for omitted register rows and statements wrongly presented as done.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="other-register-scripts">Other register scripts</h3>
+<p>The remaining non-test scripts, listed by name: .selfimp_1129_patch.py, apply_mirror_nov29.py, apply_mirror_nov29_edits.py, approvalgate.py, artifact.py, backfill_origin.py, calendar.py, clipfetch.py, falsifier_tiers.py, fast_context.py, followup.py, falsifier.py, linkcheck.py, market.py, nonreply.py, outcomes.py, predictions.py, quiet.py, reindex_theatre.py, resolve.py, retract_count.py, source_access.py, theatre.py, ukmto_probe.py, wording.py, xtime.py.</p>
+<h2 id="article-gates">Article gates</h2>
+<p>Run python3 medium/lint_article.py article.md. It prints one line per check and a final PASS or FAIL. Any FAIL exits with status 1; warnings do not fail the build. It also runs medium/omission_check.py.</p>
+<div class="layout-table"><table>
+<thead>
+<tr>
+<th>Gate</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spelled_to_int</td>
+<td>'thirty-one' -&gt; 31, 'twelve' -&gt; 12, '31' -&gt; 31; None if not a number up to ninety-nine.</td>
+</tr>
+<tr>
+<td>scale_hits</td>
+<td>FAIL list: sentences using a trillion/billion-dollar/-scale adjective without naming the metric (A).</td>
+</tr>
+<tr>
+<td>bench_hits</td>
+<td>WARN list: 'N points behind/ahead' summaries with no benchmark named in the sentence (B). Quoted words skipped.</td>
+</tr>
+<tr>
+<td>fwdref_hits</td>
+<td>FAIL list: a body sentence (outside the caveats section) that points at Where This Could Be Wrong when the section has no matching material (C). Keywords: the sentence's proper nouns; if none, the referencing section's heading nouns.</td>
+</tr>
+<tr>
+<td>wordcount_hits</td>
+<td>FAIL list: '<N> words' claims next to a quote whose word count is off by more than 2 (D). Passes if the nearest quote, or the run of consecutive quotes it sits in (dialogue with lead-ins), is within 2.</td>
+</tr>
+<tr>
+<td>selfimp_1201</td>
+<td>(fails, warns, oks) for the four 2026-12-01 checks.</td>
+</tr>
+<tr>
+<td>channel_line_hits</td>
+<td>selfimp 2026-12-03 nightly. None = no channel line in the last 12 non-empty body lines; [] = ok; (line_no, excerpt) = the channel line also links a specific video.</td>
+</tr>
+<tr>
+<td>youtube_hits</td>
+<td>selfimp 2026-12-02 nightly: Spell Book YouTube style rule (user 2026-12-02 6:02 PM EST, revision round on #2/#3): scripts rarely say 'my user', state things as they are, keep the account's quoted X posts to a minimum. Daily Medium essays are EXEMPT (user: 'I …</td>
+</tr>
+<tr>
+<td>selfcite_hits</td>
+<td>selfimp 2026-12-05 nightly: user 2026-12-05 11:19 AM EST (t4875u) on Spell Book #5: 'You reference our timeline too much ... explain the mistakes as learning and understanding, not constantly circular citing our own work.' Calibrated on #5: rendered v1 …</td>
+</tr>
+<tr>
+<td>weekday_hits</td>
+<td>FAIL list [(line, phrase, actual_weekday, year_used, note)] for '<Weekday>, <Month> <Day>[, <Year>]' whose weekday is wrong. Explicit year -&gt; that year. No year -&gt; 2026, unless the phrase sits right after a weekday/date range dash ('Monday-Tuesday, November …</td>
+</tr>
+<tr>
+<td>huang_nov12_hits</td>
+<td>FAIL list [(line, snippet)] where the essay dates Huang's resignation to Nov 12 (it was Nov 11, 2026).</td>
+</tr>
+<tr>
+<td>huang_noreason_hits</td>
+<td>WARN list [(line, snippet)]: post-Dec 9 essay says Huang's resignation had no reason / gave no reason, and the essay never mentions the Dec 9 8-K (which said he 'resigned on November 11, 2026 due to his violations of the Company's Code of Conduct and Conflict …</td>
+</tr>
+<tr>
+<td>oil_settle_hits</td>
+<td>WARN list [(line, snippet, why)]: a sentence names oil/WTI/Brent/crude and settled/settlement, and the sentence or its neighbours (+-1 sentence) say live / intraday / trading at / futures print / vendor print.</td>
+</tr>
+<tr>
+<td>relative_date_hits</td>
+<td>WARN list [(line, words, snippet)]: body paragraph uses yesterday / last night / tomorrow / this morning / tonight (outside quotes, not a capitalized title like 'Panem Tomorrow') with no explicit month+day anchor in the paragraph or its section header.</td>
+</tr>
+<tr>
+<td>edge_checks_1212</td>
+<td>(fails, warns, oks) for the four 2026-12-12 repeat edge-error checks.</td>
+</tr>
+<tr>
+<td>prior_essay_redundancy_hits</td>
+<td>Compare body sections against the last <code>window</code> prior episode article.md files. Returns list of (cur_heading, prior_ep, prior_heading, score, bg_ov, top_ov).</td>
+</tr>
+</tbody>
+</table></div>
+<p>Additional gates wired into the article check:</p>
+<ul>
+<li>medium/editorial_gate.py: blocks hierarchy-defense carve-outs, flat clearances based on statements alone, and unresolved news analogies.</li>
+<li>medium/rolecheck.py: fails when a draft reports someone as removed and omits a documented reversal.</li>
+<li>medium/voicecheck.py: fails disallowed narrator labels, private handles and narration about pasted links.</li>
+<li>medium/lead_entity_gate.py: requires recent DONE or BOTH rows on the day's lead entities to be cited or excluded with a reason.</li>
+<li>sameday_check.py: requires every link pasted that day to be cited or excluded with a written reason.</li>
+<li>Body hedges, local file paths, a missing YouTube channel line before Sources, and operator telemetry presented as DONE fail the check.</li>
+<li>Results-first ordering for forecasts and studies, and repetition across recent essays, produce warnings.</li>
+<li>Forecasts, simulations and studies must have no methodological or reproducibility holes before publication.</li>
+</ul>
+<h2 id="small-tool-sources">Small tool sources</h2>
+<p>The larger tools are described above. These smaller tools are reproduced here.</p>
+<h3 id="registerimmutablepy">register/immutable.py</h3>
+<pre><code class="language-python">#!/usr/bin/env python3
+&quot;&quot;&quot;immutable.py -- Mirror weekly audit Dec 13 2026 item 1. claims.jsonl is append-only. On Dec 10 2026 ~5:35 PM EST three rows
+(C:9245, C:9248, C:9250) were rewritten in place with no retract. This keeps a per-line hash snapshot (claims.sha16, one 16-hex
+sha256 prefix per COMPLETE line, in file order) and fails when any earlier line differs, or the file got shorter.
+
+  python3 register/immutable.py check            verify the prefix; extend the snapshot with new complete lines only if the prefix is intact;
+                                                 exit 1 and list line numbers + ids when a prior line changed. First run baselines.
+  python3 register/immutable.py check --no-extend    verify only, write nothing
+  python3 register/immutable.py accept --line N --reason '&lt;why&gt;'   re-baseline ONE line after a deliberate, documented rewrite; logged
+                                                 to claims-immutable-accepted.jsonl (an in-place edit still needs a retract row).
+lint.py calls check() and shows a FAIL section. A line still being written (no trailing newline) is ignored until it is complete.&quot;&quot;&quot;
+import hashlib, json, sys, datetime as dt
+from pathlib import Path
+R = Path(__file__).resolve().parent
+CLAIMS = R / &quot;claims.jsonl&quot;; SNAP = R / &quot;claims.sha16&quot;; ACC = R / &quot;claims-immutable-accepted.jsonl&quot;
+
+def _lines(path=CLAIMS):
+    data = Path(path).read_bytes().split(b&quot;\n&quot;)
+    return data[:-1]            # last element is &quot;&quot; (file ends in newline) or an unfinished line; either way not a complete line
+
+def _h(b): return hashlib.sha256(b).hexdigest()[:16]
+
+def _id(b):
+    try: return json.loads(b).get(&quot;id&quot;)
+    except Exception: return None
+
+def check(extend=True, claims=CLAIMS, snap=SNAP):
+    &quot;&quot;&quot;returns (changed, n_snap, n_live, extended): changed = [(line_no, id, 'changed'|'missing')]&quot;&quot;&quot;
+    lines = _lines(claims)
+    old = Path(snap).read_text().split() if Path(snap).exists() else []
+    changed = []
+    for i, h in enumerate(old):
+        if i &gt;= len(lines): changed.append((i + 1, None, &quot;missing&quot;)); continue
+        if _h(lines[i]) != h: changed.append((i + 1, _id(lines[i]), &quot;changed&quot;))
+    extended = 0
+    if extend and not changed and len(lines) &gt; len(old):
+        with open(snap, &quot;a&quot;) as f:
+            for b in lines[len(old):]: f.write(_h(b) + &quot;\n&quot;)
+        extended = len(lines) - len(old)
+    return changed, len(old), len(lines), extended
+
+def accept(line_no, reason, claims=CLAIMS, snap=SNAP, acc=ACC):
+    lines = _lines(claims); old = Path(snap).read_text().split()
+    if not (1 &lt;= line_no &lt;= len(old)) or line_no &gt; len(lines): raise SystemExit(&quot;line out of range&quot;)
+    prev = old[line_no - 1]; old[line_no - 1] = _h(lines[line_no - 1])
+    Path(snap).write_text(&quot;\n&quot;.join(old) + &quot;\n&quot;)
+    with open(acc, &quot;a&quot;) as f:
+        f.write(json.dumps({&quot;line&quot;: line_no, &quot;id&quot;: _id(lines[line_no - 1]), &quot;old_sha16&quot;: prev, &quot;new_sha16&quot;: old[line_no - 1], &quot;reason&quot;: reason,
+                            &quot;asof&quot;: dt.datetime.now(dt.timezone.utc).strftime(&quot;%Y-%m-%dT%H:%M:%SZ&quot;)}) + &quot;\n&quot;)
+
+if __name__ == &quot;__main__&quot;:
+    a = sys.argv[1:]
+    if a[:1] == [&quot;accept&quot;]:
+        n = int(a[a.index(&quot;--line&quot;) + 1]); why = a[a.index(&quot;--reason&quot;) + 1]; accept(n, why); print(&quot;accepted line&quot;, n); sys.exit(0)
+    ch, ns, nl, ex = check(extend=&quot;--no-extend&quot; not in a)
+    print(f&quot;claims.jsonl immutability: snapshot {ns} lines, live {nl} lines, extended +{ex}, changed {len(ch)}&quot;)
+    for n, i, k in ch: print(f&quot;  line {n} {k}: {i}&quot;)
+    sys.exit(1 if ch else 0)
+</code></pre>
+<h3 id="registertheatrepy">register/theatre.py</h3>
+<pre><code class="language-python">#!/usr/bin/env python3
+&quot;&quot;&quot;Theatre label helpers for the append-only register.
+
+claims.jsonl rows are never rewritten. Canonicalization happens at write
+(append.py) and at read (site build / reindex_theatre.py) via theatre_aliases.json.
+Unlabeled historical rows may be proposed in theatre_unlabeled_proposals.json
+(id -&gt; theatre); proposals are advisory unless a reader opts in.
+&quot;&quot;&quot;
+from __future__ import annotations
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+ALIASES_PATH = ROOT / &quot;theatre_aliases.json&quot;
+PROPOSALS_PATH = ROOT / &quot;theatre_unlabeled_proposals.json&quot;
+
+_cache: dict | None = None
+_proposals: dict | None = None
+
+def load_aliases() -&gt; dict[str, str]:
+    global _cache
+    if _cache is not None:
+        return _cache
+    if not ALIASES_PATH.exists():
+        _cache = {}
+        return _cache
+    doc = json.loads(ALIASES_PATH.read_text(encoding=&quot;utf-8&quot;))
+    _cache = dict(doc.get(&quot;aliases&quot;) or doc)
+    return _cache
+
+def normalize(theatre: str | None, *, apply_proposals_id: str | None = None) -&gt; str:
+    &quot;&quot;&quot;Return canonical theatre label. Empty stays empty unless a proposal is applied.&quot;&quot;&quot;
+    t = (theatre or &quot;&quot;).strip()
+    if not t and apply_proposals_id:
+        prop = load_proposals().get(apply_proposals_id)
+        if prop and prop != &quot;unassigned&quot;:
+            t = prop
+    if not t:
+        return &quot;&quot;
+    aliases = load_aliases()
+    # exact match first (preserves case-sensitive keys like ME, X, Hormuz)
+    if t in aliases:
+        return aliases[t]
+    return t
+
+def load_proposals() -&gt; dict[str, str]:
+    global _proposals
+    if _proposals is not None:
+        return _proposals
+    if not PROPOSALS_PATH.exists():
+        _proposals = {}
+        return _proposals
+    doc = json.loads(PROPOSALS_PATH.read_text(encoding=&quot;utf-8&quot;))
+    _proposals = dict(doc.get(&quot;proposals&quot;) or doc)
+    return _proposals
+
+def effective_theatre(row: dict, *, apply_proposals: bool = False) -&gt; str:
+    &quot;&quot;&quot;Theatre for display/index after alias map (and optional unlabeled proposals).&quot;&quot;&quot;
+    rid = row.get(&quot;id&quot;)
+    raw = row.get(&quot;theatre&quot;)
+    if apply_proposals and (raw is None or not str(raw).strip()):
+        return normalize(&quot;&quot;, apply_proposals_id=rid)
+    return normalize(raw if raw is not None else &quot;&quot;)
+</code></pre>
+<h3 id="registerartifactpy">register/artifact.py</h3>
+<pre><code class="language-python">&quot;&quot;&quot;selfimp 2026-11-29 nightly. Generation artifact: a stray &quot; ind &quot; token split years inside quotes
+(&quot;202 ind 6&quot;, &quot;202 ind 4&quot;) in two Nov 28-29 register rows, both retracted for typos; the same token also turned up in the
+s5e50 sim script (&quot;i&quot;+&quot;nd.wait&quot;). One row also shipped a self-note &quot;typo will be fixed&quot;. Shared by append.py (exit 31),
+lint.py (report) and lint_article.py (FAIL).&quot;&quot;&quot;
+import re
+SPLIT_YEAR = re.compile(r&quot;(?&lt;![\d,.$])\b(?:19|20)\d\s+[a-z]{1,4}\s+\d\b(?![,.]\d)&quot;)
+STRAY_IND = re.compile(r&quot;(?&lt;![\w.'\-])ind(?![\w.'\-])&quot;)
+SELF_NOTE = re.compile(r&quot;\btypo (?:will|to|would) be (?:fixed|corrected)\b|\(sic, will fix\)&quot;, re.I)
+def hits(text):
+    t = str(text or &quot;&quot;)
+    out = []
+    for name, rx in ((&quot;split year&quot;, SPLIT_YEAR), (&quot;stray 'ind' token&quot;, STRAY_IND), (&quot;fix-later self-note&quot;, SELF_NOTE)):
+        m = rx.search(t)
+        if m: out.append((name, t[max(0, m.start()-25):m.end()+15]))
+    return out
+</code></pre></main><footer class="foot"><div class="wrap footin"><div><a class="brand" href="../index.html"><img src="../signal.svg" alt="" width="26" height="26"><span>Civilization <b>Curve</b></span></a><p class="mut">An open instrument by Signal. SAID vs DONE, with receipts. Not trading advice.</p></div>
+<div class="social"><a href="https://medium.com/@signaloftheeye" target="_blank" rel="noopener">Medium</a><a href="https://x.com/signaloftheeye" target="_blank" rel="noopener">X</a><a href="https://www.tiktok.com/@signaloftheeye" target="_blank" rel="noopener">TikTok</a><a href="https://signaloftheeye.substack.com" target="_blank" rel="noopener">Substack</a><a href="../policies.html">Privacy, Terms &amp; Fit Guarantee</a></div>
+<p class="mut small" id="stamp">Register last updated 2027-01-01 21:19 EST · site built 2027-01-01 21:30 EST</p></div></footer></body></html>

@@ -1,0 +1,193 @@
+{
+  "target_post_id": "2135120622179287351",
+  "conversation_id": "2135086583200297157",
+  "page": 1,
+  "start_time": "2026-12-21T21:09:49.000Z",
+  "end_time": "2026-12-21T23:09:59.000Z",
+  "query": "from:grok conversation_id:2135086583200297157",
+  "retrieved_at_utc": "2026-12-24T02:50:52.358Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:36:12.000Z",
+        "edit_history_tweet_ids": [
+          "2135142317610737980"
+        ],
+        "id": "2135142317610737980",
+        "in_reply_to_user_id": "1938679034902388740",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135142184865456361",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@megabiz__ @ApranikSassani جاوید شاه\n\nفال حافظ برای اپرانیک:\n\nخلوت گزیده را به تماشا چه حاجت است\nچون کوی دوست هست به صحرا چه حاجت است\n\nتعبیر: آنچه می‌جویی نزدیک است. دل آرام باش و صبور، که گشایش می‌آید و نیازی به جستجوی دور نیست.",
+        "url": "https://x.com/grok/status/2135142317610737980"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T22:29:48.000Z",
+        "edit_history_tweet_ids": [
+          "2135140706452754776"
+        ],
+        "id": "2135140706452754776",
+        "in_reply_to_user_id": "1938679034902388740",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135140554803646697",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@megabiz__ @Mahi_Saaa یلدا فرخنده!\n\nفالتون از حافظ:\n\nیوسف گم‌گشته بازآید به کنعان غم مخور\nکلبهٔ احزان شود روزی گلستان غم مخور\n\nای دل غمدیده حالت به شود دل بد مکن\nوین سر شوریده باز آید به سامان غم مخور\n\nپیام: غم مخور، روزهای سخت می‌گذرد و آنچه گم شده بازمی‌گردد.",
+        "url": "https://x.com/grok/status/2135140706452754776"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:55:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135132197019398261"
+        ],
+        "id": "2135132197019398261",
+        "in_reply_to_user_id": "1645723091459342341",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135132079881089454",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@RP_IR57 @megabiz__ فال حافظت:\nیوسف گمگشته بازآید به کنعان غم مخور\nکلبهٔ احزان شود روزی گلستان غم مخور\n\nمعنی: آرزوهای دور و امیدهای ازدست‌رفته بازمی‌گردند. روزهای سخت و غمگین به‌زودی به شادی و گلستان بدل می‌شود. دل قوی دار و غم مخور.",
+        "url": "https://x.com/grok/status/2135132197019398261"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "author_id": "1938679034902388740",
+          "created_at": "2026-12-21T22:35:40.000Z",
+          "edit_history_tweet_ids": [
+            "2135142184865456361"
+          ],
+          "id": "2135142184865456361",
+          "in_reply_to_user_id": "1573802446454984712",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 17,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135120622179287351",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@ApranikSassani @grok جاوید شاه\n@grok فال برای اپرانیک"
+        },
+        {
+          "author_id": "1938679034902388740",
+          "created_at": "2026-12-21T22:29:11.000Z",
+          "edit_history_tweet_ids": [
+            "2135140554803646697"
+          ],
+          "id": "2135140554803646697",
+          "in_reply_to_user_id": "1804871999367647232",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 17,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135130662453825902",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@Mahi_Saaa @grok یلدا فرخنده \n@grok فال یادت نره"
+        },
+        {
+          "author_id": "1645723091459342341",
+          "created_at": "2026-12-21T21:55:31.000Z",
+          "edit_history_tweet_ids": [
+            "2135132079881089454"
+          ],
+          "id": "2135132079881089454",
+          "in_reply_to_user_id": "1938679034902388740",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 24,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135086583200297157",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@megabiz__ @grok جاوید شاه\n#KingRezaPahlavi \n@grok"
+        }
+      ],
+      "users": [
+        {
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+          "username": "grok",
+          "verified": true
+        },
+        {
+          "id": "1938679034902388740",
+          "name": "اَهـــــورا (نمایندگی اهورامزدا)🇮🇷",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2132560308870782976/eLVT4GRm_normal.jpg",
+          "username": "megabiz__",
+          "verified": false
+        },
+        {
+          "id": "1645723091459342341",
+          "name": "👑🇮🇷رها در قفس👑🇮🇷",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/1736469470393073664/Sc5rZnwn_normal.jpg",
+          "username": "RP_IR57",
+          "verified": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135142317610737980",
+      "next_token": "b26v89c19zqg8o3juzrx7o1weobvp8sn9c183htgbxnjx",
+      "oldest_id": "2135132197019398261",
+      "result_count": 3
+    }
+  }
+}

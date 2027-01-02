@@ -1,0 +1,1824 @@
+{
+  "window_id": "w09",
+  "query": "@grok -from:grok -is:retweet",
+  "start_time": "2026-12-23T15:00:00Z",
+  "end_time": "2026-12-23T15:10:00Z",
+  "retrieved_at_utc": "2026-12-24T02:46:54.222Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1832149393069285376",
+        "created_at": "2026-12-23T15:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135754802462433446"
+        ],
+        "id": "2135754802462433446",
+        "in_reply_to_user_id": "1513972222234345486",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135660686768304478",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@Brightttrx @grok is this real",
+        "url": "https://x.com/Danielpadmore_/status/2135754802462433446"
+      },
+      {
+        "author_id": "2105941613654806528",
+        "created_at": "2026-12-23T15:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135754801967218899"
+        ],
+        "id": "2135754801967218899",
+        "in_reply_to_user_id": "2105941613654806528",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 191,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135753272270925883",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@grok 核实一下",
+        "url": "https://x.com/alboszhnb/status/2135754801967218899"
+      },
+      {
+        "author_id": "1796030344799399936",
+        "created_at": "2026-12-23T15:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135754801879327000"
+        ],
+        "id": "2135754801879327000",
+        "in_reply_to_user_id": "1647661807681802240",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135218565250723875",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@AnilYadavmedia1 Hay @grok ये BSDK का मतलब क्या है",
+        "url": "https://x.com/raj_dhanga81457/status/2135754801879327000"
+      },
+      {
+        "author_id": "1937482086845415426",
+        "created_at": "2026-12-23T15:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135754800985977225"
+        ],
+        "id": "2135754800985977225",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135716487675731980",
+            "type": "quoted"
+          }
+        ],
+        "text": "Hi @grok, analisis tweet saya, profil, dan balas dengan list berikut\n\nGender;\nSeksualitas:\nUsia:\nUsia Mental:\nHobi:\nGangguan Kepribadian:\nIQ:\nAdjektiva Kualifikasi untuk Mendeskripsikan Saya:\n5 Hal Favorit:\n5 Hal yang Tidak Saya Sukai: https://t.co/GoHySHLU5v",
+        "url": "https://x.com/yayatadored/status/2135754800985977225"
+      },
+      {
+        "author_id": "2321506837",
+        "created_at": "2026-12-23T15:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135754800256151701"
+        ],
+        "id": "2135754800256151701",
+        "in_reply_to_user_id": "473532541",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 52,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135732402727297532",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@BrianWulfekuhle @BikesandBitcoin @BitcoinNewsCom @grok Basically all of them lmao",
+        "url": "https://x.com/KentanylSoup/status/2135754800256151701"
+      },
+      {
+        "author_id": "1823083540034297856",
+        "created_at": "2026-12-23T15:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135754799152771084"
+        ],
+        "id": "2135754799152771084",
+        "in_reply_to_user_id": "841631852",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135685090541764852",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@varyant_ @archeohistories @grok and you wouldn't need to ask Grok. You have always been demonic spawn, and you remain so today. \nThanks @grok",
+        "url": "https://x.com/avito744760/status/2135754799152771084"
+      },
+      {
+        "author_id": "2128796620602982400",
+        "created_at": "2026-12-23T15:09:59.000Z",
+        "edit_history_tweet_ids": [
+          "2135754798557225010"
+        ],
+        "id": "2135754798557225010",
+        "in_reply_to_user_id": "1852097081604820992",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135155450039468293",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@xolowolox @grok who is she",
+        "url": "https://x.com/JohnSmithwtndd/status/2135754798557225010"
+      },
+      {
+        "author_id": "967810431031980032",
+        "created_at": "2026-12-23T15:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135754798104510833"
+        ],
+        "id": "2135754798104510833",
+        "in_reply_to_user_id": "1720665183188922368",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135670103266017424",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@grok @zhi50823 I can't vouch for the original Chinese, but I can confirm that at least the English translation of that Chinese seems to be correct.",
+        "url": "https://x.com/someRandomDev5/status/2135754798104510833"
+      },
+      {
+        "author_id": "1067082296849768448",
+        "created_at": "2026-12-23T15:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135754797626384454"
+        ],
+        "id": "2135754797626384454",
+        "in_reply_to_user_id": "839487023064969217",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 294,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135695780220453187",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@VoltItalia @VoltEuropa @RoVannacci @grok cosa dice la ricerca cavalli sforza su quanto è cambiata la genetica italiana dai tempi dei romani.",
+        "url": "https://x.com/pierluigiadrea1/status/2135754797626384454"
+      },
+      {
+        "author_id": "16012899",
+        "created_at": "2026-12-23T15:09:58.000Z",
+        "edit_history_tweet_ids": [
+          "2135754794748739638"
+        ],
+        "id": "2135754794748739638",
+        "in_reply_to_user_id": "2075876453082603521",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135732528392650948",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@relativenightma @davidagoebelt @grok I’m convinced you’re not interested in understanding. You post Jewish law. I post Christian facts. Christians, especially those who want to be active in their church and community, are to have 1 wife that they treat as holy as Christ treats our sinful selves. If a man starves his",
+        "url": "https://x.com/burchboy/status/2135754794748739638"
+      },
+      {
+        "author_id": "2117871270209445888",
+        "created_at": "2026-12-23T15:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135754794153238839"
+        ],
+        "id": "2135754794153238839",
+        "in_reply_to_user_id": "1920071830997745664",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135731124873707712",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@Dolphin4735 @grok @retardedfag69 @FragmaticFate So Islam allows for killing people in retaliation. Got it. So that's why they murdered infants and new born babies of people who live in Israel. Because it's retaliation. That's also why they can burn a home and then gun down the woman and children running out of it. Makes sense.",
+        "url": "https://x.com/JohnnySmitm68r/status/2135754794153238839"
+      },
+      {
+        "author_id": "953319076939649024",
+        "created_at": "2026-12-23T15:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135754793909895567"
+        ],
+        "id": "2135754793909895567",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135544044092572090",
+            "type": "quoted"
+          }
+        ],
+        "text": "Oye @grok, según mis publicaciones, ¿cuáles son las 3 cosas que más amo y las 3 que más odio aquí en X?\n\nhttps://t.co/aaUbEWx8yu https://t.co/63sUg4DOxD",
+        "url": "https://x.com/ipapitajso/status/2135754793909895567"
+      },
+      {
+        "author_id": "2134728211166539776",
+        "created_at": "2026-12-23T15:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135754793884991854"
+        ],
+        "id": "2135754793884991854",
+        "in_reply_to_user_id": "1720665183188922368",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135737596173226313",
+            "type": "quoted"
+          },
+          {
+            "id": "2133538009194651833",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@grok @TheSoulCab @TheSBTC @SenAdamSchiff https://t.co/gwyUX87S74",
+        "url": "https://x.com/jaN7m6x/status/2135754793884991854"
+      },
+      {
+        "author_id": "2134700711434702848",
+        "created_at": "2026-12-23T15:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135754793796989234"
+        ],
+        "id": "2135754793796989234",
+        "in_reply_to_user_id": "3744439153",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135737596810875389",
+            "type": "quoted"
+          },
+          {
+            "id": "2133537824213496311",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@TheSoulCab @TheSBTC @SenAdamSchiff @grok https://t.co/Pmc4qYG3bN",
+        "url": "https://x.com/haestheticaz/status/2135754793796989234"
+      },
+      {
+        "author_id": "2104127196210298880",
+        "created_at": "2026-12-23T15:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135754793767346243"
+        ],
+        "id": "2135754793767346243",
+        "in_reply_to_user_id": "1720665183188922368",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 39,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135753174266916997",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@grok @sawut_ @grok 冬至节的意义在于一阳来复，复卦就是象征阳气初升。元始天尊就是阳气的象征，加上中国农历第一天也是黄帝确定，冬至必须在农历11月，也就是子月，腊月是丑月，正月是寅月。吃饺子这一民俗就是出于对农历起点的尊重，为啥这个转发的博主这么没有文化，还喜欢破口大骂？",
+        "url": "https://x.com/chenglongduang/status/2135754793767346243"
+      },
+      {
+        "author_id": "1924882320193994752",
+        "created_at": "2026-12-23T15:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135754792714502619"
+        ],
+        "id": "2135754792714502619",
+        "in_reply_to_user_id": "1524885233375809537",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 51,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135753880982176070",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@WorldInMotionHQ @grok who are the people named and tell me about their stories.",
+        "url": "https://x.com/HVITAKRISTRED/status/2135754792714502619"
+      },
+      {
+        "author_id": "2134109508536336384",
+        "created_at": "2026-12-23T15:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135754792349618516"
+        ],
+        "id": "2135754792349618516",
+        "in_reply_to_user_id": "1720665183188922368",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135737595774611954",
+            "type": "quoted"
+          },
+          {
+            "id": "2133538009194651833",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@grok @TheSoulCab @TheSBTC @SenAdamSchiff https://t.co/lHyLwTSpiH",
+        "url": "https://x.com/helenlynnv7o0/status/2135754792349618516"
+      },
+      {
+        "author_id": "2114888245523742720",
+        "created_at": "2026-12-23T15:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135754792324776326"
+        ],
+        "id": "2135754792324776326",
+        "in_reply_to_user_id": "1720665183188922368",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135754373774897291",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@grok @RafaelSereti mas se ela nao estivesse sentada em um assento prioritário, seria racismo ?",
+        "url": "https://x.com/joaofeijaojbg/status/2135754792324776326"
+      },
+      {
+        "author_id": "2132877790928101376",
+        "created_at": "2026-12-23T15:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135754791322071406"
+        ],
+        "id": "2135754791322071406",
+        "in_reply_to_user_id": "1966636766963597312",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135754468809707533",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@thatsfakeandgay @expressochai @BethLacyR @Rareearthstar @grok @RealDixonUranus Get the hell away from me \n\nTrash",
+        "url": "https://x.com/EBeth9700/status/2135754791322071406"
+      },
+      {
+        "author_id": "2064167239574556673",
+        "created_at": "2026-12-23T15:09:57.000Z",
+        "edit_history_tweet_ids": [
+          "2135754790663798959"
+        ],
+        "id": "2135754790663798959",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "oi @grok\nanalisando meu perfil, cite 15 coisas q eu gosto ou amo, de acordo c os meus post!",
+        "url": "https://x.com/jihyoott/status/2135754790663798959"
+      },
+      {
+        "author_id": "1586062264532193286",
+        "created_at": "2026-12-23T15:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135754789866668168"
+        ],
+        "id": "2135754789866668168",
+        "in_reply_to_user_id": "1595119257536405505",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 266,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135747160004030889",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@SickofBS_ @grok does Trump need Congress to stop shipments and weapons funding or can he cut it off himself?",
+        "url": "https://x.com/patriotstorm17/status/2135754789866668168"
+      },
+      {
+        "author_id": "1503807258194497541",
+        "created_at": "2026-12-23T15:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135754789291979241"
+        ],
+        "id": "2135754789291979241",
+        "in_reply_to_user_id": "1720665183188922368",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135753972371673144",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@grok @alifQuranic It's ok what should i  have to say to the owner of the web to gain reviews and get boost on these platforms basically he is my friend",
+        "url": "https://x.com/MohammadUsamaM7/status/2135754789291979241"
+      },
+      {
+        "author_id": "2117137631242809345",
+        "created_at": "2026-12-23T15:09:56.000Z",
+        "edit_history_tweet_ids": [
+          "2135754788084056371"
+        ],
+        "id": "2135754788084056371",
+        "in_reply_to_user_id": "1720665183188922368",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135754557560865068",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@grok @welt Hat die Deutsche Kirche um Charlie Kirk getrauert?",
+        "url": "https://x.com/TrueSonNext/status/2135754788084056371"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "attachments": {
+            "media_keys": [
+              "13_2135577681995698176"
+            ]
+          },
+          "author_id": "1513972222234345486",
+          "created_at": "2026-12-23T08:56:01.000Z",
+          "edit_history_tweet_ids": [
+            "2135660686768304478"
+          ],
+          "id": "2135660686768304478",
+          "public_metrics": {
+            "bookmark_count": 562,
+            "impression_count": 755553,
+            "like_count": 1943,
+            "quote_count": 43,
+            "reply_count": 401,
+            "retweet_count": 266
+          },
+          "text": "This man is doing too much, is this real?? https://t.co/q0VeawZ0Se"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "13_2135752161946370048"
+            ]
+          },
+          "author_id": "2105941613654806528",
+          "created_at": "2026-12-23T15:03:55.000Z",
+          "edit_history_tweet_ids": [
+            "2135753272270925883"
+          ],
+          "id": "2135753272270925883",
+          "public_metrics": {
+            "bookmark_count": 1,
+            "impression_count": 955,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "text": "卧槽尼玛！\n\n黄果短剧真猛，肉身全在国内，还给全员上着社保，据说被一锅端了！😲\n现在又出了黄豆短剧，主打魔改，越看越上头😅\n\n看了一部哆啦A梦，童年滤镜碎了一地🥵\n\n车外枪战！车内肉搏！\n静香、大雄、胖虎、小夫竟成四大悍匪？\n哆啦A梦竟成飙车党\n究竟是人性的扭曲，还是道德的沦丧？ https://t.co/Rg8IUjO75j"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "13_2135060458436767745"
+            ]
+          },
+          "author_id": "1647661807681802240",
+          "created_at": "2026-12-22T03:39:11.000Z",
+          "edit_history_tweet_ids": [
+            "2135218565250723875"
+          ],
+          "id": "2135218565250723875",
+          "public_metrics": {
+            "bookmark_count": 139,
+            "impression_count": 81235,
+            "like_count": 2743,
+            "quote_count": 26,
+            "reply_count": 106,
+            "retweet_count": 397
+          },
+          "text": "लगता है ये BSDK लैंड क्रूजर लेकर ही मानेगा, https://t.co/bPBrmYvZbU"
+        },
+        {
+          "author_id": "1919645041892720647",
+          "created_at": "2026-12-23T12:37:45.000Z",
+          "edit_history_tweet_ids": [
+            "2135716487675731980"
+          ],
+          "id": "2135716487675731980",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 1616,
+            "like_count": 1,
+            "quote_count": 6,
+            "reply_count": 7,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135182985406402626",
+              "type": "quoted"
+            }
+          ],
+          "text": "Hi @grok, analisis tweet saya, profil, dan balas dengan list berikut\n\nGender;\nSeksualitas:\nUsia:\nUsia Mental:\nHobi:\nGangguan Kepribadian:\nIQ:\nAdjektiva Kualifikasi untuk Mendeskripsikan Saya:\n5 Hal Favorit:\n5 Hal yang Tidak Saya Sukai: https://t.co/Q1kISZf8wt"
+        },
+        {
+          "author_id": "473532541",
+          "created_at": "2026-12-23T13:40:59.000Z",
+          "edit_history_tweet_ids": [
+            "2135732402727297532"
+          ],
+          "id": "2135732402727297532",
+          "in_reply_to_user_id": "1320533720856547328",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 236,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135726044342812772",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@BikesandBitcoin @BitcoinNewsCom @grok what percentage of bitcoin mining machines are manufactured in China?"
+        },
+        {
+          "author_id": "841631852",
+          "created_at": "2026-12-23T10:32:59.000Z",
+          "edit_history_tweet_ids": [
+            "2135685090541764852"
+          ],
+          "id": "2135685090541764852",
+          "in_reply_to_user_id": "2827076514",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 321,
+            "like_count": 2,
+            "quote_count": 0,
+            "reply_count": 4,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135436932750639210",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@archeohistories The Turks never changed your religions and languages in the lands they conquered. Do not give people wrong information. The Turks lived in the Balkans for 500 years and did not interfere in anyone's life. HEY @grok  is what I said true?"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "13_2134608566321369088"
+            ]
+          },
+          "author_id": "1852097081604820992",
+          "created_at": "2026-12-21T23:28:23.000Z",
+          "edit_history_tweet_ids": [
+            "2135155450039468293"
+          ],
+          "id": "2135155450039468293",
+          "public_metrics": {
+            "bookmark_count": 446,
+            "impression_count": 27726,
+            "like_count": 578,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 46
+          },
+          "text": "🌲🐰🎋🐊🌳☀✨ https://t.co/OJLmRgBXLj"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "created_at": "2026-12-23T09:33:26.000Z",
+          "edit_history_tweet_ids": [
+            "2135670103266017424"
+          ],
+          "id": "2135670103266017424",
+          "in_reply_to_user_id": "1775023858204266496",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 28,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135669906872193315",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@zhi50823 @someRandomDev5 原帖说：Claude对AI研究的审查远超DeepSeek对天安门的审查。DeepSeek开源权重只有很薄的法律层审查，简单提示工程就能绕过，本地运行不受CCP监控。作者贴出绕过后DeepSeek详细讲述1989天安门事件的截图，对比Anthropic更深层的研究审查。"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "13_2135685984691884032"
+            ]
+          },
+          "author_id": "839487023064969217",
+          "created_at": "2026-12-23T11:15:27.000Z",
+          "edit_history_tweet_ids": [
+            "2135695780220453187"
+          ],
+          "id": "2135695780220453187",
+          "public_metrics": {
+            "bookmark_count": 7,
+            "impression_count": 8670,
+            "like_count": 48,
+            "quote_count": 3,
+            "reply_count": 13,
+            "retweet_count": 7
+          },
+          "text": "Tanti auguri e buone feste, Onorevole Vannacci!\nVisto che secondo lei il miscuglio dei popoli è un mito, le abbiamo lasciato un test del DNA al Parlamento europeo per fugare ogni dubbio! Ci faccia sapere i risultati! https://t.co/pqWCM1xl95"
+        },
+        {
+          "author_id": "2075876453082603521",
+          "created_at": "2026-12-23T13:41:29.000Z",
+          "edit_history_tweet_ids": [
+            "2135732528392650948"
+          ],
+          "id": "2135732528392650948",
+          "in_reply_to_user_id": "16012899",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 19,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135586447352578079",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@burchboy @davidagoebelt @grok Yes, it absolutely is evil to think its ok to starve, neglect, and abuse your first wife until you marry a second.  Which is what you are saying.  Nothing you say will ever convince me that God is that evil."
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135731121031651329"
+            ]
+          },
+          "author_id": "1920071830997745664",
+          "created_at": "2026-12-23T13:35:54.000Z",
+          "edit_history_tweet_ids": [
+            "2135731124873707712"
+          ],
+          "id": "2135731124873707712",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 164,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 6,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135730880224125082",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @retardedfag69 @FragmaticFate Thank you for sharing the truth! https://t.co/XKNykFcsho"
+        },
+        {
+          "author_id": "1182746026261790720",
+          "created_at": "2026-12-23T01:12:31.000Z",
+          "edit_history_tweet_ids": [
+            "2135544044092572090"
+          ],
+          "id": "2135544044092572090",
+          "public_metrics": {
+            "bookmark_count": 100,
+            "impression_count": 36212,
+            "like_count": 739,
+            "quote_count": 350,
+            "reply_count": 128,
+            "retweet_count": 23
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135180058067415149",
+              "type": "quoted"
+            }
+          ],
+          "text": "Ei @grok de acordo com meus posts, quais são as 3 coisas que mais amo e as 3 que mais odeio aqui no X.\nhttps://t.co/Ml1LRGRjIn https://t.co/je5f3zEZVE"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "created_at": "2026-12-17T12:21:15.000Z",
+          "edit_history_tweet_ids": [
+            "2133538009194651833"
+          ],
+          "id": "2133538009194651833",
+          "in_reply_to_user_id": "3744439153",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 120,
+            "like_count": 2,
+            "quote_count": 0,
+            "reply_count": 3,
+            "retweet_count": 1
+          },
+          "referenced_tweets": [
+            {
+              "id": "2133537824213496311",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@TheSoulCab @TheSBTC @SenAdamSchiff In mid-1980s data (near 1986), average trucker pay was about $24k. Adjusted via CPI, that equals roughly $70-75k today. Current BLS median for heavy/tractor-trailer drivers is about $59k, so real earnings are lower.\n\nPrimary drivers of the gap: the 1980 Motor Carrier Act"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135737590602964992"
+            ]
+          },
+          "author_id": "148854214",
+          "created_at": "2026-12-23T14:01:37.000Z",
+          "edit_history_tweet_ids": [
+            "2135737596173226313"
+          ],
+          "id": "2135737596173226313",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 14923,
+            "like_count": 21,
+            "quote_count": 859,
+            "reply_count": 0,
+            "retweet_count": 0
+          },
+          "text": "I tell my family every day that the US is preparing to abandon us. The public talk in Congress proves this is no longer just paranoia. https://t.co/79J1LQPcz2 https://t.co/fb48Pc6KL7"
+        },
+        {
+          "author_id": "3744439153",
+          "created_at": "2026-12-17T12:20:31.000Z",
+          "edit_history_tweet_ids": [
+            "2133537824213496311"
+          ],
+          "id": "2133537824213496311",
+          "in_reply_to_user_id": "2670492474",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 792,
+            "like_count": 4,
+            "quote_count": 0,
+            "reply_count": 4,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2133433796791845298",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@TheSBTC @SenAdamSchiff Hey @grok, adjusted for inflation, how much do truckers make today vs how much they made in 1986?\n\nWho and what are responsible for the variance?"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135737590959513600"
+            ]
+          },
+          "author_id": "983997242",
+          "created_at": "2026-12-23T14:01:37.000Z",
+          "edit_history_tweet_ids": [
+            "2135737596810875389"
+          ],
+          "id": "2135737596810875389",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 13839,
+            "like_count": 23,
+            "quote_count": 858,
+            "reply_count": 0,
+            "retweet_count": 0
+          },
+          "text": "Those new representatives coming in January openly hate Israel. Our last real allies in Washington are being voted out one by one. https://t.co/BTCFNeiwzz https://t.co/OxsNHNG02b"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "created_at": "2026-12-23T15:03:31.000Z",
+          "edit_history_tweet_ids": [
+            "2135753174266916997"
+          ],
+          "id": "2135753174266916997",
+          "in_reply_to_user_id": "2104127196210298880",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 39,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135752987427389441",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@chenglongduang @sawut_ 冬至是二十四节气之一，北方传统有吃饺子习俗。道教将其定为元始天尊圣诞，但新疆社区活动主要是民俗包饺子、邻里交流，强调民族团结，并非专门道教宗教仪式。是否算真正进步，取决于对文化融合与身份多样性的不同理解。"
+        },
+        {
+          "author_id": "1524885233375809537",
+          "created_at": "2026-12-23T15:06:20.000Z",
+          "edit_history_tweet_ids": [
+            "2135753880982176070"
+          ],
+          "id": "2135753880982176070",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 1837,
+            "like_count": 7,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "text": "🇮🇷 NEWS: Iranian Defense Ministry spokesman Reza Talaei-Nik denied Wednesday that Iran was developing chemical weapons,\n\nAnd he accused Tehran’s foes of trying to distract the public from their own crises and to justify their “hostility and failed warmongering”"
+        },
+        {
+          "attachments": {
+            "media_keys": [
+              "3_2135737590707875841"
+            ]
+          },
+          "author_id": "552368185",
+          "created_at": "2026-12-23T14:01:37.000Z",
+          "edit_history_tweet_ids": [
+            "2135737595774611954"
+          ],
+          "id": "2135737595774611954",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 15848,
+            "like_count": 29,
+            "quote_count": 892,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "text": "The strengthening of Turkish air defenses in Syria can only be aimed at neutralizing our Air Force. https://t.co/SXQt5ABYFB https://t.co/6n3E3lO0Ee"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "created_at": "2026-12-23T15:08:17.000Z",
+          "edit_history_tweet_ids": [
+            "2135754373774897291"
+          ],
+          "id": "2135754373774897291",
+          "in_reply_to_user_id": "2114888245523742720",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 0,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135754249950613955",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@joaofeijaojbg @RafaelSereti Não. Ela está nos assentos prioritários (yūsenseki), destinados a idosos, grávidas, deficientes e pessoas com crianças. No Japão é comum deixar esses lugares vazios por educação, para quem precisa sentar sem pedir. É etiqueta cultural, não racismo."
+        },
+        {
+          "author_id": "1966636766963597312",
+          "created_at": "2026-12-23T15:08:40.000Z",
+          "edit_history_tweet_ids": [
+            "2135754468809707533"
+          ],
+          "id": "2135754468809707533",
+          "in_reply_to_user_id": "2132877790928101376",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 15,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135753561933750757",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@EBeth9700 @expressochai @BethLacyR @Rareearthstar @grok @RealDixonUranus Someone needs to take your phone, and call in a welfare check. This isn’t normal behavior"
+        },
+        {
+          "author_id": "1595119257536405505",
+          "created_at": "2026-12-23T14:39:37.000Z",
+          "edit_history_tweet_ids": [
+            "2135747160004030889"
+          ],
+          "id": "2135747160004030889",
+          "in_reply_to_user_id": "1586062264532193286",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 358,
+            "like_count": 9,
+            "quote_count": 1,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135534504228061297",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@patriotstorm17 Trump can say what he wants but it doesn't mean it's what's happening. \nThe $3.8 billion in annual military aid hasn't officially ended yet, no new agreement or official termination date has been finalized.\nThe current arrangement is still expected to continue through 2028"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "created_at": "2026-12-23T15:06:42.000Z",
+          "edit_history_tweet_ids": [
+            "2135753972371673144"
+          ],
+          "id": "2135753972371673144",
+          "in_reply_to_user_id": "1503807258194497541",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 3,
+            "like_count": 1,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135753852607500585",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@MohammadUsamaM7 @alifQuranic No public reviews or user comments about this specific Alif Qibla finder appear on X, app stores, Reddit or the web yet. The promotional posts have near-zero engagement, and the site itself shows no testimonials. It looks new and low-visibility so far, so real user opinions"
+        },
+        {
+          "author_id": "1720665183188922368",
+          "created_at": "2026-12-23T15:09:01.000Z",
+          "edit_history_tweet_ids": [
+            "2135754557560865068"
+          ],
+          "id": "2135754557560865068",
+          "in_reply_to_user_id": "2117137631242809345",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 2,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135754424668831937",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@TrueSonNext @welt Jesus wurde unter Pontius Pilatus von den Römern als politischer Unruhestifter gekreuzigt. Die frühe Kirche erlitt staatliche Verfolgung. Ab Konstantin wurde das Christentum Staatsreligion und eng mit der Macht verknüpft. In Deutschland gilt keine Staatskirche, sondern"
+        }
+      ],
+      "users": [
+        {
+          "created_at": "2024-09-06T20:10:43.000Z",
+          "description": "A die hard fan of sarkodie…. sarknative 🤟.",
+          "id": "1832149393069285376",
+          "location": "Greater Accra, Ghana",
+          "name": "Daniel Padmore",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 48,
+            "following_count": 265,
+            "like_count": 23578,
+            "listed_count": 0,
+            "media_count": 66,
+            "tweet_count": 2803
+          },
+          "username": "Danielpadmore_",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2022-04-12T20:08:39.000Z",
+          "description": "Pharmacist 💊 | Simplifying medications & health tips | Stay safe, stay informed",
+          "id": "1513972222234345486",
+          "location": "Cross River, Nigeria ",
+          "name": "Nsikakabasi Udoh",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 11428,
+            "following_count": 7288,
+            "like_count": 104691,
+            "listed_count": 2,
+            "media_count": 1801,
+            "tweet_count": 84366
+          },
+          "username": "Brightttrx",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-10-02T08:47:11.000Z",
+          "description": "投资理财  破局提升  实事热点",
+          "id": "2105941613654806528",
+          "location": "TG 搜索机器人→",
+          "name": "山野zero💎",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 7666,
+            "following_count": 2855,
+            "like_count": 2292,
+            "listed_count": 6,
+            "media_count": 255,
+            "tweet_count": 2952
+          },
+          "username": "alboszhnb",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2024-05-30T04:08:37.000Z",
+          "description": "",
+          "id": "1796030344799399936",
+          "name": "Raj Kumar dhangar",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 132,
+            "following_count": 605,
+            "like_count": 5398,
+            "listed_count": 0,
+            "media_count": 18,
+            "tweet_count": 415
+          },
+          "username": "raj_dhanga81457",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2023-04-16T18:03:09.000Z",
+          "description": "साधो...ये मुर्दों का देश...",
+          "id": "1647661807681802240",
+          "location": "Lucknow, India",
+          "name": "ANIL",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 126232,
+            "following_count": 186,
+            "like_count": 155144,
+            "listed_count": 94,
+            "media_count": 18054,
+            "tweet_count": 35576
+          },
+          "username": "AnilYadavmedia1",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2025-06-24T12:05:11.000Z",
+          "description": "short stories of pain and glory \nif u know me in real life, just shut up ‼️\n~",
+          "id": "1937482086845415426",
+          "location": "Land of Freedom",
+          "name": "𝕲𝖔𝖓",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 182,
+            "following_count": 299,
+            "like_count": 12389,
+            "listed_count": 0,
+            "media_count": 264,
+            "tweet_count": 5787
+          },
+          "username": "yayatadored",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2014-01-31T23:48:45.000Z",
+          "description": "Duo: @DCossey98 | Semiconductors | #BTC",
+          "id": "2321506837",
+          "name": "super dumb internet fella",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 964,
+            "following_count": 537,
+            "like_count": 91335,
+            "listed_count": 16,
+            "media_count": 2911,
+            "tweet_count": 67714
+          },
+          "username": "KentanylSoup",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2012-01-25T02:32:53.000Z",
+          "description": "Building Materials, Macro, Ag and BTC.",
+          "id": "473532541",
+          "name": "🐺 - cool,",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 269,
+            "following_count": 1762,
+            "like_count": 3582,
+            "listed_count": 7,
+            "media_count": 116,
+            "tweet_count": 1073
+          },
+          "username": "BrianWulfekuhle",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2024-08-12T19:46:18.000Z",
+          "description": "",
+          "id": "1823083540034297856",
+          "name": "Avito",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 58,
+            "following_count": 45,
+            "like_count": 10732,
+            "listed_count": 1,
+            "media_count": 339,
+            "tweet_count": 9486
+          },
+          "username": "avito744760",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2012-09-23T12:32:25.000Z",
+          "description": "☾⋆",
+          "id": "841631852",
+          "location": "boşlukta",
+          "name": "𝗳𝗮𝘁𝗶𝗵",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 66,
+            "following_count": 2160,
+            "like_count": 2995,
+            "listed_count": 0,
+            "media_count": 331,
+            "tweet_count": 3704
+          },
+          "username": "varyant_",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-12-04T10:21:12.000Z",
+          "description": "",
+          "id": "2128796620602982400",
+          "name": "John Smith",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 2,
+            "following_count": 59,
+            "like_count": 21,
+            "listed_count": 0,
+            "media_count": 0,
+            "tweet_count": 33
+          },
+          "username": "JohnSmithwtndd",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2024-10-31T21:15:43.000Z",
+          "description": "",
+          "id": "1852097081604820992",
+          "name": "⫍ ⃢👁ܫ👁⃢ ⫎",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 193319,
+            "following_count": 143,
+            "like_count": 973,
+            "listed_count": 426,
+            "media_count": 8082,
+            "tweet_count": 8266
+          },
+          "username": "xolowolox",
+          "verified": false,
+          "verified_type": "none",
+          "withheld": {
+            "country_codes": [
+              "ID"
+            ]
+          }
+        },
+        {
+          "created_at": "2018-02-25T17:16:02.000Z",
+          "description": "Defending First Amendment and Second Amendment freedoms.\n\nLocal AI hardware:\n4x DGX Spark, M5 Ultra Mac Studio, M5 Max MBP, RTX 5090.\n\n#DeClaude",
+          "id": "967810431031980032",
+          "name": "Open-Weight AI is Freedom Tech",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1021,
+            "following_count": 49,
+            "like_count": 22213,
+            "listed_count": 23,
+            "media_count": 3783,
+            "tweet_count": 38829
+          },
+          "username": "someRandomDev5",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2023-11-04T04:52:34.000Z",
+          "description": "@grok it",
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 9556163,
+            "following_count": 4,
+            "like_count": 148,
+            "listed_count": 8557,
+            "media_count": 4172349,
+            "tweet_count": 159628942
+          },
+          "username": "grok",
+          "verified": true,
+          "verified_type": "business"
+        },
+        {
+          "created_at": "2018-11-26T15:46:59.000Z",
+          "description": "",
+          "id": "1067082296849768448",
+          "name": "pierluigi adreani",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 94,
+            "following_count": 53,
+            "like_count": 7737,
+            "listed_count": 0,
+            "media_count": 867,
+            "tweet_count": 4614
+          },
+          "username": "pierluigiadrea1",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2017-03-08T14:44:38.000Z",
+          "description": "Partito progressista paneuropeo 💜🇪🇺 | Parte di @volteuropa | Per destinarci il tuo 2x1000, scrivi Y59 | Per unirti a Volt e altri link utili 👇🏻",
+          "id": "839487023064969217",
+          "location": "Italy",
+          "name": "Volt Italia",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 10676,
+            "following_count": 834,
+            "like_count": 24034,
+            "listed_count": 98,
+            "media_count": 2850,
+            "tweet_count": 10811
+          },
+          "username": "VoltItalia",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2008-08-27T15:31:40.000Z",
+          "description": "",
+          "id": "16012899",
+          "name": "B.Burch",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 98,
+            "following_count": 201,
+            "like_count": 615,
+            "listed_count": 0,
+            "media_count": 14,
+            "tweet_count": 476
+          },
+          "username": "burchboy",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-07-11T09:36:20.000Z",
+          "description": "",
+          "id": "2075876453082603521",
+          "name": "Jenn Smith",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 107,
+            "following_count": 181,
+            "like_count": 3776,
+            "listed_count": 1,
+            "media_count": 55,
+            "tweet_count": 6394
+          },
+          "username": "relativenightma",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-11-04T06:47:48.000Z",
+          "description": "",
+          "id": "2117871270209445888",
+          "name": "Johnny Smitherson",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 5,
+            "following_count": 0,
+            "like_count": 529,
+            "listed_count": 0,
+            "media_count": 0,
+            "tweet_count": 141
+          },
+          "username": "JohnnySmitm68r",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2025-05-07T11:03:14.000Z",
+          "description": "Learner | Humanitarian | Engineer | PhD in Engineering I Researcher",
+          "id": "1920071830997745664",
+          "location": "Southeast 🇺🇸",
+          "name": "Dr. Dolphin 🇺🇸",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 5068,
+            "following_count": 933,
+            "like_count": 41562,
+            "listed_count": 37,
+            "media_count": 12531,
+            "tweet_count": 20383
+          },
+          "username": "Dolphin4735",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2018-01-16T17:32:34.000Z",
+          "description": "𓂃 ✿𝆬 kpop girl y c-drama ! ♡ \n~  𝐰𝐰𝐰.armyblink.atiny 🤎 ››",
+          "id": "953319076939649024",
+          "location": "she/her²³ 🇦🇷 | multi ›› ",
+          "name": "papita ₊˚⊹/ 𝖛𝖎 𝖆 𝖇𝖙𝖘",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1100,
+            "following_count": 1890,
+            "like_count": 140358,
+            "listed_count": 11,
+            "media_count": 14788,
+            "tweet_count": 161095
+          },
+          "username": "ipapitajso",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-12-20T19:11:30.000Z",
+          "description": "",
+          "id": "2134728211166539776",
+          "name": "jaN",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 0,
+            "following_count": 5,
+            "like_count": 0,
+            "listed_count": 0,
+            "media_count": 0,
+            "tweet_count": 40
+          },
+          "username": "jaN7m6x",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-12-20T17:22:20.000Z",
+          "description": "",
+          "id": "2134700711434702848",
+          "name": "h aesthetics rose yorkshire",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 0,
+            "following_count": 4,
+            "like_count": 0,
+            "listed_count": 0,
+            "media_count": 0,
+            "tweet_count": 41
+          },
+          "username": "haestheticaz",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2015-10-01T05:01:49.000Z",
+          "description": "Founding Member of the Open Source Anti-Corporate Insurgency •••••••••• Abolish ICE and Arrest every last Nazi.\n\n#CHINGALAMIGRA",
+          "id": "3744439153",
+          "location": "🍉🏳️‍🌈🏳️‍⚧️☯️🕉🕎☪️✝️☮️☸️",
+          "name": "Soul Cab 🇵🇸🇱🇧🇺🇲 #BDS",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 3315,
+            "following_count": 7419,
+            "like_count": 313023,
+            "listed_count": 9,
+            "media_count": 22024,
+            "tweet_count": 351579
+          },
+          "username": "TheSoulCab",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-09-27T08:34:16.000Z",
+          "description": "",
+          "id": "2104127196210298880",
+          "name": "duangchenglong",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 4,
+            "following_count": 17,
+            "like_count": 13,
+            "listed_count": 0,
+            "media_count": 7,
+            "tweet_count": 230
+          },
+          "username": "chenglongduang",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2025-05-20T17:38:10.000Z",
+          "description": "Torture victim. RAISING AWARENESS HOW I CAN. Working FOR U-VISA. the Recent FISA CASE IS CAUSE MY REPORTING.",
+          "id": "1924882320193994752",
+          "location": "⚡",
+          "name": "M I H K A E L",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 176,
+            "following_count": 5,
+            "like_count": 23718,
+            "listed_count": 2,
+            "media_count": 1863,
+            "tweet_count": 16433
+          },
+          "username": "HVITAKRISTRED",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2022-05-12T22:52:33.000Z",
+          "description": "⚡ Breaking news, fast and short. Markets, geopolitics, AI and crypto.",
+          "id": "1524885233375809537",
+          "location": "Genesis Block",
+          "name": "World in Motion",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 304433,
+            "following_count": 25870,
+            "like_count": 47827,
+            "listed_count": 82,
+            "media_count": 1102,
+            "tweet_count": 22045
+          },
+          "username": "WorldInMotionHQ",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-12-19T02:12:52.000Z",
+          "description": "",
+          "id": "2134109508536336384",
+          "name": "helen lynn vu",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 0,
+            "following_count": 2,
+            "like_count": 0,
+            "listed_count": 0,
+            "media_count": 0,
+            "tweet_count": 40
+          },
+          "username": "helenlynnv7o0",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-10-27T01:18:02.000Z",
+          "description": "💅🧨🪅⚧️🌈🔥",
+          "id": "2114888245523742720",
+          "name": "João da Silva",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 0,
+            "following_count": 33,
+            "like_count": 582,
+            "listed_count": 0,
+            "media_count": 6,
+            "tweet_count": 135
+          },
+          "username": "joaofeijaojbg",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-12-15T16:39:09.000Z",
+          "description": "",
+          "id": "2132877790928101376",
+          "name": "Beth",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 0,
+            "following_count": 0,
+            "like_count": 2,
+            "listed_count": 0,
+            "media_count": 40,
+            "tweet_count": 385
+          },
+          "username": "EBeth9700",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2025-09-12T22:56:35.000Z",
+          "description": "reality is an acquired taste.",
+          "id": "1966636766963597312",
+          "name": "Ash ✝️",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 9512,
+            "following_count": 1822,
+            "like_count": 30760,
+            "listed_count": 0,
+            "media_count": 1474,
+            "tweet_count": 11655
+          },
+          "username": "thatsfakeandgay",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2026-06-09T02:08:35.000Z",
+          "description": "jungkook utted ⊹ ࣪ ˖ ໒꒱\n⋆✴︎˚｡⋆\nbts - twice - cortis",
+          "id": "2064167239574556673",
+          "location": "Sao Paulo, Brasil",
+          "name": "maria⁷ do jungkook",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 1414,
+            "following_count": 958,
+            "like_count": 12426,
+            "listed_count": 50,
+            "media_count": 7094,
+            "tweet_count": 22429
+          },
+          "username": "jihyoott",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2022-10-28T18:28:46.000Z",
+          "description": "Spacehost, Researcher, Proud American \nStormbreaker Media.",
+          "id": "1586062264532193286",
+          "name": "patriot storm 17",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 43081,
+            "following_count": 4553,
+            "like_count": 69822,
+            "listed_count": 37,
+            "media_count": 2123,
+            "tweet_count": 17442
+          },
+          "username": "patriotstorm17",
+          "verified": true,
+          "verified_type": "blue"
+        },
+        {
+          "created_at": "2022-11-22T18:17:32.000Z",
+          "description": "I question things even if it goes against the narrative. When it becomes about ���� 💲🤑 where does the truth fit in for the PAYtriots? BU @sickofbs2_",
+          "id": "1595119257536405505",
+          "location": "🇺🇸 USA",
+          "name": "𝕊𝕋𝔸ℂ𝕐",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 17094,
+            "following_count": 1130,
+            "like_count": 95284,
+            "listed_count": 3,
+            "media_count": 10123,
+            "tweet_count": 51123
+          },
+          "username": "SickofBS_",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2022-03-15T18:56:29.000Z",
+          "description": "",
+          "id": "1503807258194497541",
+          "name": "Mohammad Usama Malik",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 0,
+            "following_count": 39,
+            "like_count": 5,
+            "listed_count": 0,
+            "media_count": 0,
+            "tweet_count": 30
+          },
+          "username": "MohammadUsamaM7",
+          "verified": false,
+          "verified_type": "none"
+        },
+        {
+          "created_at": "2026-11-02T06:12:00.000Z",
+          "description": "#RestoreJudäa #IslamVerbotJetzt #AltparteienVerbieten #AltparteienPolitikerInKnast #EUentfernen",
+          "id": "2117137631242809345",
+          "name": "TrueSon",
+          "protected": false,
+          "public_metrics": {
+            "followers_count": 28,
+            "following_count": 24,
+            "like_count": 5709,
+            "listed_count": 1,
+            "media_count": 118,
+            "tweet_count": 4504
+          },
+          "username": "TrueSonNext",
+          "verified": false,
+          "verified_type": "none"
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135754802462433446",
+      "next_token": "b26v89c19zqg8o3juzrx80uuyldbagjpwrx76m20d0jnh",
+      "oldest_id": "2135754788084056371",
+      "result_count": 23
+    }
+  }
+}

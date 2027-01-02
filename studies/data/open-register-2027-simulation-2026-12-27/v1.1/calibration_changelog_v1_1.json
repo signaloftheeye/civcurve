@@ -1,0 +1,242 @@
+{
+  "v1_0_jsonl_sha256": "3e93491dd552fa3f645d6ba8c6f50933c8db62bf80daffda0e8533404cf617c9",
+  "v1_1_jsonl_sha256": "9f14c474ccdbb29ee4bd1c4b00b494bd0b4a48c785d0d8705ada0a84f7168288",
+  "headline_comparison": {
+    "M0_attractor_3_share": [
+      0.5263,
+      0.1916
+    ],
+    "M1_current_attractor_3_share": [
+      0.6021,
+      0.2527
+    ],
+    "M1_high_attractor_3_share": [
+      0.6451,
+      0.2889
+    ],
+    "M0_soft_hold_le2": [
+      0.0061,
+      0.3565,
+      0.191
+    ],
+    "M1_current_soft_hold_le2": [
+      0.0025,
+      0.2739,
+      0.1341
+    ],
+    "M0_onset_3rd_break_median": [
+      "2027-04-20",
+      "2027-08-31"
+    ],
+    "M1_current_onset_3rd_break_median": [
+      "2027-04-20",
+      "2027-08-31"
+    ],
+    "M0_top_trigger": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.462
+      ],
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.5384
+      ]
+    ],
+    "M1_current_top_trigger": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.4618
+      ],
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.5297
+      ]
+    ]
+  },
+  "changed_nodes": [
+    {
+      "node_id": "N04_CUBA_WAR_POWERS_VETO",
+      "old_p_prior": 0.42,
+      "new_p_prior": 0.42,
+      "old_p_consensus": 0.52,
+      "new_p_consensus": null,
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped in v1.1 (was 0.52 unsourced estimate; no liquid market contract as of Dec 27, 2026)"
+    },
+    {
+      "node_id": "N08_FOMC_JAN27_HIKE",
+      "old_p_prior": 0.81,
+      "new_p_prior": 0.81,
+      "old_p_consensus": 0.89,
+      "new_p_consensus": 0.895,
+      "sourcing_action": "verified_primary",
+      "sourcing_note": "Polymarket live API (slug: fed-decision-in-january-20260729233815502, vol $26.88M, queried Dec 27 2026 9:05 PM EST: +25bp = 89.5%, +50bp+ = 0.65%, hold = 8.5%); FOMC Dec 9, 2026 SEP median 2027 FFR = 4.6% (fomcprojtabl20261209.pdf)"
+    },
+    {
+      "node_id": "N09_CUBA_KINETIC_JAN31",
+      "old_p_prior": 0.25,
+      "new_p_prior": 0.15,
+      "old_p_consensus": null,
+      "new_p_consensus": null,
+      "prior_reason": "Tightened from 0.25 to 0.15 to match the strict 31-day Jan 1-31 window rather than multi-month crisis conversion."
+    },
+    {
+      "node_id": "N14_SPR_BREACHES_252_4M_FLOOR",
+      "old_p_prior": 0.65,
+      "new_p_prior": 0.57,
+      "old_p_consensus": 0.6,
+      "new_p_consensus": null,
+      "prior_reason": "Recalibrated from 0.65 to 0.57 to reflect DOE discretionary halt authority while anchored to EIA Dec 18, 2026 259.447M bbl level.",
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped probability in v1.1 (was 0.60 model-derived); primary EIA data retained: Dec 18, 2026 SPR = 259.447M bbl (eia.gov/dnav/pet/pet_stoc_wstk_a_epc0_sas_mbbl_w.htm), Dec 8, 2026 STEO Brent 2027 avg = $85/bbl (press595.php)"
+    },
+    {
+      "node_id": "N16_FOMC_MAR17_HOLD_OR_HIKE",
+      "old_p_prior": 0.78,
+      "new_p_prior": 0.78,
+      "old_p_consensus": 0.76,
+      "new_p_consensus": 0.9575,
+      "sourcing_action": "verified_primary",
+      "sourcing_note": "Polymarket live API FOMC leg only (slug: fed-decision-in-march-2027, vol $1.62M, queried Dec 27 2026 9:07 PM EST: hold 33.5% + +25bp 61.5% + +50bp+ 0.75% = 95.75%; joint 10Y>=5% leg has no liquid market contract); FOMC Dec 9, 2026 SEP"
+    },
+    {
+      "node_id": "N17_US_GOV_SHUTDOWN_MAR20",
+      "old_p_prior": 0.58,
+      "new_p_prior": 0.37,
+      "old_p_consensus": 0.59,
+      "new_p_consensus": 0.355,
+      "prior_reason": "Recalibrated from 0.58 to 0.37 for a single March 19 CR cliff (aligns with historical single-cliff rate and Polymarket 35.5% for by Mar 20, 2027).",
+      "sourcing_action": "verified_primary",
+      "sourcing_note": "Polymarket live API (slug: government-shutdown-by, vol $1.62M, queried Dec 27 2026 9:05 PM EST: shutdown by Mar 20, 2027 = 35.5%; by Dec 31, 2027 = 62.5%; replaces v1.0 unsourced Kalshi 59%)"
+    },
+    {
+      "node_id": "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+      "old_p_prior": 0.38,
+      "new_p_prior": 0.25,
+      "old_p_consensus": null,
+      "new_p_consensus": null,
+      "prior_reason": "Tightened from 0.38 to 0.25 for a single-quarter Q1 2027 severe transit/price threshold."
+    },
+    {
+      "node_id": "N20_DEBT_LIMIT_XDATE_CRISIS",
+      "old_p_prior": 0.91,
+      "new_p_prior": 0.85,
+      "old_p_consensus": 0.88,
+      "new_p_consensus": null,
+      "prior_reason": "Trimmed from 0.91 to 0.85 (allowing 15% probability Congress raises/suspends before Apr 20); reclassified as procedural trigger outside the 11 hard systemic break pillars.",
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped probability in v1.1 (was 0.88 model-derived); primary Treasury DTS retained: Dec 23, 2026 debt subject to limit = $40.633T vs $41.104T statutory cap = $471.08B headroom (api.fiscaldata.treasury.gov)"
+    },
+    {
+      "node_id": "N23_CREDIT_CRE_BANK_STRESS_Q2",
+      "old_p_prior": 0.46,
+      "new_p_prior": 0.26,
+      "old_p_consensus": 0.25,
+      "new_p_consensus": null,
+      "prior_reason": "Recalibrated from 0.46 (12-24 month horizon) to 0.26 for the strict 6-month H1 2027 window.",
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped in v1.1 (was 0.25 unsourced soft-landing estimate; no liquid contract matching exact H1 criteria)"
+    },
+    {
+      "node_id": "N25_OPENAI_IPO_BY_JUN30",
+      "old_p_prior": 0.46,
+      "new_p_prior": 0.46,
+      "old_p_consensus": 0.5,
+      "new_p_consensus": null,
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped in v1.1 (was 0.50 unsourced estimate; no verified live Polymarket contract for Jun 30, 2027 as of Dec 27, 2026)"
+    },
+    {
+      "node_id": "N27_RUSSIA_UKRAINE_CEASEFIRE_H1",
+      "old_p_prior": 0.21,
+      "new_p_prior": 0.21,
+      "old_p_consensus": 0.32,
+      "new_p_consensus": 0.175,
+      "sourcing_action": "verified_primary",
+      "sourcing_note": "Polymarket live API (slug: russia-x-ukraine-ceasefire-by, vol $6.58M, queried Dec 27 2026 9:09 PM EST: ceasefire by Jun 30, 2027 = 17.5%; by Mar 31 = 10.5%; replaces v1.0 unsourced 32% estimate)"
+    },
+    {
+      "node_id": "N28_HOUSE_IMPEACHES_TRUMP_3RD",
+      "old_p_prior": 0.43,
+      "new_p_prior": 0.43,
+      "old_p_consensus": 0.48,
+      "new_p_consensus": null,
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped in v1.1 (was 0.48 unsourced estimate; no verified live 2027 market contract as of Dec 27, 2026)"
+    },
+    {
+      "node_id": "N29_BOJ_USDJPY_INTERVENTION_BREAK",
+      "old_p_prior": 0.55,
+      "new_p_prior": 0.32,
+      "old_p_consensus": null,
+      "new_p_consensus": null,
+      "prior_reason": "Recalibrated from 0.55 to 0.32 to match the strict >$50B / USD/JPY >168 threshold in Q2-Q3."
+    },
+    {
+      "node_id": "N31_IRAN_ISRAEL_DIRECT_EXCHANGE_Q3",
+      "old_p_prior": 0.45,
+      "new_p_prior": 0.28,
+      "old_p_consensus": null,
+      "new_p_consensus": null,
+      "prior_reason": "Recalibrated from 0.45 to 0.28 for direct mainland state-on-state strikes (beyond maritime/island)."
+    },
+    {
+      "node_id": "N32_FED_PIVOT_EMERGENCY_CUT_Q3",
+      "old_p_prior": 0.42,
+      "new_p_prior": 0.3,
+      "old_p_consensus": 0.35,
+      "new_p_consensus": null,
+      "prior_reason": "Recalibrated from 0.42 to 0.30 anchored to 1970-2026 8-month pivot rate and Dec 9, 2026 FOMC SEP.",
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped probability in v1.1 (was 0.35 unsourced); primary FOMC Dec 9, 2026 SEP retained (2027 FFR median 4.6%, central tendency 4.6-4.9%, range 3.6-4.9%)"
+    },
+    {
+      "node_id": "N35_TAIWAN_BLOCKADE_OR_QUARANTINE",
+      "old_p_prior": 0.18,
+      "new_p_prior": 0.18,
+      "old_p_consensus": 0.12,
+      "new_p_consensus": null,
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped in v1.1 (was 0.12 unsourced range; live Polymarket 2026 invasion contract only, no verified 2027 blockade contract as of Dec 27, 2026)"
+    },
+    {
+      "node_id": "N37_PENTAGON_UAP_DISCLOSURE",
+      "old_p_prior": 0.02,
+      "new_p_prior": 0.02,
+      "old_p_consensus": 0.13,
+      "new_p_consensus": null,
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped in v1.1 (was 0.13 unverified against live Polymarket API; active Polymarket slug will-the-us-confirm-that-aliens-exist-before-2027 is before-2027 at 0.15%)"
+    },
+    {
+      "node_id": "N38_SP500_DRAWDOWN_VS_RECORD",
+      "old_p_prior": 0.54,
+      "new_p_prior": 0.29,
+      "old_p_consensus": 0.28,
+      "new_p_consensus": null,
+      "prior_reason": "Recalibrated from 0.54 to 0.29 to match the 1928-2026 empirical base rate for >=15% drawdown prior to a new high.",
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped in v1.1 (was 0.28 derived from Xu video, not a liquid market contract)"
+    },
+    {
+      "node_id": "N40_C10726_SYSTEM_STRESS_FALSIFIER",
+      "old_p_prior": 0.43,
+      "new_p_prior": 0.29,
+      "old_p_consensus": 0.2,
+      "new_p_consensus": null,
+      "prior_reason": "Recalibrated from 0.43 to 0.29 against 1928-2026 elevated-stress entry years.",
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped in v1.1 (was 0.20 unsourced soft-landing baseline)"
+    },
+    {
+      "node_id": "N42_UNSCHEDULED_SOVEREIGN_OR_CYBER_BLACKSWAN",
+      "old_p_prior": 0.184,
+      "new_p_prior": 0.11,
+      "old_p_consensus": 0.08,
+      "new_p_consensus": null,
+      "prior_reason": "Recalibrated from 0.184 (250-year pre-modern sovereign default class) to 0.11 (post-1945 top-30 GDP / G7 payment-rail class).",
+      "sourcing_action": "dropped_unsourced",
+      "sourcing_note": "Dropped in v1.1 (was 0.08 unsourced tail-risk estimate)"
+    }
+  ]
+}

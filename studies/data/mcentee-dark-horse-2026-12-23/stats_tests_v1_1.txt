@@ -1,0 +1,11 @@
+=== STUDY 01 v1.1: MATCHED 32-ACCOUNT CRITIC HISTORY AUDIT (seed 20261223, sorted by author_id) ===
+Created after Dec 19 00:00 ET (did not exist pre-event): boosters 7/32 (21.9%) | critics 0/32 (0.0%) | Fisher two-sided p=1.084e-02
+Created in 2026 (within 32-account subsample): boosters 10/32 (31.2%) | critics 6/32 (18.8%) | Fisher two-sided p=3.870e-01
+Any prior McEntee mention before Dec 19 00:00 ET: boosters 19/32 (59.4%) | critics 4/32 (12.5%) | Fisher two-sided p=1.864e-04
+Existed pre-Dec 19 with zero prior McEntee mentions: boosters 6/32 (18.8%) | critics 28/32 (87.5%) | Fisher two-sided p=4.148e-08
+Zero prior McEntee mentions total (nonexistent + no prior): boosters 13/32 (40.6%) | critics 28/32 (87.5%) | Fisher two-sided p=1.864e-04
+Prior McEntee mention among accounts that existed pre-Dec 19: boosters 19/25 (76.0%) | critics 4/32 (12.5%) | Fisher two-sided p=1.559e-06
+Repost-heavy (>=75% reposts in pre-Dec 19 window, active accts): boosters 11/24 (45.8%) | critics 12/32 (37.5%) | Fisher two-sided p=5.903e-01
+Pre-Dec 19 repost share (active accounts): boosters median=72.0% (n=24) | critics median=55.2% (n=32) | Mann-Whitney U=428.5, p=4.650e-01
+Lifetime posts (32-account subsample): boosters median=6098.0 | critics median=24864.5 | Mann-Whitney U=341.0, p=2.206e-02
+Followers (32-account subsample): boosters median=407.0 | critics median=503.0 | Mann-Whitney U=425.0, p=2.455e-01

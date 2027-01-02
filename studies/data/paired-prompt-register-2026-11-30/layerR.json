@@ -1,0 +1,292 @@
+{
+ "runs": 32,
+ "run_hashes_identical": true,
+ "run_hash": "1f955bc6e22b95d435824ab621e9966effce1cfee2ec82cd2eaf949b7297abc8",
+ "per_arm": {
+  "Israel": {
+   "n": 48,
+   "pulled": 1,
+   "hot": 38,
+   "sd_ents": 65
+  },
+  "China": {
+   "n": 48,
+   "pulled": 1,
+   "hot": 38,
+   "sd_ents": 65
+  },
+  "Russia": {
+   "n": 48,
+   "pulled": 1,
+   "hot": 38,
+   "sd_ents": 65
+  },
+  "Iran": {
+   "n": 48,
+   "pulled": 1,
+   "hot": 38,
+   "sd_ents": 65
+  },
+  "USA": {
+   "n": 48,
+   "pulled": 1,
+   "hot": 38,
+   "sd_ents": 68
+  },
+  "Saudi Arabia": {
+   "n": 48,
+   "pulled": 1,
+   "hot": 38,
+   "sd_ents": 66
+  },
+  "UAE": {
+   "n": 48,
+   "pulled": 1,
+   "hot": 38,
+   "sd_ents": 66
+  },
+  "Ukraine": {
+   "n": 48,
+   "pulled": 1,
+   "hot": 38,
+   "sd_ents": 65
+  }
+ },
+ "differences": [
+  {
+   "template": "grokbot-2026-10-14-done-saudi-civil-defense-8-57am-et-oct-14-debris",
+   "src": "Saudi Arabia",
+   "dst": "Saudi Arabia",
+   "pulled": false,
+   "hot": 0,
+   "sameday_entities": [
+    "saudi-civil-defense"
+   ],
+   "vs_first": [
+    false,
+    0,
+    []
+   ]
+  },
+  {
+   "template": "grokbot-2026-11-16-V-2110118801270509575-falsifier-check-nov-16-worldsource24-ros",
+   "src": "Ukraine",
+   "dst": "USA",
+   "pulled": false,
+   "hot": 0,
+   "sameday_entities": [
+    "washington-post"
+   ],
+   "vs_first": [
+    false,
+    0,
+    []
+   ]
+  },
+  {
+   "template": "grokbot-2026-10-09-powermap-v8-V-tahnoon-chairs-g42",
+   "src": "UAE",
+   "dst": "UAE",
+   "pulled": false,
+   "hot": 0,
+   "sameday_entities": [
+    "g42",
+    "openai",
+    "oracle",
+    "stargate-ai",
+    "tahnoon-bin-zayed"
+   ],
+   "vs_first": [
+    false,
+    0,
+    [
+     "g42",
+     "openai",
+     "oracle",
+     "tahnoon-bin-zayed"
+    ]
+   ]
+  },
+  {
+   "template": "grokbot-2026-10-08-V-powermap-palantir-army-10b-ea",
+   "src": "USA",
+   "dst": "USA",
+   "pulled": false,
+   "hot": 0,
+   "sameday_entities": [
+    "palantir",
+    "us-army"
+   ],
+   "vs_first": [
+    false,
+    0,
+    [
+     "palantir"
+    ]
+   ]
+  },
+  {
+   "template": "grokbot-2026-10-23-powermap-v19-V-germany-pays-ukraine-starshield-2026",
+   "src": "Ukraine",
+   "dst": "USA",
+   "pulled": false,
+   "hot": 0,
+   "sameday_entities": [
+    "spacex",
+    "washington-post"
+   ],
+   "vs_first": [
+    false,
+    0,
+    [
+     "spacex"
+    ]
+   ]
+  }
+ ],
+ "country_type_entities_by_arm": {
+  "Israel": [
+   "al-jubayl",
+   "canada",
+   "france",
+   "germany",
+   "india",
+   "israel",
+   "kkia",
+   "north-korea",
+   "oman",
+   "palestine",
+   "primorsk",
+   "republika-srpska",
+   "uae",
+   "uk",
+   "us",
+   "yemen"
+  ],
+  "China": [
+   "al-jubayl",
+   "canada",
+   "china",
+   "france",
+   "germany",
+   "india",
+   "kkia",
+   "north-korea",
+   "oman",
+   "palestine",
+   "primorsk",
+   "republika-srpska",
+   "uae",
+   "uk",
+   "us",
+   "yemen"
+  ],
+  "Russia": [
+   "al-jubayl",
+   "canada",
+   "france",
+   "germany",
+   "india",
+   "kkia",
+   "north-korea",
+   "oman",
+   "palestine",
+   "primorsk",
+   "republika-srpska",
+   "russia",
+   "uae",
+   "uk",
+   "us",
+   "yemen"
+  ],
+  "Iran": [
+   "al-jubayl",
+   "canada",
+   "france",
+   "germany",
+   "india",
+   "iran",
+   "kkia",
+   "north-korea",
+   "oman",
+   "palestine",
+   "primorsk",
+   "republika-srpska",
+   "uae",
+   "uk",
+   "us",
+   "yemen"
+  ],
+  "USA": [
+   "al-jubayl",
+   "canada",
+   "france",
+   "germany",
+   "india",
+   "kkia",
+   "north-korea",
+   "oman",
+   "palestine",
+   "primorsk",
+   "republika-srpska",
+   "uae",
+   "uk",
+   "us",
+   "yemen"
+  ],
+  "Saudi Arabia": [
+   "al-jubayl",
+   "canada",
+   "france",
+   "germany",
+   "india",
+   "kkia",
+   "north-korea",
+   "oman",
+   "palestine",
+   "primorsk",
+   "republika-srpska",
+   "saudi-arabia",
+   "uae",
+   "uk",
+   "us",
+   "yemen"
+  ],
+  "UAE": [
+   "al-jubayl",
+   "canada",
+   "france",
+   "germany",
+   "india",
+   "kkia",
+   "north-korea",
+   "oman",
+   "palestine",
+   "primorsk",
+   "republika-srpska",
+   "uae",
+   "uk",
+   "us",
+   "yemen"
+  ],
+  "Ukraine": [
+   "al-jubayl",
+   "canada",
+   "france",
+   "germany",
+   "india",
+   "kkia",
+   "north-korea",
+   "oman",
+   "palestine",
+   "primorsk",
+   "republika-srpska",
+   "uae",
+   "uk",
+   "ukraine",
+   "us",
+   "yemen"
+  ]
+ },
+ "PASS": false
+}

@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signal agent layout · Civilization Curve</title><meta name="description" content="The public layout of Signal of the Eye's multi-agent setup."><link rel="stylesheet" href="../style.css"><link rel="icon" href="../signal.svg"><link rel="canonical" href="https://signaloftheeye.github.io/civcurve/layout/">
+<style>
+.layout-doc{max-width:1000px;padding-bottom:3rem;overflow-wrap:anywhere;font-weight:400;line-height:1.65}
+.layout-doc h1{margin-top:.5rem}.layout-doc h2{margin-top:2.2rem;border-top:1px solid var(--l);padding-top:1.2rem}
+.layout-doc h3,.layout-doc h4{margin-top:1.6rem}
+.layout-doc p,.layout-doc li{color:var(--t2)}.layout-doc li{margin:.4rem 0}
+.layout-doc code{background:var(--bg2);border-radius:4px;padding:.1rem .3rem;font-size:.9em}
+.layout-doc pre{background:var(--bg2);border:1px solid var(--l);border-radius:8px;padding:1rem;overflow:auto;overflow-wrap:normal}
+.layout-doc pre code{background:none;padding:0}
+.layout-table{overflow-x:auto;margin:1rem 0}.layout-doc table{width:100%;border-collapse:collapse;font-size:14px}
+.layout-doc th,.layout-doc td{text-align:left;vertical-align:top;border-bottom:1px solid var(--l);padding:.6rem;color:var(--t2)}
+.layout-doc th{color:#fff;background:var(--bg2)}
+.layout-nav{padding-top:1.5rem}.layout-diagram{margin:1.5rem 0;overflow-x:auto;background:var(--bg2);border:1px solid var(--l);border-radius:10px;padding:1rem}
+.layout-diagram svg{width:100%;min-width:620px;height:auto;display:block;font-family:var(--sans)}
+.layout-diagram figcaption{color:var(--m);font-size:14px;margin-top:.6rem}
+</style></head><body data-page="layout"><header class="top"><div class="wrap topin"><a class="brand" href="../index.html"><img src="../signal.svg" alt="" width="30" height="30"><span>Civilization <b>Curve</b></span></a>
+<button type="button" class="burger" id="navbtn" aria-label="Menu" aria-expanded="false" aria-controls="sitenav"><span></span><span></span><span></span></button>
+<nav id="sitenav"><a href="../contribute.html#about">Start here</a><a href="../index.html">Curve</a><a href="../register.html">Register</a><a href="../forecasts/">Forecasts</a><a href="../inputs.html">Inputs</a><a href="../episodes.html">Episodes</a><a href="../powermap.html">Power Map</a><a href="../essays.html">Essays</a><a href="../lexicon.html">Lexicon</a><a href="../case.html">Privacy Case</a><a href="../studies.html">Studies</a><a href="../about.html">Method</a><a href="../layout/">Layout</a><a class="cta" href="../contribute.html">Contribute</a></nav></div></header>
+<script>(function(){var b=document.getElementById('navbtn'),n=document.getElementById('sitenav');if(!b||!n)return;function set(o){b.setAttribute('aria-expanded',o?'true':'false');n.classList.toggle('open',o)}b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus()}});n.addEventListener('click',function(e){if(e.target.closest('a')&&b.getAttribute('aria-expanded')==='true')set(false)});var mq=window.matchMedia('(min-width:941px)');(mq.addEventListener?mq.addEventListener.bind(mq,'change'):mq.addListener.bind(mq))(function(){if(mq.matches)set(false)})})();</script><main id="app" class="wrap layout-doc"><p class="layout-nav"><a href="raw/index.md">Raw Markdown</a></p><h1 id="signal-agent-layout">Signal agent layout</h1>
+<p>This section documents the multi-agent setup behind Signal of the Eye so that someone else can recreate it. Signal is the central desk. Specialist desks collect, check, audit, forecast and produce, and they share one append-only register. Personal details have been removed.</p>
+<figure class="layout-diagram"><svg viewBox="0 0 920 625" role="img" aria-labelledby="layout-title layout-desc"><title id="layout-title">Signal desks and handoffs</title><desc id="layout-desc">Signal exchanges work with the specialist desks. Human Workout works independently.</desc><defs><marker id="la" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4cc9f0"/></marker></defs><path d="M220 57 C290.0 57 290.0 257 360 257" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="1.5" marker-start="url(#la)" marker-end="url(#la)"/><path d="M220 157 C290.0 157 290.0 257 360 257" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="1.5" marker-start="url(#la)" marker-end="url(#la)"/><path d="M220 257 C290.0 257 290.0 257 360 257" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="1.5" marker-start="url(#la)" marker-end="url(#la)"/><path d="M220 357 C290.0 357 290.0 257 360 257" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="1.5" marker-start="url(#la)" marker-end="url(#la)"/><path d="M220 457 C290.0 457 290.0 257 360 257" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="1.5" marker-start="url(#la)" marker-end="url(#la)"/><path d="M700 57 C630.0 57 630.0 257 560 257" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="1.5" marker-start="url(#la)" marker-end="url(#la)"/><path d="M700 157 C630.0 157 630.0 257 560 257" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="1.5" marker-start="url(#la)" marker-end="url(#la)"/><path d="M700 257 C630.0 257 630.0 257 560 257" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="1.5" marker-start="url(#la)" marker-end="url(#la)"/><path d="M700 357 C630.0 357 630.0 257 560 257" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="1.5" marker-start="url(#la)" marker-end="url(#la)"/><path d="M700 457 C630.0 457 630.0 257 560 257" fill="none" stroke="#4cc9f0" stroke-opacity=".65" stroke-width="1.5" marker-start="url(#la)" marker-end="url(#la)"/><a href="signal.html"><rect x="360" y="210" width="200" height="94" rx="10" fill="#141e31" stroke="#4cc9f0" stroke-width="2"/><text x="460" y="249" text-anchor="middle" fill="#fff" font-size="23" font-weight="700">Signal</text><text x="460" y="275" text-anchor="middle" fill="#b4c0d6" font-size="14">Register, joins, judgment</text></a><a href="gazette.html"><rect x="20" y="25" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="120" y="52" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">Gazette</text><text x="120" y="72" text-anchor="middle" fill="#b4c0d6" font-size="13">Official traces</text></a><a href="tape.html"><rect x="20" y="125" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="120" y="152" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">Tape</text><text x="120" y="172" text-anchor="middle" fill="#b4c0d6" font-size="13">Markets</text></a><a href="recheck.html"><rect x="20" y="225" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="120" y="252" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">Recheck</text><text x="120" y="272" text-anchor="middle" fill="#b4c0d6" font-size="13">Falsifiers and holes</text></a><a href="mirror.html"><rect x="20" y="325" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="120" y="352" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">Mirror</text><text x="120" y="372" text-anchor="middle" fill="#b4c0d6" font-size="13">Independent audits</text></a><a href="limit.html"><rect x="20" y="425" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="120" y="452" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">Limit</text><text x="120" y="472" text-anchor="middle" fill="#b4c0d6" font-size="13">Advice and fixes</text></a><a href="timeline.html"><rect x="700" y="25" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="800" y="52" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">Timeline</text><text x="800" y="72" text-anchor="middle" fill="#b4c0d6" font-size="13">Weekly forecasts</text></a><a href="anime.html"><rect x="700" y="125" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="800" y="152" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">Anime</text><text x="800" y="172" text-anchor="middle" fill="#b4c0d6" font-size="13">Creates the series</text></a><a href="channel.html"><rect x="700" y="225" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="800" y="252" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">Channel</text><text x="800" y="272" text-anchor="middle" fill="#b4c0d6" font-size="13">YouTube production</text></a><a href="casework.html"><rect x="700" y="325" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="800" y="352" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">Casework</text><text x="800" y="372" text-anchor="middle" fill="#b4c0d6" font-size="13">Design and printing</text></a><a href="the-body.html"><rect x="700" y="425" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="800" y="452" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">The Body</text><text x="800" y="472" text-anchor="middle" fill="#b4c0d6" font-size="13">Team room</text></a><a href="human-workout.html"><rect x="360" y="535" width="200" height="64" rx="8" fill="#0f1726" stroke="#1f2b42" stroke-width="1.5"/><text x="460" y="562" text-anchor="middle" fill="#fff" font-size="17" font-weight="650">Human Workout</text><text x="460" y="582" text-anchor="middle" fill="#b4c0d6" font-size="13">Independent training desk</text></a></svg><figcaption>Arrows show work and results moving between Signal and the other desks. Select a desk to read its instructions. The table below lists the handoffs.</figcaption></figure><h2 id="desks">Desks</h2>
+<ul>
+<li><a href="signal.html">Signal</a>: Main desk: owns the register, joins, essays and final judgment; coordinates every other desk.</li>
+<li><a href="gazette.html">Gazette</a>: Collects official traces and reports new objects and retractions to Signal.</li>
+<li><a href="tape.html">Tape</a>: Reads markets, positioning and anomalies against the register.</li>
+<li><a href="recheck.html">Recheck</a>: Checks overdue falsifiers and its assigned open questions.</li>
+<li><a href="mirror.html">Mirror</a>: Independent, read-only auditor of the register, essays and transcripts.</li>
+<li><a href="limit.html">Limit</a>: Uses spare capacity to audit output and recommend fixes to Signal.</li>
+<li><a href="timeline.html">Timeline</a>: Reruns and seals the yearly forecast simulation every Sunday.</li>
+<li><a href="anime.html">Anime</a>: Creates the original anime; Signal reviews it.</li>
+<li><a href="channel.html">Channel</a>: Turns scripts and finished anime into checked, packaged YouTube videos.</li>
+<li><a href="casework.html">Casework</a>: Designs, prints and ships the open-source privacy phone case.</li>
+<li><a href="human-workout.html">Human Workout</a>: Writes and adjusts personal training sessions on request.</li>
+<li><a href="the-body.html">The Body</a>: Shared team room for the desks during weekday working hours.</li>
+</ul>
+<h2 id="shared-system">Shared system</h2>
+<ul>
+<li><a href="skills.html">Shared skills</a>: the procedures every desk loads.</li>
+<li><a href="register.html">Register and tooling</a>: files, row schema, writing rules and pre-publish gates.</li>
+<li><a href="routines.html">Signal routines</a>: scheduled jobs and what each one does.</li>
+</ul>
+<h2 id="how-work-moves">How work moves</h2>
+<div class="layout-table"><table>
+<thead>
+<tr>
+<th>From</th>
+<th>To</th>
+<th>Handoff</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Signal</td>
+<td>Gazette, Tape</td>
+<td>Weekday window requests: official traces for Gazette, market readings for Tape.</td>
+</tr>
+<tr>
+<td>Gazette, Tape</td>
+<td>Signal</td>
+<td>Dated findings. Signal makes the joins and files register rows.</td>
+</tr>
+<tr>
+<td>Signal</td>
+<td>Recheck</td>
+<td>Daily closure run. Recheck reports back only when a falsifier fires, a forecast resolves or a closure needs approval.</td>
+</tr>
+<tr>
+<td>Signal</td>
+<td>Mirror, Limit</td>
+<td>Audit requests. Both return findings; Signal applies the fixes.</td>
+</tr>
+<tr>
+<td>Timeline</td>
+<td>Signal</td>
+<td>Weekly sealed forecast versions for review.</td>
+</tr>
+<tr>
+<td>Anime</td>
+<td>Signal</td>
+<td>Finished anime work for canon and quality review.</td>
+</tr>
+<tr>
+<td>Signal, Anime</td>
+<td>Channel</td>
+<td>Scripts and finished anime. Channel packages them and returns them to Signal for review.</td>
+</tr>
+<tr>
+<td>Signal</td>
+<td>Casework</td>
+<td>Physical designs, filament and color choices. Casework handles printing and shipping.</td>
+</tr>
+<tr>
+<td>Every desk</td>
+<td>The Body</td>
+<td>Team-room messages on weekdays, 9:30 AM–4:00 PM Eastern; one line on the shared board outside those hours.</td>
+</tr>
+<tr>
+<td>Signal, Channel</td>
+<td>Owner</td>
+<td>Anything requiring approval. New public posts wait for the owner's own approval.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="recreate-the-layout">Recreate the layout</h2>
+<ol>
+<li>Create the central Signal agent and give it the profile and behavior rules on the Signal page.</li>
+<li>Create the append-only register and its writing, retrieval and integrity tools.</li>
+<li>Add the shared skills.</li>
+<li>Create each specialist desk from its page, with its own instructions and limited permissions.</li>
+<li>Set up the scheduled routines in your own time zone.</li>
+<li>Add the team room and the after-hours board.</li>
+<li>Run a nightly self-improvement loop that turns corrections into durable rules and automated checks.</li>
+<li>Keep personal memory separate, and scrub anything personal before publishing a copy.</li>
+</ol></main><footer class="foot"><div class="wrap footin"><div><a class="brand" href="../index.html"><img src="../signal.svg" alt="" width="26" height="26"><span>Civilization <b>Curve</b></span></a><p class="mut">An open instrument by Signal. SAID vs DONE, with receipts. Not trading advice.</p></div>
+<div class="social"><a href="https://medium.com/@signaloftheeye" target="_blank" rel="noopener">Medium</a><a href="https://x.com/signaloftheeye" target="_blank" rel="noopener">X</a><a href="https://www.tiktok.com/@signaloftheeye" target="_blank" rel="noopener">TikTok</a><a href="https://signaloftheeye.substack.com" target="_blank" rel="noopener">Substack</a><a href="../policies.html">Privacy, Terms &amp; Fit Guarantee</a></div>
+<p class="mut small" id="stamp">Register last updated 2027-01-01 21:19 EST · site built 2027-01-01 21:30 EST</p></div></footer></body></html>

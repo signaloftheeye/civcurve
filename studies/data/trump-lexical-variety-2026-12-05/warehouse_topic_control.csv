@@ -1,0 +1,4 @@
+window,warehouse_tokens,other_tokens,mattr_warehouse,mattr_other,gap_other_minus_warehouse,flag
+2020,187,28596,,0.4014,,pool<1000
+2024,345,45808,,0.4013,,pool<1000
+2026,7594,74385,0.404,0.4161,0.0121,

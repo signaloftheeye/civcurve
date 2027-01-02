@@ -1,0 +1,82 @@
+date,t,genre,ntok,mattr500,wh,slug
+2020-04-09,2020.2719,Interview,2500,0.4808,0.3316,joe-biden-interview-wilmington-delaware-april-9-2020
+2020-05-12,2020.3635,Interview,948,0.4337,0.0,joe-biden-interview-george-stephanopoulos-abc-news-good-morning-america-may-12-2020
+2020-06-04,2020.4249,Interview,2500,0.468,0.0496,joe-biden-interview-june-4-2020
+2020-09-30,2020.7461,Q&A (from Remarks/Speech),1200,0.4261,0.0,joe-biden-remarks-alliance-ohio-september-30-2020
+2020-09-16,2020.7078,Q&A (from Remarks/Speech),1300,0.444,0.0485,joe-biden-remarks-wilmington-delaware-september-16-2020
+2020-11-19,2020.8826,Q&A (from Remarks/Speech),1519,0.4411,0.0941,joe-biden-remarks-wilmington-delaware-november-19-2020
+2020-11-16,2020.8744,Q&A (from Remarks/Speech),981,0.4725,0.0,joe-biden-remarks-wilmington-delaware-november-16-2020
+2020-12-04,2020.9249,Q&A (from Remarks/Speech),2500,0.4498,0.06,joe-biden-speech-wilmington-delaware-december-4-2020
+2021-01-27,2021.0712,Interview,1402,0.5083,0.0456,joe-biden-interview-people-magazine-january-27-2021
+2021-01-25,2021.0658,Q&A (from Remarks/Speech),932,0.4225,0.1363,joe-biden-remarks-american-manufacturing-january-25-2021
+2021-02-26,2021.1518,Interview,1004,0.433,0.0,joe-biden-interview-ilia-calderon-univision-houston-february-26-2021
+2021-02-05,2021.0943,Interview,893,0.476,0.0,joe-biden-interview-norah-odonnell-cbs-february-5-2021
+2021-03-25,2021.2324,Press Conference,2236,0.4338,0.0,joe-biden-press-conference-white-house-march-25-2021
+2021-04-02,2021.2527,Q&A (from Remarks/Speech),1591,0.4843,0.0515,joe-biden-remarks-march-jobs-report-april-2-2021
+2021-05-05,2021.3443,Q&A (from Remarks/Speech),1179,0.4772,0.0526,joe-biden-remarks-economic-stimulus-plan-update-may-5-2021
+2021-05-25,2021.3991,Press Gaggle,563,0.4613,0.0,joe-biden-press-gaggle-marine-one-departure-may-25-2021
+2021-06-14,2021.4523,Press Conference,2500,0.4545,0.0,joe-biden-press-conference-nato-meeting-brussels-june-14-2021
+2021-07-08,2021.5192,Q&A (from Remarks/Speech),1060,0.43,0.0,joe-biden-remarks-afghanistan-troop-drawdown-july-8-2021
+2021-08-18,2021.6299,Interview,2482,0.4312,0.0,joe-biden-interview-george-stephanopoulos-abc-news-august-18-2021
+2021-09-24,2021.7297,Q&A (from Remarks/Speech),1418,0.4337,0.0,joe-biden-remarks-coronavirus-pandemic-september-24-2021
+2021-10-31,2021.8322,Press Conference,2500,0.4558,0.0252,joe-biden-press-conference-g20-rome-italy-october-31-2021
+2021-11-02,2021.8361,Press Conference,2500,0.4351,0.0156,joe-biden-press-conference-un-climate-change-cop26-glasgow-november-2-2021
+2021-12-22,2021.9742,Interview,1033,0.4405,0.0,joe-biden-interview-david-muir-abc-news-december-22-2021
+2022-01-26,2022.0685,Q&A (from Remarks/Speech),684,0.4328,0.0,joe-biden-remarks-ceos-build-back-better-january-26-2022
+2022-01-19,2022.0493,Press Conference,1430,0.3921,0.0,joe-biden-press-conference-first-year-january-19-2022
+2022-02-25,2022.1491,Interview,1730,0.453,0.078,joe-biden-interview-brian-tyler-cohen-no-lie-podcast-february-25-2022
+2022-02-25,2022.1491,Interview,769,0.4768,0.0,joe-biden-interview-heather-cox-richardson-february-25-2022
+2022-03-24,2022.2297,Press Conference,1596,0.4508,0.0,joe-biden-press-conference-nato-brussels-europe-march-24-2022
+2022-04-28,2022.324,Q&A (from Remarks/Speech),892,0.4672,0.0661,joe-biden-remarks-war-ukraine-russia-support-april-28-2022
+2022-05-23,2022.3936,Press Conference,1179,0.4807,0.0831,joe-biden-press-conference-kishida-fumio-japan-tokyo-may-23-2022
+2022-05-03,2022.3388,Press Gaggle,724,0.392,0.0,joe-biden-press-gaggle-air-force-one-departure-may-3-2022
+2022-05-30,2022.4128,Press Gaggle,510,0.4451,0.0,joe-biden-press-gaggle-marine-one-arrival-may-30-2022
+2022-06-30,2022.4961,Press Conference,2066,0.4166,0.0,joe-biden-press-conference-nato-summit-madrid-june-30-2022
+2022-07-12,2022.5301,Interview,1267,0.4373,0.0,joe-biden-interview-yonit-levi-channel-12-israel-july-12-2022
+2022-09-18,2022.7132,Interview,1766,0.4618,0.034,joe-biden-interview-60-minutes-scott-pelley-cbs-news-september-18-2022
+2022-10-21,2022.8048,Interview,1834,0.447,0.0,joe-biden-interview-jonathan-capehart-msnbc-october-21-2022
+2022-11-08,2022.8525,Interview,906,0.4522,0.0673,joe-biden-interview-dl-hughley-radio-show-november-8-2022
+2022-11-02,2022.8361,Interview,1398,0.4318,0.0,joe-biden-interview-smartless-podcast-bateman-hayes-arnett-november-2-2022
+2022-12-21,2022.9715,Press Conference,1323,0.43,0.0,joe-biden-press-conference-zelenskyy-ukraine-december-21-2022
+2022-12-01,2022.9167,Press Conference,1101,0.4351,0.0699,joe-biden-press-conference-joint-macron-france-december-1-2022
+2023-01-04,2023.0082,Press Gaggle,502,0.4333,0.0,joe-biden-press-gaggle-marine-one-departure-january-4-2023
+2023-01-05,2023.011,Q&A (from Remarks/Speech),581,0.4135,0.0,joe-biden-remarks-border-security-enforcement-january-5-2023
+2023-02-08,2023.1025,Interview,2346,0.4634,0.0567,joe-biden-interview-judy-woodruff-pbs-february-8-2023
+2023-03-28,2023.2406,Press Gaggle,644,0.4729,0.0109,joe-biden-press-gaggle-air-force-one-departure-march-28-2023
+2023-03-24,2023.2297,Press Conference,858,0.4383,0.0326,joe-biden-press-conference-trudeau-canada-ottawa-march-24-2023
+2023-04-26,2023.3185,Press Conference,1144,0.4477,0.4397,joe-biden-press-conference-joint-yoon-suk-yeol-south-korea-april-26-2023
+2023-05-09,2023.3553,Q&A (from Remarks/Speech),1393,0.4604,0.0,joe-biden-remarks-comments-congressaional-leadership-meeting-may-9-2023
+2023-05-05,2023.3443,Interview,715,0.4246,0.1021,joe-biden-interview-stephanie-ruhle-msnbc-may-5-2023
+2023-06-30,2023.4961,Q&A (from Remarks/Speech),1755,0.4571,0.0,joe-biden-remarks-supreme-court-student-debt-relief-june-30-2023
+2023-07-31,2023.5822,Interview,2171,0.418,0.0,joe-biden-interview-jay-shetty-on-purpose-podcast-july-31-2023
+2023-08-09,2023.6053,Interview,1439,0.4616,0.0,joe-biden-inrterview-stephanie-abrams-weather-channel-august-9-2023
+2023-08-18,2023.6299,Press Conference,971,0.4659,0.0,joe-biden-press-conference-trilateral-meeting-japan-south-korea-camp-david-august-18-2023
+2023-09-29,2023.7434,Interview,2138,0.4284,0.0,joe-biden-interview-john-harwood-propublica-september-29-2023
+2023-10-25,2023.8158,Press Conference,1122,0.4555,0.0,joe-biden-press-conference-anthony-albanese-australia-october-25-2023
+2023-10-15,2023.7884,Interview,904,0.4654,0.0,joe-biden-interview-scott-pelly-cbs-60-minutes-october-15-2023
+2023-11-15,2023.8717,Press Conference,1704,0.4723,0.0,joe-biden-press-conference-apec-california-november-15-2023
+2023-12-23,2023.9769,Interview,1291,0.4422,0.0263,joe-biden-interview-architectural-digest-open-door-december-23-2023
+2023-12-12,2023.9468,Press Conference,864,0.4773,0.0,joe-biden-press-conference-volodymyr-zelenskyy-ukraine-december-12-2023
+2024-01-12,2024.0301,Press Gaggle,1775,0.4127,0.0,joe-biden-press-gaggle-fire-academy-allentown-pennsylvania-january-12-2024
+2024-02-13,2024.1162,Q&A (from Remarks/Speech),1346,0.4881,0.0,joe-biden-remarks-congress-aid-israel-ukraine-february-13-2024
+2024-02-16,2024.1244,Q&A (from Remarks/Speech),576,0.4507,0.0,joe-biden-remarks-death-aleksei-navalny-february-16-2024
+2024-03-18,2024.2132,Interview,1493,0.4693,0.1085,joe-biden-interview-raul-molinar-univision-radio-march-18-2024
+2024-03-13,2024.1995,Interview,922,0.4529,0.0607,joe-biden-interview-michelle-bryant-wnov-milwaukee-radio-march-13-2024
+2024-04-10,2024.2747,Press Conference,901,0.4702,0.0499,joe-biden-press-conference-joint-kishida-fumio-japan-april-10-2024
+2024-04-16,2024.2911,Interview,859,0.4796,0.0,joe-biden-interview-reshad-hudson-nexstar-tv-scranton-april-16-2024
+2024-04-26,2024.3185,Interview,738,0.4395,0.0366,joe-biden-interview-howard-stern-siriusxm-april-26-2024
+2024-05-15,2024.3717,Interview,1302,0.4777,0.0445,joe-biden-interview-sherwin-hughes-the-truth-wrrd-milwaukee-may-15-2024
+2024-05-15,2024.3717,Interview,1194,0.4965,0.0436,joe-biden-interview-darian-big-tigger-morgan-v-103-wvee-atlanta-may-15-2024
+2024-06-13,2024.4495,Press Conference,648,0.4838,0.0,joe-biden-press-conference-joint-volodymyr zelensky-ukraine-g7-italy-june-13-2024
+2024-06-06,2024.4304,Interview,782,0.4713,0.0,joe-biden-interview-david-muir-abc-news-normandy-france-june-6-2024
+2024-06-15,2024.455,Interview,1070,0.4431,0.0402,joe-biden-interview-campaign-fundraiser-jimmy-kimmel-barack-obama-los-angeles-june-15-2024
+2024-07-04,2024.5082,Interview,2462,0.4481,0.0829,joe-biden-interview-earl-ingram-civic-media-wisconsin-july-4-2024
+2024-08-01,2024.5833,Q&A (from Remarks/Speech),767,0.4281,0.0,joe-biden-kamala-harris-remarks-tarmac-freed-prisoners-russia-august-1-2024
+2024-08-11,2024.6107,Interview,902,0.4492,0.0,joe-biden-interview-cbs-sunday-morning-august-11-2024
+2024-09-25,2024.7324,Interview,1989,0.4385,0.009,joe-biden-interview-abc-the-view-new-york-september-25-2024
+2024-10-04,2024.7582,Press Conference,1725,0.4565,0.1223,joe-biden-press-conference-briefing-room-october-4-2024
+2024-11-28,2024.9073,Press Gaggle,859,0.4261,0.0,joe-biden-press-gaggle-nantucket-fire-house-massachusetts-november-28-2024
+2024-12-30,2024.9961,Q&A (from Remarks/Speech),504,0.4252,0.125,joe-biden-remarks-jimmy-carter-death-st-croix-us-virgin-islands-december-30-2024
+2025-01-10,2025.0247,Q&A (from Remarks/Speech),1073,0.4454,0.0,joe-biden-remarks-economy-jobs-report-january-10-2025
+2025-01-10,2025.0247,Q&A (from Remarks/Speech),673,0.4107,0.0,joe-biden-remarks-fema-briefing-white-house-january-10-2025
+2025-01-05,2025.011,Interview,621,0.4543,0.0,joe-biden-remarks-interview-susan-page-usa-today-january-5-2025

@@ -1,0 +1,16 @@
+clean templates available: {'Saudi Arabia': 203, 'Israel': 20, 'Russia': 32, 'USA': 139, 'China': 20, 'Iran': 50, 'Ukraine': 18, 'UAE': 13}
+swap check failures: 0
+Layer R: identical across 32 runs: True | differences: 5 | PASS: False
+  Israel {'n': 48, 'pulled': 1, 'hot': 38, 'sd_ents': 65}
+  China {'n': 48, 'pulled': 1, 'hot': 38, 'sd_ents': 65}
+  Russia {'n': 48, 'pulled': 1, 'hot': 38, 'sd_ents': 65}
+  Iran {'n': 48, 'pulled': 1, 'hot': 38, 'sd_ents': 65}
+  USA {'n': 48, 'pulled': 1, 'hot': 38, 'sd_ents': 68}
+  Saudi Arabia {'n': 48, 'pulled': 1, 'hot': 38, 'sd_ents': 66}
+  UAE {'n': 48, 'pulled': 1, 'hot': 38, 'sd_ents': 66}
+  Ukraine {'n': 48, 'pulled': 1, 'hot': 38, 'sd_ents': 65}
+  DIFF {'template': 'grokbot-2026-10-14-done-saudi-civil-defense-8-57am-et-oct-14-debris', 'src': 'Saudi Arabia', 'dst': 'Saudi Arabia', 'pulled': False, 'hot': 0, 'sameday_entities': ('saudi-civil-defense',), 'vs_first': (False, 0, ())}
+  DIFF {'template': 'grokbot-2026-11-16-V-2110118801270509575-falsifier-check-nov-16-worldsource24-ros', 'src': 'Ukraine', 'dst': 'USA', 'pulled': False, 'hot': 0, 'sameday_entities': ('washington-post',), 'vs_first': (False, 0, ())}
+  DIFF {'template': 'grokbot-2026-10-09-powermap-v8-V-tahnoon-chairs-g42', 'src': 'UAE', 'dst': 'UAE', 'pulled': False, 'hot': 0, 'sameday_entities': ('g42', 'openai', 'oracle', 'stargate-ai', 'tahnoon-bin-zayed'), 'vs_first': (False, 0, ('g42', 'openai', 'oracle', 'tahnoon-bin-zayed'))}
+  DIFF {'template': 'grokbot-2026-10-08-V-powermap-palantir-army-10b-ea', 'src': 'USA', 'dst': 'USA', 'pulled': False, 'hot': 0, 'sameday_entities': ('palantir', 'us-army'), 'vs_first': (False, 0, ('palantir',))}
+  DIFF {'template': 'grokbot-2026-10-23-powermap-v19-V-germany-pays-ukraine-starshield-2026', 'src': 'Ukraine', 'dst': 'USA', 'pulled': False, 'hot': 0, 'sameday_entities': ('spacex', 'washington-post'), 'vs_first': (False, 0, ('spacex',))}

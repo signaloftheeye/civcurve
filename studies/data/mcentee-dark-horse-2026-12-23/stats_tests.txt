@@ -1,0 +1,8 @@
+created in 2026: boosters 107/300 (36%) | critics 49/430 (11%) | neutral 42/165 (25%) | Dec22 NBA control all 17/176 (10%), reposters 9/125 | Fisher booster-vs-critic p=6.82e-15 | booster-vs-control p=8.21e-11
+created since 2025: boosters 151/300 (50%) | critics 83/430 (19%) | neutral 62/165 (38%) | Dec22 NBA control all 28/176 (16%), reposters 15/125 | Fisher booster-vs-critic p=1.94e-18 | booster-vs-control p=1.72e-14
+created since Nov 1 2026: boosters 55/300 (18%) | critics 3/430 (1%) | neutral 14/165 (8%) | Dec22 NBA control all 6/176 (3%), reposters 2/125 | Fisher booster-vs-critic p=1.93e-19 | booster-vs-control p=6.85e-07
+created Dec 15-23 2026: boosters 24/300 (8%) | critics 2/430 (0%) | neutral 3/165 (2%) | Dec22 NBA control all 3/176 (2%), reposters 1/125 | Fisher booster-vs-critic p=3.89e-08 | booster-vs-control p=3.48e-03
+followers < 100: boosters 91/300 (30%) | critics 61/430 (14%) | neutral 41/165 (25%) | Dec22 NBA control all 51/176 (29%), reposters 33/125 | Fisher booster-vs-critic p=1.74e-07 | booster-vs-control p=8.36e-01
+paid blue check: boosters 138/300 (46%) | critics 177/430 (41%) | neutral 89/165 (54%) | Dec22 NBA control all 27/176 (15%), reposters 9/125 | Fisher booster-vs-critic p=1.98e-01 | booster-vs-control p=3.11e-12
+handle has groyper/mcentee/AF theme: boosters 80/300 (27%) | critics 2/430 (0%) | neutral 25/165 (15%) | Dec22 NBA control all 0/176 (0%), reposters 0/125 | Fisher booster-vs-critic p=1.52e-31 | booster-vs-control p=1.53e-18
+handle contains mcentee: boosters 30/300 (10%) | critics 0/430 (0%) | neutral 4/165 (2%) | Dec22 NBA control all 0/176 (0%), reposters 0/125 | Fisher booster-vs-critic p=1.06e-12 | booster-vs-control p=6.50e-07

@@ -1,0 +1,58 @@
+month,tokens,shortfall,days_used,days_available,genres,warehouse_share,mattr500,mtld,hdd
+2019-09,0,2500,1,1,,,,,
+2020-04,2500,0,1,1,Interview,0.332,0.4808,84.22,0.867
+2020-05,948,1552,1,1,Interview,0.0,0.4337,52.32,0.8402
+2020-06,2500,0,1,1,Interview,0.05,0.468,58.4,0.8611
+2020-08,0,2500,1,1,,,,,
+2020-09,2500,0,2,5,Q&A (from Remarks/Speech),0.025,0.4263,50.82,0.8483
+2020-11,2500,0,3,3,Q&A (from Remarks/Speech),0.057,0.4578,59.29,0.8429
+2020-12,2500,0,1,6,Q&A (from Remarks/Speech),0.06,0.4498,65.46,0.8413
+2021-01,2500,0,7,8,Interview|Q&A (from Remarks/Speech),0.076,0.4763,70.19,0.8554
+2021-02,2500,0,5,11,Interview|Q&A (from Remarks/Speech),0.0,0.4579,65.68,0.8551
+2021-03,2500,0,2,18,Press Conference|Q&A (from Remarks/Speech),0.024,0.4348,57.19,0.8442
+2021-04,2500,0,6,15,Q&A (from Remarks/Speech),0.033,0.4769,66.48,0.8733
+2021-05,2500,0,6,12,Press Gaggle|Q&A (from Remarks/Speech),0.028,0.466,72.71,0.8613
+2021-06,2500,0,1,15,Press Conference,0.0,0.4545,60.38,0.8463
+2021-07,2500,0,10,19,Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4569,60.26,0.8494
+2021-08,2500,0,2,10,Interview|Q&A (from Remarks/Speech),0.0,0.431,55.62,0.8561
+2021-09,2500,0,7,11,Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4399,45.52,0.8485
+2021-10,2500,0,1,11,Press Conference,0.025,0.4558,57.3,0.839
+2021-11,2500,0,1,12,Press Conference,0.016,0.4351,59.83,0.8328
+2021-12,2500,0,6,15,Interview|Press Briefing|Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4489,62.2,0.8602
+2022-01,2500,0,4,13,Press Briefing|Press Conference|Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4166,53.4,0.8458
+2022-02,2500,0,2,8,Interview|Q&A (from Remarks/Speech),0.054,0.4533,57.76,0.8486
+2022-03,2500,0,6,11,Press Conference|Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4447,59.88,0.8527
+2022-04,1625,875,8,8,Press Gaggle|Q&A (from Remarks/Speech),0.036,0.4655,82.47,0.8592
+2022-05,2500,0,4,12,Press Conference|Press Gaggle|Q&A (from Remarks/Speech),0.039,0.4507,53.03,0.8388
+2022-06,2500,0,3,13,Press Conference|Q&A (from Remarks/Speech),0.0,0.4191,48.49,0.8329
+2022-07,2500,0,6,10,Interview|Press Conference|Press Gaggle|Q&A (from Remarks/Speech),0.066,0.453,65.31,0.8524
+2022-08,734,1766,5,5,Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4426,63.97,0.8427
+2022-09,2500,0,10,13,Interview|Press Gaggle|Q&A (from Remarks/Speech),0.04,0.4621,60.84,0.8607
+2022-10,2500,0,4,16,Interview|Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4493,60.55,0.8532
+2022-11,2500,0,3,13,Interview|Press Gaggle,0.024,0.4389,46.67,0.8386
+2022-12,2500,0,4,9,Press Conference|Press Gaggle|Q&A (from Remarks/Speech),0.031,0.4338,61.25,0.8498
+2023-01,2500,0,9,11,Press Gaggle|Q&A (from Remarks/Speech),0.006,0.4343,53.46,0.8503
+2023-02,2500,0,4,7,Interview|Press Gaggle|Q&A (from Remarks/Speech),0.053,0.4631,66.17,0.8586
+2023-03,2500,0,7,9,Press Briefing|Press Conference|Press Gaggle|Q&A (from Remarks/Speech),0.039,0.4445,61.46,0.846
+2023-04,2500,0,6,8,Interview|Press Conference|Press Gaggle|Q&A (from Remarks/Speech),0.201,0.4557,56.55,0.843
+2023-05,2500,0,3,13,Interview|Q&A (from Remarks/Speech),0.029,0.4473,49.12,0.8444
+2023-06,2500,0,6,14,Interview|Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4594,66.81,0.8749
+2023-07,2500,0,4,6,Interview|Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4283,49.09,0.8413
+2023-08,2500,0,3,9,Interview|Press Conference|Press Gaggle,0.0,0.4629,64.68,0.8564
+2023-09,2500,0,3,6,Interview|Press Conference|Q&A (from Remarks/Speech),0.0,0.4262,49.04,0.8238
+2023-10,2500,0,4,11,Interview|Press Conference|Q&A (from Remarks/Speech),0.0,0.4557,58.32,0.8505
+2023-11,2500,0,7,14,Interview|Press Conference|Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4711,68.13,0.852
+2023-12,2500,0,3,5,Interview|Press Conference|Press Gaggle,0.014,0.4667,63.18,0.8615
+2024-01,2500,0,4,4,Press Gaggle,0.0,0.4294,56.36,0.8479
+2024-02,2500,0,6,12,Interview|Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4807,68.3,0.8683
+2024-03,2500,0,3,12,Interview|Press Gaggle,0.087,0.4691,64.32,0.8619
+2024-04,2500,0,3,11,Interview|Press Conference|Q&A (from Remarks/Speech),0.029,0.4727,64.03,0.8606
+2024-05,2500,0,1,10,Interview|Q&A (from Remarks/Speech),0.044,0.4824,82.77,0.8731
+2024-06,2500,0,3,6,Interview|Press Conference,0.017,0.4566,67.34,0.8601
+2024-07,2500,0,2,11,Interview|Q&A (from Remarks/Speech),0.082,0.448,56.26,0.8551
+2024-08,2500,0,5,8,Interview|Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4546,56.86,0.8598
+2024-09,2500,0,6,7,Interview|Press Gaggle|Q&A (from Remarks/Speech),0.007,0.4417,48.72,0.8361
+2024-10,2500,0,5,9,Press Conference|Press Gaggle|Q&A (from Remarks/Speech),0.084,0.4719,64.27,0.8639
+2024-11,888,1612,2,2,Press Gaggle|Q&A (from Remarks/Speech),0.0,0.4256,56.91,0.8317
+2024-12,646,1854,4,4,Press Gaggle|Q&A (from Remarks/Speech),0.098,0.4317,42.92,0.8372
+2025-01,2500,0,4,7,Interview|Q&A (from Remarks/Speech),0.0,0.4419,54.29,0.8466

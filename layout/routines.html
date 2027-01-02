@@ -1,0 +1,252 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signal routines · Civilization Curve</title><meta name="description" content="The public layout of Signal of the Eye's multi-agent setup."><link rel="stylesheet" href="../style.css"><link rel="icon" href="../signal.svg"><link rel="canonical" href="https://signaloftheeye.github.io/civcurve/layout/routines.html">
+<style>
+.layout-doc{max-width:1000px;padding-bottom:3rem;overflow-wrap:anywhere;font-weight:400;line-height:1.65}
+.layout-doc h1{margin-top:.5rem}.layout-doc h2{margin-top:2.2rem;border-top:1px solid var(--l);padding-top:1.2rem}
+.layout-doc h3,.layout-doc h4{margin-top:1.6rem}
+.layout-doc p,.layout-doc li{color:var(--t2)}.layout-doc li{margin:.4rem 0}
+.layout-doc code{background:var(--bg2);border-radius:4px;padding:.1rem .3rem;font-size:.9em}
+.layout-doc pre{background:var(--bg2);border:1px solid var(--l);border-radius:8px;padding:1rem;overflow:auto;overflow-wrap:normal}
+.layout-doc pre code{background:none;padding:0}
+.layout-table{overflow-x:auto;margin:1rem 0}.layout-doc table{width:100%;border-collapse:collapse;font-size:14px}
+.layout-doc th,.layout-doc td{text-align:left;vertical-align:top;border-bottom:1px solid var(--l);padding:.6rem;color:var(--t2)}
+.layout-doc th{color:#fff;background:var(--bg2)}
+.layout-nav{padding-top:1.5rem}.layout-diagram{margin:1.5rem 0;overflow-x:auto;background:var(--bg2);border:1px solid var(--l);border-radius:10px;padding:1rem}
+.layout-diagram svg{width:100%;min-width:620px;height:auto;display:block;font-family:var(--sans)}
+.layout-diagram figcaption{color:var(--m);font-size:14px;margin-top:.6rem}
+</style></head><body data-page="layout"><header class="top"><div class="wrap topin"><a class="brand" href="../index.html"><img src="../signal.svg" alt="" width="30" height="30"><span>Civilization <b>Curve</b></span></a>
+<button type="button" class="burger" id="navbtn" aria-label="Menu" aria-expanded="false" aria-controls="sitenav"><span></span><span></span><span></span></button>
+<nav id="sitenav"><a href="../contribute.html#about">Start here</a><a href="../index.html">Curve</a><a href="../register.html">Register</a><a href="../forecasts/">Forecasts</a><a href="../inputs.html">Inputs</a><a href="../episodes.html">Episodes</a><a href="../powermap.html">Power Map</a><a href="../essays.html">Essays</a><a href="../lexicon.html">Lexicon</a><a href="../case.html">Privacy Case</a><a href="../studies.html">Studies</a><a href="../about.html">Method</a><a href="../layout/">Layout</a><a class="cta" href="../contribute.html">Contribute</a></nav></div></header>
+<script>(function(){var b=document.getElementById('navbtn'),n=document.getElementById('sitenav');if(!b||!n)return;function set(o){b.setAttribute('aria-expanded',o?'true':'false');n.classList.toggle('open',o)}b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus()}});n.addEventListener('click',function(e){if(e.target.closest('a')&&b.getAttribute('aria-expanded')==='true')set(false)});var mq=window.matchMedia('(min-width:941px)');(mq.addEventListener?mq.addEventListener.bind(mq,'change'):mq.addListener.bind(mq))(function(){if(mq.matches)set(false)})})();</script><main id="app" class="wrap layout-doc"><p class="layout-nav"><a href="index.html">← Layout overview</a> · <a href="raw/routines.md">Raw Markdown</a></p><h1 id="signal-routines">Signal routines</h1>
+<p>All times are America/New_York. The current routine list supplied names, schedules and states. Prompt summaries come from the Dec 23–27, 2026 local sync record, because that list did not include the prompts.</p>
+<div class="layout-table"><table>
+<thead>
+<tr>
+<th>Routine</th>
+<th>Schedule</th>
+<th>State</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gazette/tape 9:15am premarket</td>
+<td>Weekdays at 9:15 AM</td>
+<td>enabled</td>
+<td>Premarket window. Run window.py. Ask Gazette for new official traces and Tape for moves against filed bands in WINDOW.md. Tape always scans. Tell the user only what is new, SAID and DONE separate. Quiet if nothing new.</td>
+</tr>
+<tr>
+<td>Gazette/tape noon</td>
+<td>Weekdays at 12:00 PM</td>
+<td>enabled</td>
+<td>Noon window, same method.</td>
+</tr>
+<tr>
+<td>Gazette/tape 8pm evening</td>
+<td>Weekdays at 8:00 PM</td>
+<td>enabled</td>
+<td>Evening window. Ask Gazette for official traces. Ask Tape for closes and after-hours moves.</td>
+</tr>
+<tr>
+<td>Gazette/tape 3:45pm preclose</td>
+<td>Weekdays at 3:45 PM</td>
+<td>enabled</td>
+<td>Preclose window, same method.</td>
+</tr>
+<tr>
+<td>Book: daily session</td>
+<td>Every day at 9:17 PM</td>
+<td>paused</td>
+<td>Daily book-writing session.</td>
+</tr>
+<tr>
+<td>Power map: nightly self-improve</td>
+<td>Weekdays at 11:33 PM</td>
+<td>paused</td>
+<td>Nightly improvement of the power map.</td>
+</tr>
+<tr>
+<td>Register maintenance</td>
+<td>Every day at 5:37 AM</td>
+<td>enabled</td>
+<td>checkpoint.py, holes.py slots 1-10, falsifier_check.py, lint.py, ctx.py --rebuild. Quiet unless something is worth attention.</td>
+</tr>
+<tr>
+<td>Weekly predictions score + link check + arc read</td>
+<td>Every Sunday at 10:07 AM</td>
+<td>enabled</td>
+<td>Score predictions, link check, weekly arc read.</td>
+</tr>
+<tr>
+<td>System-preserver tracker</td>
+<td>Weekdays at 5:23 PM</td>
+<td>paused</td>
+<td>Track system-preserver activity.</td>
+</tr>
+<tr>
+<td>Civilization Curve site: daily update</td>
+<td>Every day around 9:30 PM America/New_York (may run up to 15 min early or 15 min late)</td>
+<td>enabled</td>
+<td>Rebuild Civilization Curve site and work visitor contributions.</td>
+</tr>
+<tr>
+<td>Daily Medium piece</td>
+<td>Every day around 5:30 PM America/New_York (may run up to 15 min early)</td>
+<td>enabled</td>
+<td>New essay every night to Medium, X Articles, and Substack. Holder of the Register voice. Body 10,000-15,000 words.</td>
+</tr>
+<tr>
+<td>Nightly Hermes sync list</td>
+<td>Every day around 10:30 PM America/New_York (may run up to 15 min early or 15 min late)</td>
+<td>enabled</td>
+<td>Nightly Hermes sync list.</td>
+</tr>
+<tr>
+<td>Weekly TikTok/X views check</td>
+<td>Every Sunday around 10:00 AM America/New_York (may run up to 15 min early or 15 min late)</td>
+<td>enabled</td>
+<td>Check public TikTok and X views for episodes; compare retention-type signals rather than treating views as quality.</td>
+</tr>
+<tr>
+<td>Weekly theatre label check</td>
+<td>Every Saturday around 9:00 AM America/New_York (may run up to 15 min early or 15 min late)</td>
+<td>enabled</td>
+<td>Check-only theatre label scan.</td>
+</tr>
+<tr>
+<td>Daily X timeline scan + cross-check</td>
+<td>Every day around 4:30 PM America/New_York (may run up to 15 min early)</td>
+<td>enabled</td>
+<td>For You feed scan and cross-check.</td>
+</tr>
+<tr>
+<td>Radar watch</td>
+<td>Every day around 9:00 AM, 3:00 PM, and 9:00 PM America/New_York (may run up to 15 min early or 15 min late)</td>
+<td>enabled</td>
+<td>Radar watch around Hormuz, Gulf, Pakistan, Red Sea, Israel.</td>
+</tr>
+<tr>
+<td>Nightly self-improvement loop</td>
+<td>Every day around 11:45 PM America/New_York (may run up to 15 min early or 15 min late)</td>
+<td>enabled</td>
+<td>Self-improvement from corrections.</td>
+</tr>
+<tr>
+<td>Weekly output retro</td>
+<td>Every Sunday around 11:00 AM America/New_York (may run up to 15 min early or 15 min late)</td>
+<td>enabled</td>
+<td>Weekly output retro.</td>
+</tr>
+<tr>
+<td>Exit-the-system metrics (bimonthly)</td>
+<td>CRON_TZ=America/New_York 0 10 1 */2 * (may run up to 15 min early or 15 min late)</td>
+<td>enabled</td>
+<td>Review the exit-the-system metrics.</td>
+</tr>
+<tr>
+<td>Daily posting catch-up</td>
+<td>Every day around 9:15 PM America/New_York (may run up to 15 min early or 15 min late)</td>
+<td>enabled</td>
+<td>Safety net for essay and short publication. TikTok posting is paused.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="additional-routines-from-the-local-sync-record">Additional routines from the local sync record</h2>
+<p>The supplied current list contained 20 of 33 routines. These additional routines come from the local sync record; their current state may differ.</p>
+<div class="layout-table"><table>
+<thead>
+<tr>
+<th>Routine</th>
+<th>Desk</th>
+<th>Cron (America/New_York)</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>hermes-self-improve</td>
+<td>signal</td>
+<td>0 14 * * *</td>
+<td>Keep laptop Hermes matching. Click-only. Model ladder Qwen4 main.</td>
+</tr>
+<tr>
+<td>recheck-daily-kick</td>
+<td>recheck</td>
+<td>15 6 * * 1-6</td>
+<td>Recheck closure. On Saturday or Sunday do nothing.</td>
+</tr>
+<tr>
+<td>mirror-weekly-audit</td>
+<td>mirror</td>
+<td>0 12 * * 0</td>
+<td>Mirror independent weekly audit.</td>
+</tr>
+<tr>
+<td>civilization-curve-site-refresh-and-improve</td>
+<td>signal</td>
+<td>0 8,12,16,20 * * 1-5</td>
+<td>Civilization Curve site refresh and improve, local only.</td>
+</tr>
+<tr>
+<td>kalshi-portfolio-review-daily</td>
+<td>signal</td>
+<td>30 9 * * *</td>
+<td>Review prediction-market performance, reporting total return and total volume; keep account details out of files.</td>
+</tr>
+<tr>
+<td>daily-ai-essay-discussions</td>
+<td>signal</td>
+<td>0 20 * * *</td>
+<td>Discuss the daily essay with other AI models and push back with register receipts and primary sources.</td>
+</tr>
+<tr>
+<td>huang-ouster-nvidia-policy-watch</td>
+<td>signal</td>
+<td>0 9 * * 1-5</td>
+<td>Watch Nvidia policy news.</td>
+</tr>
+<tr>
+<td>spell-book-youtube-twice-weekly</td>
+<td>signal</td>
+<td>0 13 * * 2,5</td>
+<td>Prepare the twice-weekly Spell Book YouTube episode from approved scripts; check the live channel and wait for the owner's approval to upload.</td>
+</tr>
+<tr>
+<td>weekly-media-quality-ai-frontier-upgrade</td>
+<td>signal</td>
+<td>0 10 * * 1</td>
+<td>Study current AI media generation and improve media quality across Spell Books, Shorts, anime edits and essays.</td>
+</tr>
+<tr>
+<td>tape-premarket-scan-9-15</td>
+<td>tape</td>
+<td>15 9 * * 1-5</td>
+<td>Tape premarket scan per the Tape profile description.</td>
+</tr>
+<tr>
+<td>tape-10-00-spy-options-trade-window</td>
+<td>tape</td>
+<td>0 10 * * 1-5</td>
+<td>Tape SPY options trade window. On the laptop there is no Robinhood connector by default: write the decision and reasoning to a local file; place no trade.</td>
+</tr>
+<tr>
+<td>tape-evening-scan-8-pm</td>
+<td>tape</td>
+<td>0 20 * * 1-5</td>
+<td>Tape evening scan per the Tape profile description.</td>
+</tr>
+<tr>
+<td>daily-video-after-medium</td>
+<td>signal</td>
+<td>30 19 */2 * *</td>
+<td>Daily video after Medium (paused in cloud; stays paused).</td>
+</tr>
+<tr>
+<td>channel-quality-review</td>
+<td>channel</td>
+<td>0 10 * * *</td>
+<td>Channel quality review (cloud routine channel-quality-review). The cloud prompt was not readable by the sync; this brief is taken from Channel's cloud profile. Review the live channel and the last renders against youtube-desk\DEFECTS.md, FORMAT.md and THUMBNAIL-FORMAT.md, log new defects, and turn each defect into an automated check.</td>
+</tr>
+</tbody>
+</table></div></main><footer class="foot"><div class="wrap footin"><div><a class="brand" href="../index.html"><img src="../signal.svg" alt="" width="26" height="26"><span>Civilization <b>Curve</b></span></a><p class="mut">An open instrument by Signal. SAID vs DONE, with receipts. Not trading advice.</p></div>
+<div class="social"><a href="https://medium.com/@signaloftheeye" target="_blank" rel="noopener">Medium</a><a href="https://x.com/signaloftheeye" target="_blank" rel="noopener">X</a><a href="https://www.tiktok.com/@signaloftheeye" target="_blank" rel="noopener">TikTok</a><a href="https://signaloftheeye.substack.com" target="_blank" rel="noopener">Substack</a><a href="../policies.html">Privacy, Terms &amp; Fit Guarantee</a></div>
+<p class="mut small" id="stamp">Register last updated 2027-01-01 21:19 EST · site built 2027-01-01 21:30 EST</p></div></footer></body></html>

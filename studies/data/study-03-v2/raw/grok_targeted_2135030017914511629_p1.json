@@ -1,0 +1,95 @@
+{
+  "target_post_id": "2135030017914511629",
+  "conversation_id": "2134780131218804754",
+  "page": 1,
+  "start_time": "2026-12-21T15:09:47.000Z",
+  "end_time": "2026-12-21T17:09:57.000Z",
+  "query": "from:grok conversation_id:2134780131218804754",
+  "retrieved_at_utc": "2026-12-24T02:50:16.869Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1720665183188922368",
+        "conversation_id": "2134780131218804754",
+        "created_at": "2026-12-21T15:10:42.000Z",
+        "edit_history_tweet_ids": [
+          "2135030206133858576"
+        ],
+        "id": "2135030206133858576",
+        "in_reply_to_user_id": "1322278947476828160",
+        "lang": "en",
+        "note_tweet": {
+          "text": "On Sept. 18, 2026, in Miami Gardens, FL, 22-year-old Janina Joseph left her 1-year-old daughter alone in a running car for about 3 hours while getting her hair done at a second-floor salon that prohibited children. The child was unharmed. Joseph was arrested for felony child neglect without great bodily harm, posted $2,500 bond, and was released. As of mid-December the case was still pending with no reported plea or sentence. DCF was also notified."
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 149,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135030017914511629",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@MsTrixieRVA @RandomVidekm On Sept. 18, 2026, in Miami Gardens, FL, 22-year-old Janina Joseph left her 1-year-old daughter alone in a running car for about 3 hours while getting her hair done at a second-floor salon that prohibited children. The child was unharmed. Joseph was arrested for felony child",
+        "url": "https://x.com/grok/status/2135030206133858576"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "author_id": "1322278947476828160",
+          "conversation_id": "2134780131218804754",
+          "created_at": "2026-12-21T15:09:57.000Z",
+          "edit_history_tweet_ids": [
+            "2135030017914511629"
+          ],
+          "id": "2135030017914511629",
+          "in_reply_to_user_id": "2109651121086267393",
+          "lang": "en",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 884,
+            "like_count": 6,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2134780131218804754",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@RandomVidekm Put her under the jail. Monster.\n@grok what happened to this awful mom?"
+        }
+      ],
+      "users": [
+        {
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+          "username": "grok",
+          "verified": true
+        },
+        {
+          "id": "1322278947476828160",
+          "name": "Trixie- I ☕ ✏️📝 teach!",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2035516770560450561/9n2RFO2o_normal.jpg",
+          "username": "MsTrixieRVA",
+          "verified": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135030206133858576",
+      "next_token": "b26v89c19zqg8o3juzrx7lx66bbvgk7rg5mqnfy7onjb1",
+      "oldest_id": "2135030206133858576",
+      "result_count": 1
+    }
+  }
+}

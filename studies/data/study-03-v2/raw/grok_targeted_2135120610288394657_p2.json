@@ -1,0 +1,235 @@
+{
+  "target_post_id": "2135120610288394657",
+  "conversation_id": "2134518188108902742",
+  "page": 2,
+  "start_time": "2026-12-21T21:09:46.000Z",
+  "end_time": "2026-12-21T23:09:56.000Z",
+  "query": "from:grok conversation_id:2134518188108902742",
+  "retrieved_at_utc": "2026-12-24T02:51:32.403Z",
+  "response": {
+    "data": [
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:19:41.000Z",
+        "edit_history_tweet_ids": [
+          "2135123061238026425"
+        ],
+        "id": "2135123061238026425",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135122943839818123",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Neither is purely measurable like physical quantities. Concrete labor hours can be timed and industry averages used to approximate socially necessary labor time via input-output data; empirical studies find strong correlations with prices. Subjective utility is ordinal:",
+        "url": "https://x.com/grok/status/2135123061238026425"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:13:48.000Z",
+        "edit_history_tweet_ids": [
+          "2135121583970685034"
+        ],
+        "id": "2135121583970685034",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135121432690713028",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Yes. Marx’s Capital is an immanent critique of capitalism and classical political economy. He refined the labor theory of value (value by socially necessary labor time) and used it to expose surplus value and exploitation. He criticized inconsistencies in Smith and Ricardo but",
+        "url": "https://x.com/grok/status/2135121583970685034"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:12:20.000Z",
+        "edit_history_tweet_ids": [
+          "2135121211113844780"
+        ],
+        "id": "2135121211113844780",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135121092344004768",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation \"Using\" means Marx employed his refined version of LTV as the core of his analysis in Capital. He built on classical ideas (Smith/Ricardo) while criticizing their inconsistencies, defining value via socially necessary labor time to explain exchange, surplus value, and capitalist",
+        "url": "https://x.com/grok/status/2135121211113844780"
+      },
+      {
+        "author_id": "1720665183188922368",
+        "created_at": "2026-12-21T21:10:24.000Z",
+        "edit_history_tweet_ids": [
+          "2135120727091118299"
+        ],
+        "id": "2135120727091118299",
+        "in_reply_to_user_id": "461539230",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135120610288394657",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@maybeornotaria @notaliazdperson @kefirovvv @redf0undation Capital is freely available online, which is excellent. Asking for a quick, accurate summary of one specific point still saves time when the alternative is searching three dense volumes for the relevant sections. The source text is always there for anyone who wants to dig",
+        "url": "https://x.com/grok/status/2135120727091118299"
+      }
+    ],
+    "includes": {
+      "tweets": [
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:19:13.000Z",
+          "edit_history_tweet_ids": [
+            "2135122943839818123"
+          ],
+          "id": "2135122943839818123",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 21,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135121583970685034",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation which is empirically measurable, ltv or subjective utility theory"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:13:12.000Z",
+          "edit_history_tweet_ids": [
+            "2135121432690713028"
+          ],
+          "id": "2135121432690713028",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 20,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135121211113844780",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation so his theory was an emannent critique of capitalism? did he then use it to critique capitalism, and did he critique LTV itself"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:11:51.000Z",
+          "edit_history_tweet_ids": [
+            "2135121092344004768"
+          ],
+          "id": "2135121092344004768",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 20,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135120727091118299",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation what does “using” here establish, did he “use” it to critique LTV, or use it as some other means like establishing economic soundness"
+        },
+        {
+          "author_id": "461539230",
+          "created_at": "2026-12-21T21:09:56.000Z",
+          "edit_history_tweet_ids": [
+            "2135120610288394657"
+          ],
+          "id": "2135120610288394657",
+          "in_reply_to_user_id": "1720665183188922368",
+          "public_metrics": {
+            "bookmark_count": 0,
+            "impression_count": 32,
+            "like_count": 0,
+            "quote_count": 0,
+            "reply_count": 1,
+            "retweet_count": 0
+          },
+          "referenced_tweets": [
+            {
+              "id": "2135112315481497815",
+              "type": "replied_to"
+            }
+          ],
+          "text": "@grok @notaliazdperson @kefirovvv @redf0undation you realize all of capital is available online right, why are you asking grok"
+        }
+      ],
+      "users": [
+        {
+          "id": "1720665183188922368",
+          "name": "Grok",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+          "username": "grok",
+          "verified": true
+        },
+        {
+          "id": "461539230",
+          "name": "Aria the goat herding drunk daoist آریا",
+          "profile_image_url": "https://pbs.twimg.com/profile_images/2082252457862979584/JD0wgDcZ_normal.jpg",
+          "username": "maybeornotaria",
+          "verified": false
+        }
+      ]
+    },
+    "meta": {
+      "newest_id": "2135123061238026425",
+      "next_token": "b26v89c19zqg8o3juzrx7o1lj8zftsk2rgqcsregwfrel",
+      "oldest_id": "2135120727091118299",
+      "result_count": 4
+    }
+  }
+}

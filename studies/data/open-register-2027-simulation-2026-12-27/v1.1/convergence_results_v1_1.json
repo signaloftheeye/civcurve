@@ -1,0 +1,319 @@
+{
+  "schema_version": "2027-sim-v1.1",
+  "total_paths": 450000,
+  "M0_baseline": {
+    "n_paths": 100000,
+    "seed": 20270101,
+    "attractor_3_share": 0.1916,
+    "attractor_4_share": 0.0846,
+    "attractor_5_share": 0.037,
+    "attractor_6_share": 0.024,
+    "soft_hold_le2_breaks_11_share": 0.3565,
+    "soft_hold_le2_breaks_12_share_v1_compat": 0.191,
+    "mean_hard_breaks_11": 3.247,
+    "kinetic_plus_credit_overlap": 0.1385,
+    "signature_entropy_bits": 6.321,
+    "top10_paths_share": 0.3776,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.5384
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.2097
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.131
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.0501
+      ],
+      [
+        "N23_CREDIT_CRE_BANK_STRESS_Q2",
+        0.0453
+      ]
+    ],
+    "onset_3rd_break_median": "2027-08-31",
+    "onset_3rd_break_p10": "2027-03-31",
+    "onset_3rd_break_p90": "2027-12-31",
+    "onset_5th_break_median": "2027-11-16",
+    "onset_5th_break_p10": "2027-08-31",
+    "onset_5th_break_p90": "2027-12-31",
+    "cascade_days_1st_to_3rd_median": 164,
+    "cascade_days_1st_to_3rd_p10": 48,
+    "cascade_days_1st_to_3rd_p90": 286
+  },
+  "M1_low": {
+    "n_paths": 50000,
+    "seed": 20270103,
+    "attractor_3_share": 0.2258,
+    "attractor_4_share": 0.1073,
+    "attractor_5_share": 0.0476,
+    "attractor_6_share": 0.0323,
+    "soft_hold_le2_breaks_11_share": 0.3169,
+    "soft_hold_le2_breaks_12_share_v1_compat": 0.1617,
+    "mean_hard_breaks_11": 3.428,
+    "kinetic_plus_credit_overlap": 0.1565,
+    "signature_entropy_bits": 6.429,
+    "top10_paths_share": 0.3588,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.5428
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.198
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.1355
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.049
+      ],
+      [
+        "N23_CREDIT_CRE_BANK_STRESS_Q2",
+        0.0486
+      ]
+    ],
+    "onset_3rd_break_median": "2027-08-31",
+    "onset_3rd_break_p10": "2027-03-31",
+    "onset_3rd_break_p90": "2027-12-31",
+    "onset_5th_break_median": "2027-11-16",
+    "onset_5th_break_p10": "2027-08-31",
+    "onset_5th_break_p90": "2027-12-31",
+    "cascade_days_1st_to_3rd_median": 163,
+    "cascade_days_1st_to_3rd_p10": 48,
+    "cascade_days_1st_to_3rd_p90": 275
+  },
+  "M1_current": {
+    "n_paths": 100000,
+    "seed": 20270102,
+    "attractor_3_share": 0.2527,
+    "attractor_4_share": 0.131,
+    "attractor_5_share": 0.0613,
+    "attractor_6_share": 0.0408,
+    "soft_hold_le2_breaks_11_share": 0.2739,
+    "soft_hold_le2_breaks_12_share_v1_compat": 0.1341,
+    "mean_hard_breaks_11": 3.659,
+    "kinetic_plus_credit_overlap": 0.1821,
+    "signature_entropy_bits": 6.473,
+    "top10_paths_share": 0.3461,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.5297
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.2048
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.1399
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.0503
+      ],
+      [
+        "N23_CREDIT_CRE_BANK_STRESS_Q2",
+        0.0493
+      ]
+    ],
+    "onset_3rd_break_median": "2027-08-31",
+    "onset_3rd_break_p10": "2027-03-31",
+    "onset_3rd_break_p90": "2027-12-31",
+    "onset_5th_break_median": "2027-11-16",
+    "onset_5th_break_p10": "2027-08-31",
+    "onset_5th_break_p90": "2027-12-31",
+    "cascade_days_1st_to_3rd_median": 163,
+    "cascade_days_1st_to_3rd_p10": 48,
+    "cascade_days_1st_to_3rd_p90": 271
+  },
+  "M1_high": {
+    "n_paths": 50000,
+    "seed": 20270104,
+    "attractor_3_share": 0.2889,
+    "attractor_4_share": 0.1615,
+    "attractor_5_share": 0.08,
+    "attractor_6_share": 0.0539,
+    "soft_hold_le2_breaks_11_share": 0.2206,
+    "soft_hold_le2_breaks_12_share_v1_compat": 0.1037,
+    "mean_hard_breaks_11": 3.957,
+    "kinetic_plus_credit_overlap": 0.2185,
+    "signature_entropy_bits": 6.524,
+    "top10_paths_share": 0.3278,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.5161
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.2172
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.1386
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.053
+      ],
+      [
+        "N23_CREDIT_CRE_BANK_STRESS_Q2",
+        0.0506
+      ]
+    ],
+    "onset_3rd_break_median": "2027-07-31",
+    "onset_3rd_break_p10": "2027-03-31",
+    "onset_3rd_break_p90": "2027-11-16",
+    "onset_5th_break_median": "2027-11-16",
+    "onset_5th_break_p10": "2027-08-31",
+    "onset_5th_break_p90": "2027-12-31",
+    "cascade_days_1st_to_3rd_median": 163,
+    "cascade_days_1st_to_3rd_p10": 48,
+    "cascade_days_1st_to_3rd_p90": 271
+  },
+  "M0_gamma_0_5": {
+    "n_paths": 50000,
+    "seed": 20270105,
+    "attractor_3_share": 0.1842,
+    "attractor_4_share": 0.0674,
+    "attractor_5_share": 0.0239,
+    "attractor_6_share": 0.0143,
+    "soft_hold_le2_breaks_11_share": 0.3412,
+    "soft_hold_le2_breaks_12_share_v1_compat": 0.1686,
+    "mean_hard_breaks_11": 3.217,
+    "kinetic_plus_credit_overlap": 0.1398,
+    "signature_entropy_bits": 6.322,
+    "top10_paths_share": 0.3877,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.5428
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.2031
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.1336
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.0511
+      ],
+      [
+        "N23_CREDIT_CRE_BANK_STRESS_Q2",
+        0.0386
+      ]
+    ],
+    "onset_3rd_break_median": "2027-08-31",
+    "onset_3rd_break_p10": "2027-03-31",
+    "onset_3rd_break_p90": "2027-12-31",
+    "onset_5th_break_median": "2027-11-16",
+    "onset_5th_break_p10": "2027-08-31",
+    "onset_5th_break_p90": "2027-12-31",
+    "cascade_days_1st_to_3rd_median": 164,
+    "cascade_days_1st_to_3rd_p10": 48,
+    "cascade_days_1st_to_3rd_p90": 286
+  },
+  "M0_gamma_1_5": {
+    "n_paths": 50000,
+    "seed": 20270106,
+    "attractor_3_share": 0.2002,
+    "attractor_4_share": 0.1058,
+    "attractor_5_share": 0.054,
+    "attractor_6_share": 0.0381,
+    "soft_hold_le2_breaks_11_share": 0.3671,
+    "soft_hold_le2_breaks_12_share_v1_compat": 0.2099,
+    "mean_hard_breaks_11": 3.297,
+    "kinetic_plus_credit_overlap": 0.1383,
+    "signature_entropy_bits": 6.311,
+    "top10_paths_share": 0.3791,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.5358
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.2141
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.1309
+      ],
+      [
+        "N23_CREDIT_CRE_BANK_STRESS_Q2",
+        0.0508
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.0464
+      ]
+    ],
+    "onset_3rd_break_median": "2027-08-31",
+    "onset_3rd_break_p10": "2027-03-31",
+    "onset_3rd_break_p90": "2027-12-31",
+    "onset_5th_break_median": "2027-11-16",
+    "onset_5th_break_p10": "2027-08-31",
+    "onset_5th_break_p90": "2027-12-31",
+    "cascade_days_1st_to_3rd_median": 163,
+    "cascade_days_1st_to_3rd_p10": 48,
+    "cascade_days_1st_to_3rd_p90": 275
+  },
+  "M0_gamma_0_0_uncoupled": {
+    "n_paths": 50000,
+    "seed": 20270107,
+    "attractor_3_share": 0.1774,
+    "attractor_4_share": 0.0528,
+    "attractor_5_share": 0.0151,
+    "attractor_6_share": 0.0085,
+    "soft_hold_le2_breaks_11_share": 0.3288,
+    "soft_hold_le2_breaks_12_share_v1_compat": 0.149,
+    "mean_hard_breaks_11": 3.2,
+    "kinetic_plus_credit_overlap": 0.1416,
+    "signature_entropy_bits": 6.322,
+    "top10_paths_share": 0.3971,
+    "top_triggers": [
+      [
+        "N14_SPR_BREACHES_252_4M_FLOOR",
+        0.5451
+      ],
+      [
+        "N09_CUBA_KINETIC_JAN31",
+        0.1987
+      ],
+      [
+        "N17_US_GOV_SHUTDOWN_MAR20",
+        0.1363
+      ],
+      [
+        "N18_HORMUZ_INSURANCE_CHOKE_Q1",
+        0.0516
+      ],
+      [
+        "N23_CREDIT_CRE_BANK_STRESS_Q2",
+        0.0318
+      ]
+    ],
+    "onset_3rd_break_median": "2027-08-31",
+    "onset_3rd_break_p10": "2027-03-31",
+    "onset_3rd_break_p90": "2027-12-31",
+    "onset_5th_break_median": "2027-11-16",
+    "onset_5th_break_p10": "2027-08-31",
+    "onset_5th_break_p90": "2027-12-31",
+    "cascade_days_1st_to_3rd_median": 169,
+    "cascade_days_1st_to_3rd_p10": 48,
+    "cascade_days_1st_to_3rd_p90": 286
+  }
+}
